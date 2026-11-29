@@ -1,35 +1,33 @@
 {
   "slug": "ufc-fight-night-december-05-2026",
-  "generatedAt": "2026-11-29T04:07:30.545Z",
+  "generatedAt": "2026-11-29T19:50:35.105Z",
   "slugs": [
     "israel-adesanya",
     "shara-magomedov",
     "ian-machado-garry",
     "yaroslav-amosov",
-    "serghei-spivac",
-    "mario-pinto",
+    "luke-riley",
+    "gabriel-santos",
     "levan-chokheli",
     "islam-dulatov",
     "mairon-santos",
     "akbar-abdullaev",
     "magomed-tuchalov",
     "ion-cutelaba",
-    "bruno-gustavo-da-silva",
-    "jafel-filho",
-    "luke-riley",
-    "gabriel-santos",
     "uran-satybaldiev",
     "ivan-gnizditskiy",
-    "marco-tulio",
-    "junyong-park",
-    "pavel-andrusca",
-    "mehemmedeli-osmanli",
-    "modestino-rodrigues",
-    "matthieu-letho-duclos",
     "abdul-hussein",
     "hecher-sosa",
     "mateusz-rebecki",
-    "elves-brener"
+    "elves-brener",
+    "modestino-rodrigues",
+    "matthieu-letho-duclos",
+    "bruno-gustavo-da-silva",
+    "jafel-filho",
+    "pavel-andrusca",
+    "mehemmedeli-osmanli",
+    "marco-tulio",
+    "junyong-park"
   ],
   "bouts": [
     {
@@ -69,8 +67,8 @@
       "ps1": "ian-machado-garry",
       "ps2": "yaroslav-amosov",
       "wPts": {
-        "f1": 8.699272492547335,
-        "f2": 11.902433406710259
+        "f1": 8.740608214341192,
+        "f2": 11.815215959042769
       },
       "mPts": {
         "f1": {
@@ -91,24 +89,24 @@
       }
     },
     {
-      "id": "espn-serghei-spivac-vs-mario-pinto",
-      "f1": "Serghei Spivac",
-      "f2": "Mario Pinto",
-      "ps1": "serghei-spivac",
-      "ps2": "mario-pinto",
+      "id": "espn-luke-riley-vs-gabriel-santos",
+      "f1": "Luke Riley",
+      "f2": "Gabriel Santos",
+      "ps1": "luke-riley",
+      "ps2": "gabriel-santos",
       "wPts": {
-        "f1": 14.879796493146388,
-        "f2": 7.772953658994492
+        "f1": 9.291884401321006,
+        "f2": 10.855236676671545
       },
       "mPts": {
         "f1": {
-          "KO/TKO": 5,
-          "Submission": 5,
+          "KO/TKO": 3,
+          "Submission": 7,
           "Decision": 5
         },
         "f2": {
-          "KO/TKO": 3,
-          "Submission": 7,
+          "KO/TKO": 5,
+          "Submission": 5,
           "Decision": 5
         }
       },
@@ -153,8 +151,8 @@
       "ps1": "mairon-santos",
       "ps2": "akbar-abdullaev",
       "wPts": {
-        "f1": 15.067259716612153,
-        "f2": 7.735034942954333
+        "f1": 15.150082209805085,
+        "f2": 7.7187831057958025
       },
       "mPts": {
         "f1": {
@@ -181,70 +179,14 @@
       "ps1": "magomed-tuchalov",
       "ps2": "ion-cutelaba",
       "wPts": {
-        "f1": 8.629396322998698,
-        "f2": 12.055892616802279
+        "f1": 8.63509864129285,
+        "f2": 12.043074722166542
       },
       "mPts": {
         "f1": {
           "KO/TKO": 3,
           "Submission": 6,
           "Decision": 6
-        },
-        "f2": {
-          "KO/TKO": 5,
-          "Submission": 5,
-          "Decision": 5
-        }
-      },
-      "rPts": {
-        "1": 4,
-        "2": 5,
-        "3": 6
-      }
-    },
-    {
-      "id": "espn-bruno-silva-vs-jafel-filho",
-      "f1": "Bruno Silva",
-      "f2": "Jafel Filho",
-      "ps1": "bruno-gustavo-da-silva",
-      "ps2": "jafel-filho",
-      "wPts": {
-        "f1": 10.824548959453068,
-        "f2": 9.31305059264712
-      },
-      "mPts": {
-        "f1": {
-          "KO/TKO": 6,
-          "Submission": 5,
-          "Decision": 5
-        },
-        "f2": {
-          "KO/TKO": 5,
-          "Submission": 4,
-          "Decision": 6
-        }
-      },
-      "rPts": {
-        "1": 4,
-        "2": 5,
-        "3": 6
-      }
-    },
-    {
-      "id": "espn-luke-riley-vs-gabriel-santos",
-      "f1": "Luke Riley",
-      "f2": "Gabriel Santos",
-      "ps1": "luke-riley",
-      "ps2": "gabriel-santos",
-      "wPts": {
-        "f1": 9.291884401321006,
-        "f2": 10.855236676671545
-      },
-      "mPts": {
-        "f1": {
-          "KO/TKO": 3,
-          "Submission": 7,
-          "Decision": 5
         },
         "f2": {
           "KO/TKO": 5,
@@ -265,8 +207,8 @@
       "ps1": "uran-satybaldiev",
       "ps2": "ivan-gnizditskiy",
       "wPts": {
-        "f1": 9.50891080887187,
-        "f2": 10.55760040587863
+        "f1": 9.435363087574078,
+        "f2": 10.654387373210971
       },
       "mPts": {
         "f1": {
@@ -278,90 +220,6 @@
           "KO/TKO": 6,
           "Submission": 6,
           "Decision": 4
-        }
-      },
-      "rPts": {
-        "1": 4,
-        "2": 5,
-        "3": 6
-      }
-    },
-    {
-      "id": "espn-marco-tulio-vs-junyong-park",
-      "f1": "Marco Tulio",
-      "f2": "JunYong Park",
-      "ps1": "marco-tulio",
-      "ps2": "junyong-park",
-      "wPts": {
-        "f1": 8.714448512937825,
-        "f2": 11.870114133108785
-      },
-      "mPts": {
-        "f1": {
-          "KO/TKO": 4,
-          "Submission": 7,
-          "Decision": 4
-        },
-        "f2": {
-          "KO/TKO": 6,
-          "Submission": 6,
-          "Decision": 3
-        }
-      },
-      "rPts": {
-        "1": 4,
-        "2": 5,
-        "3": 6
-      }
-    },
-    {
-      "id": "espn-pavel-andrusca-vs-mehemmedeli-osmanli",
-      "f1": "Pavel Andrusca",
-      "f2": "Mehemmedeli Osmanli",
-      "ps1": "pavel-andrusca",
-      "ps2": "mehemmedeli-osmanli",
-      "wPts": {
-        "f1": 9.238604329206645,
-        "f2": 10.934201581755048
-      },
-      "mPts": {
-        "f1": {
-          "KO/TKO": 3,
-          "Submission": 6,
-          "Decision": 6
-        },
-        "f2": {
-          "KO/TKO": 6,
-          "Submission": 4,
-          "Decision": 5
-        }
-      },
-      "rPts": {
-        "1": 4,
-        "2": 5,
-        "3": 6
-      }
-    },
-    {
-      "id": "espn-modestino-rodrigues-vs-matthieu-letho-duclos",
-      "f1": "Modestino Rodrigues",
-      "f2": "Matthieu Letho Duclos",
-      "ps1": "modestino-rodrigues",
-      "ps2": "matthieu-letho-duclos",
-      "wPts": {
-        "f1": 10.743782039931705,
-        "f2": 9.370037027721143
-      },
-      "mPts": {
-        "f1": {
-          "KO/TKO": 2,
-          "Submission": 7,
-          "Decision": 7
-        },
-        "f2": {
-          "KO/TKO": 2,
-          "Submission": 7,
-          "Decision": 6
         }
       },
       "rPts": {
@@ -405,8 +263,8 @@
       "ps1": "mateusz-rebecki",
       "ps2": "elves-brener",
       "wPts": {
-        "f1": 9.382641191655814,
-        "f2": 10.726273870083993
+        "f1": 9.390616202112161,
+        "f2": 10.715261033009627
       },
       "mPts": {
         "f1": {
@@ -418,6 +276,118 @@
           "KO/TKO": 5,
           "Submission": 4,
           "Decision": 6
+        }
+      },
+      "rPts": {
+        "1": 4,
+        "2": 5,
+        "3": 6
+      }
+    },
+    {
+      "id": "espn-modestino-rodrigues-vs-matthieu-letho-duclos",
+      "f1": "Modestino Rodrigues",
+      "f2": "Matthieu Letho Duclos",
+      "ps1": "modestino-rodrigues",
+      "ps2": "matthieu-letho-duclos",
+      "wPts": {
+        "f1": 10.776012277417394,
+        "f2": 9.34707056930177
+      },
+      "mPts": {
+        "f1": {
+          "KO/TKO": 2,
+          "Submission": 7,
+          "Decision": 7
+        },
+        "f2": {
+          "KO/TKO": 2,
+          "Submission": 7,
+          "Decision": 6
+        }
+      },
+      "rPts": {
+        "1": 4,
+        "2": 5,
+        "3": 6
+      }
+    },
+    {
+      "id": "espn-bruno-silva-vs-jafel-filho",
+      "f1": "Bruno Silva",
+      "f2": "Jafel Filho",
+      "ps1": "bruno-gustavo-da-silva",
+      "ps2": "jafel-filho",
+      "wPts": {
+        "f1": 10.824548959453068,
+        "f2": 9.31305059264712
+      },
+      "mPts": {
+        "f1": {
+          "KO/TKO": 6,
+          "Submission": 5,
+          "Decision": 5
+        },
+        "f2": {
+          "KO/TKO": 5,
+          "Submission": 4,
+          "Decision": 6
+        }
+      },
+      "rPts": {
+        "1": 4,
+        "2": 5,
+        "3": 6
+      }
+    },
+    {
+      "id": "espn-pavel-andrusca-vs-mehemmedeli-osmanli",
+      "f1": "Pavel Andrusca",
+      "f2": "Mehemmedeli Osmanli",
+      "ps1": "pavel-andrusca",
+      "ps2": "mehemmedeli-osmanli",
+      "wPts": {
+        "f1": 9.306810307746446,
+        "f2": 10.833556902279732
+      },
+      "mPts": {
+        "f1": {
+          "KO/TKO": 3,
+          "Submission": 6,
+          "Decision": 6
+        },
+        "f2": {
+          "KO/TKO": 6,
+          "Submission": 4,
+          "Decision": 5
+        }
+      },
+      "rPts": {
+        "1": 4,
+        "2": 5,
+        "3": 6
+      }
+    },
+    {
+      "id": "espn-marco-tulio-vs-junyong-park",
+      "f1": "Marco Tulio",
+      "f2": "JunYong Park",
+      "ps1": "marco-tulio",
+      "ps2": "junyong-park",
+      "wPts": {
+        "f1": 8.720304068899797,
+        "f2": 11.857737161044852
+      },
+      "mPts": {
+        "f1": {
+          "KO/TKO": 4,
+          "Submission": 7,
+          "Decision": 4
+        },
+        "f2": {
+          "KO/TKO": 6,
+          "Submission": 6,
+          "Decision": 3
         }
       },
       "rPts": {
