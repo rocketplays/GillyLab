@@ -1,6 +1,6 @@
 {
   "slug": "ufc-fight-night-december-05-2026",
-  "generatedAt": "2026-11-30T04:45:20.501Z",
+  "generatedAt": "2026-12-01T00:54:34.234Z",
   "slugs": [
     "israel-adesanya",
     "shara-magomedov",
@@ -27,7 +27,9 @@
     "pavel-andrusca",
     "mehemmedeli-osmanli",
     "marco-tulio",
-    "junyong-park"
+    "junyong-park",
+    "anvarbek-daniyalbekov",
+    "robert-bryczek"
   ],
   "bouts": [
     {
@@ -37,8 +39,8 @@
       "ps1": "israel-adesanya",
       "ps2": "shara-magomedov",
       "wPts": {
-        "f1": 8.835941580656625,
-        "f2": 11.623441155737012
+        "f1": 8.828047864295721,
+        "f2": 11.63884574571458
       },
       "mPts": {
         "f1": {
@@ -95,8 +97,8 @@
       "ps1": "luke-riley",
       "ps2": "gabriel-santos",
       "wPts": {
-        "f1": 9.475230767599415,
-        "f2": 10.601430187147571
+        "f1": 9.45410738443498,
+        "f2": 10.62934146689923
       },
       "mPts": {
         "f1": {
@@ -123,8 +125,8 @@
       "ps1": "levan-chokheli",
       "ps2": "islam-dulatov",
       "wPts": {
-        "f1": 12.002952065023733,
-        "f2": 8.653103604165484
+        "f1": 11.825258399746543,
+        "f2": 8.735786513912714
       },
       "mPts": {
         "f1": {
@@ -151,8 +153,8 @@
       "ps1": "mairon-santos",
       "ps2": "akbar-abdullaev",
       "wPts": {
-        "f1": 15.300628880901456,
-        "f2": 7.689993135126764
+        "f1": 15.250236969625439,
+        "f2": 7.699524108275079
       },
       "mPts": {
         "f1": {
@@ -179,8 +181,8 @@
       "ps1": "magomed-tuchalov",
       "ps2": "ion-cutelaba",
       "wPts": {
-        "f1": 8.63509864129285,
-        "f2": 12.043074722166542
+        "f1": 8.629396322998698,
+        "f2": 12.055892616802279
       },
       "mPts": {
         "f1": {
@@ -207,8 +209,8 @@
       "ps1": "uran-satybaldiev",
       "ps2": "ivan-gnizditskiy",
       "wPts": {
-        "f1": 9.435363087574078,
-        "f2": 10.654387373210971
+        "f1": 9.337471946224124,
+        "f2": 10.789609779149608
       },
       "mPts": {
         "f1": {
@@ -235,8 +237,8 @@
       "ps1": "abdul-hussein",
       "ps2": "hecher-sosa",
       "wPts": {
-        "f1": 8.695283166084934,
-        "f2": 11.910987563308487
+        "f1": 8.648714201305028,
+        "f2": 12.012684908136926
       },
       "mPts": {
         "f1": {
@@ -263,8 +265,8 @@
       "ps1": "mateusz-rebecki",
       "ps2": "elves-brener",
       "wPts": {
-        "f1": 9.3866086085863,
-        "f2": 10.720788917291287
+        "f1": 9.425262217013481,
+        "f2": 10.667994050910634
       },
       "mPts": {
         "f1": {
@@ -291,8 +293,8 @@
       "ps1": "modestino-rodrigues",
       "ps2": "matthieu-letho-duclos",
       "wPts": {
-        "f1": 10.769411874826654,
-        "f2": 9.351749149580264
+        "f1": 10.781571016390467,
+        "f2": 9.343140147418156
       },
       "mPts": {
         "f1": {
@@ -347,8 +349,8 @@
       "ps1": "pavel-andrusca",
       "ps2": "mehemmedeli-osmanli",
       "wPts": {
-        "f1": 9.255477886570207,
-        "f2": 10.908923255912551
+        "f1": 9.295278238169665,
+        "f2": 10.850290463672804
       },
       "mPts": {
         "f1": {
@@ -375,8 +377,8 @@
       "ps1": "marco-tulio",
       "ps2": "junyong-park",
       "wPts": {
-        "f1": 8.741513131617639,
-        "f2": 11.81333503893153
+        "f1": 8.692843467070004,
+        "f2": 11.916230984217028
       },
       "mPts": {
         "f1": {
@@ -388,6 +390,34 @@
           "KO/TKO": 6,
           "Submission": 6,
           "Decision": 3
+        }
+      },
+      "rPts": {
+        "1": 4,
+        "2": 5,
+        "3": 6
+      }
+    },
+    {
+      "id": "espn-anvarbek-daniyalbekov-vs-robert-bryczek",
+      "f1": "Anvarbek Daniyalbekov",
+      "f2": "Robert Bryczek",
+      "ps1": "anvarbek-daniyalbekov",
+      "ps2": "robert-bryczek",
+      "wPts": {
+        "f1": 10,
+        "f2": 10
+      },
+      "mPts": {
+        "f1": {
+          "KO/TKO": 6,
+          "Submission": 6,
+          "Decision": 3
+        },
+        "f2": {
+          "KO/TKO": 3,
+          "Submission": 7,
+          "Decision": 6
         }
       },
       "rPts": {
