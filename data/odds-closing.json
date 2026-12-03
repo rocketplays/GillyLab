@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-15T18:22:06.099Z",
+ "generatedAt": "2026-12-03T21:00:00.000Z",
  "note": "Hand-entered closing moneylines (DraftKings, fight day) for UFC Oklahoma City: Du Plessis vs. Usman (2026-07-18). The auto-capture workflow missed this card's windows; these backfill it so the lines reach ODDS_HISTORY and count toward CLV, in the exact shape scripts/capture-closing-odds.cjs writes. Also backfills the full main card of UFC Abu Dhabi: Ankalaev vs. Guskov (2026-07-25) — the */3 cron caught that card's prelims (see the 'prelims' entries below, capturedAt ~2026-07-25T12:50:30Z) but the main-card window was missed entirely, so none of the 5 main-card bouts' closes were captured. capturedAt on the 'maincard' entries is a single estimated timestamp (~10 min before an assumed main-card start), not an auto-capture timestamp — matches how the real script would stamp one capture pass across a whole section. Hand/script-backfilled closing moneylines for UFC Fight Night: Medic vs. Rodriguez (2026-08-01) — the */3 cron's capture-closing-odds workflow produced zero commits for this card (neither the prelims window nor its main-card fallback fired), so nothing reached ODDS_HISTORY automatically. Backfilled by re-running scripts/capture-closing-odds.cjs --force against the actual data/odds.json snapshot committed at 2026-08-01T13:06 UTC (~1hr before prelims, ~4hr before the main card), the last real odds fetch before the card went live — genuine consensus market data, not hand-typed. capturedAt on these 14 entries is that snapshot's timestamp, not an actual per-section auto-capture time. Also backfills 3 of the 5 main-card bouts on Dana White's Contender Series S10W1 (2026-08-11) — this was the first DWCS card, and both live-results.yml and capture-closing-odds.yml were gated to Saturday/Sunday cron only, so neither the real capture window nor the 2h-36h catchup sweep ran during the event; a manual catchup dispatch at 2026-08-12T01:41 UTC (~2h41m post-start) recovered Wint/Adams and Escarrega/Alsaghir from the still-committed data/odds.json, but the other 3 bouts (earlier on the card) had already rolled off the-odds-api's feed by then. Recovered instead from data/odds.json as committed at 2026-08-11T12:52:34Z (3a514fb8) — the last pre-fight snapshot, ~10h before the card started — via the same consensus math as scripts/odds-history-lib.cjs consensus(): genuine cross-bookmaker market data (BetOnline.ag + FanDuel), not hand-typed, just captured further from the bell than the 20-to-2-minute window the real script targets. Backfilled the full UFC 330 card (2026-08-15) -- both the */3 cron's real capture windows and the 2h-36h catchup sweep missed it: the card had already rolled off data/event.json into data/event-recent.json by the time the catchup job ran, and capture-closing-odds.cjs's catchup mode only ever scanned data/event.json. Prelims recovered from the data/odds.json snapshot committed at 2026-08-15T12:25:46Z (fe527ace, ~9h pre-prelims, the last one where every early/prelim bout was still listed); main card from the snapshot committed at 2026-08-16T00:33:36Z (ced320e2, ~27min pre-bell -- essentially the true closing line). Same consensus math as scripts/odds-history-lib.cjs consensus(), genuine cross-bookmaker market data, not hand-typed. Backfilled the full UFC Fight Night: Hooker vs. Parnasse card (Paris, 2026-09-05) -- capture-closing-odds.yml produced zero commits all day (last real run was 2026-09-04), so none of the 14 bouts' closes reached ODDS_HISTORY automatically; separately, two of them ('Michael Aljarouj'/'Fabia Sintes', date 2026-09-05) already had a same-dated ODDS_HISTORY entry from the routine daily odds snapshot rather than a true close, and it read -120/+100 against this backfill's -125/+105. Recovered via scripts/capture-closing-odds.cjs --force against data/odds.json as committed at 2026-09-05T14:27 UTC (53226b09, ~1h33m pre-prelims, the last odds fetch before the card went live and still the file on disk after the card ended) -- genuine cross-bookmaker consensus, not hand-typed. The Dias vs. Letho Duclos bout is listed twice in that odds.json snapshot under two different splits of his compound surname ('Matthieu Duclos' / 'Matthieu Letho'); capture-closing-odds.cjs's own fighterMatch() against event.json's single canonical bout already collapses that to the one row below, same as the index.html dedup fix for the live Odds & Projections page. Backfilled the prelims (7 bouts) of UFC Fight Night: Allen vs. Duncan (2026-10-10): the capture-closing-odds.yml workflow captured only the 5 main-card bouts; the prelim window produced nothing. Recovered from data/odds.json as committed at 2026-10-10T16:49:57Z (7d307bd8, ~4h25m pre-prelims, the last odds fetch before the card went live that still listed every prelim bout) via the same consensus math as scripts/odds-history-lib.cjs consensus() -- genuine cross-bookmaker market data, not hand-typed. The feed spells Zhelezniakova 'Darya Zheleznyakova', which the script's name matcher does not equate with event data's 'Daria Zhelezniakova'; matched by alias here.",
  "fights": [
   {
@@ -1671,6 +1671,216 @@
    "o1": -116,
    "o2": -107,
    "capturedAt": "2026-11-15T18:22:06.095Z"
+  },
+  {
+   "slug": "ufc-fight-night-november-21-2026",
+   "date": "2026-11-21",
+   "section": "maincard",
+   "f1": "Jiří Procházka",
+   "f2": "Navajo Stirling",
+   "o1": 157,
+   "o2": -190,
+   "capturedAt": "2026-11-22T12:00:00.000Z"
+  },
+  {
+   "slug": "ufc-fight-night-november-21-2026",
+   "date": "2026-11-21",
+   "section": "maincard",
+   "f1": "Aljamain Sterling",
+   "f2": "Kevin Vallejos",
+   "o1": 104,
+   "o2": -123,
+   "capturedAt": "2026-11-22T12:00:00.000Z"
+  },
+  {
+   "slug": "ufc-fight-night-november-21-2026",
+   "date": "2026-11-21",
+   "section": "maincard",
+   "f1": "Dan Hooker",
+   "f2": "Brian Ortega",
+   "o1": -201,
+   "o2": 168,
+   "capturedAt": "2026-11-22T12:00:00.000Z"
+  },
+  {
+   "slug": "ufc-fight-night-november-21-2026",
+   "date": "2026-11-21",
+   "section": "maincard",
+   "f1": "Kyoji Horiguchi",
+   "f2": "Asu Almabayev",
+   "o1": -189,
+   "o2": 157,
+   "capturedAt": "2026-11-22T12:00:00.000Z"
+  },
+  {
+   "slug": "ufc-fight-night-november-21-2026",
+   "date": "2026-11-21",
+   "section": "maincard",
+   "f1": "Jared Cannonier",
+   "f2": "Ikram Aliskerov",
+   "o1": 246,
+   "o2": -305,
+   "capturedAt": "2026-11-22T12:00:00.000Z"
+  },
+  {
+   "slug": "ufc-fight-night-november-21-2026",
+   "date": "2026-11-21",
+   "section": "prelims",
+   "f1": "Aleksandre Topuria",
+   "f2": "Santiago Luna",
+   "o1": -283,
+   "o2": 229,
+   "capturedAt": "2026-11-22T12:00:00.000Z"
+  },
+  {
+   "slug": "ufc-fight-night-november-21-2026",
+   "date": "2026-11-21",
+   "section": "prelims",
+   "f1": "Shamil Gaziev",
+   "f2": "Tallison Teixeira",
+   "o1": -197,
+   "o2": 163,
+   "capturedAt": "2026-11-22T12:00:00.000Z"
+  },
+  {
+   "slug": "ufc-fight-night-november-21-2026",
+   "date": "2026-11-21",
+   "section": "prelims",
+   "f1": "Amir Albazi",
+   "f2": "Alessandro Costa",
+   "o1": -109,
+   "o2": -110,
+   "capturedAt": "2026-11-22T12:00:00.000Z"
+  },
+  {
+   "slug": "ufc-fight-night-november-21-2026",
+   "date": "2026-11-21",
+   "section": "prelims",
+   "f1": "Jake Matthews",
+   "f2": "Tahir Abdullayev",
+   "o1": -251,
+   "o2": 205,
+   "capturedAt": "2026-11-22T12:00:00.000Z"
+  },
+  {
+   "slug": "ufc-fight-night-november-21-2026",
+   "date": "2026-11-21",
+   "section": "prelims",
+   "f1": "Nikolas Motta",
+   "f2": "Dom Mar Fan",
+   "o1": 144,
+   "o2": -173,
+   "capturedAt": "2026-11-22T12:00:00.000Z"
+  },
+  {
+   "slug": "ufc-fight-night-november-21-2026",
+   "date": "2026-11-21",
+   "section": "prelims",
+   "f1": "Diyar Nurgozhay",
+   "f2": "Alik Lorenz",
+   "o1": -256,
+   "o2": 208,
+   "capturedAt": "2026-11-22T12:00:00.000Z"
+  },
+  {
+   "slug": "ufc-fight-night-november-21-2026",
+   "date": "2026-11-21",
+   "section": "prelims",
+   "f1": "Shoaib Yousaf",
+   "f2": "John Mitchell",
+   "o1": 117,
+   "o2": -139,
+   "capturedAt": "2026-11-22T12:00:00.000Z"
+  },
+  {
+   "slug": "ufc-334",
+   "date": "2026-11-14",
+   "section": "maincard",
+   "f1": "Bilal Hasan",
+   "f2": "Luis Gurule",
+   "o1": -1087,
+   "o2": 683,
+   "capturedAt": "2026-11-15T12:00:00.000Z"
+  },
+  {
+   "slug": "ufc-334",
+   "date": "2026-11-14",
+   "section": "prelims",
+   "f1": "Stephen Thompson",
+   "f2": "Charles Radtke",
+   "o1": -133,
+   "o2": 111,
+   "capturedAt": "2026-11-15T12:00:00.000Z"
+  },
+  {
+   "slug": "ufc-334",
+   "date": "2026-11-14",
+   "section": "prelims",
+   "f1": "Drew Dober",
+   "f2": "Chris Duncan",
+   "o1": 156,
+   "o2": -187,
+   "capturedAt": "2026-11-15T12:00:00.000Z"
+  },
+  {
+   "slug": "ufc-334",
+   "date": "2026-11-14",
+   "section": "prelims",
+   "f1": "Jim Miller",
+   "f2": "Terrance McKinney",
+   "o1": 177,
+   "o2": -214,
+   "capturedAt": "2026-11-15T12:00:00.000Z"
+  },
+  {
+   "slug": "ufc-334",
+   "date": "2026-11-14",
+   "section": "prelims",
+   "f1": "Donte Johnson",
+   "f2": "Cesar Almeida",
+   "o1": -201,
+   "o2": 166,
+   "capturedAt": "2026-11-15T12:00:00.000Z"
+  },
+  {
+   "slug": "ufc-334",
+   "date": "2026-11-14",
+   "section": "prelims",
+   "f1": "Jared Gordon",
+   "f2": "Melquizael Costa",
+   "o1": 304,
+   "o2": -397,
+   "capturedAt": "2026-11-15T12:00:00.000Z"
+  },
+  {
+   "slug": "ufc-334",
+   "date": "2026-11-14",
+   "section": "prelims",
+   "f1": "Macy Chiasson",
+   "f2": "Bia Mesquita",
+   "o1": 207,
+   "o2": -251,
+   "capturedAt": "2026-11-15T12:00:00.000Z"
+  },
+  {
+   "slug": "ufc-334",
+   "date": "2026-11-14",
+   "section": "prelims",
+   "f1": "Alatengheili",
+   "f2": "Juan Diaz",
+   "o1": 331,
+   "o2": -431,
+   "capturedAt": "2026-11-15T12:00:00.000Z"
+  },
+  {
+   "slug": "ufc-334",
+   "date": "2026-11-14",
+   "section": "prelims",
+   "f1": "Evan Elder",
+   "f2": "Samuel Sanches",
+   "o1": -102,
+   "o2": -118,
+   "capturedAt": "2026-11-15T12:00:00.000Z"
   }
  ]
 }
