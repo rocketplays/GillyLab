@@ -1,9 +1,9 @@
 {
   "slug": "ufc-fight-night-december-05-2026",
-  "generatedAt": "2026-12-03T14:20:40.611Z",
+  "generatedAt": "2026-12-03T22:30:13.233Z",
   "slugs": [
     "israel-adesanya",
-    "shara-magomedov",
+    "roman-kopylov",
     "ian-machado-garry",
     "yaroslav-amosov",
     "luke-riley",
@@ -33,25 +33,25 @@
   ],
   "bouts": [
     {
-      "id": "espn-israel-adesanya-vs-shara-magomedov",
+      "id": "espn-israel-adesanya-vs-roman-kopylov",
       "f1": "Israel Adesanya",
-      "f2": "Shara Magomedov",
+      "f2": "Roman Kopylov",
       "ps1": "israel-adesanya",
-      "ps2": "shara-magomedov",
+      "ps2": "roman-kopylov",
       "wPts": {
-        "f1": 8.888177859126989,
-        "f2": 11.523553826133481
+        "f1": 8.753832086390913,
+        "f2": 11.787848251818932
       },
       "mPts": {
         "f1": {
-          "KO/TKO": 5,
+          "KO/TKO": 6,
           "Submission": 7,
           "Decision": 3
         },
         "f2": {
-          "KO/TKO": 3,
+          "KO/TKO": 2,
           "Submission": 7,
-          "Decision": 5
+          "Decision": 6
         }
       },
       "rPts": {
@@ -69,8 +69,8 @@
       "ps1": "ian-machado-garry",
       "ps2": "yaroslav-amosov",
       "wPts": {
-        "f1": 8.816199476016562,
-        "f2": 11.662124494175561
+        "f1": 8.844947748564758,
+        "f2": 11.605966516696071
       },
       "mPts": {
         "f1": {
@@ -87,7 +87,9 @@
       "rPts": {
         "1": 4,
         "2": 5,
-        "3": 6
+        "3": 6,
+        "4": 7,
+        "5": 8
       }
     },
     {
@@ -97,8 +99,8 @@
       "ps1": "luke-riley",
       "ps2": "gabriel-santos",
       "wPts": {
-        "f1": 9.557766832617688,
-        "f2": 10.495450201328362
+        "f1": 9.562934428675234,
+        "f2": 10.488973015369414
       },
       "mPts": {
         "f1": {
@@ -125,8 +127,8 @@
       "ps1": "levan-chokheli",
       "ps2": "islam-dulatov",
       "wPts": {
-        "f1": 11.565533605835832,
-        "f2": 8.865999667822937
+        "f1": 11.551043859393669,
+        "f2": 8.873617396194392
       },
       "mPts": {
         "f1": {
@@ -153,8 +155,8 @@
       "ps1": "mairon-santos",
       "ps2": "akbar-abdullaev",
       "wPts": {
-        "f1": 15.616019610380858,
-        "f2": 7.632643379905126
+        "f1": 15.420559240570736,
+        "f2": 7.667725875259862
       },
       "mPts": {
         "f1": {
@@ -181,8 +183,8 @@
       "ps1": "magomed-tuchalov",
       "ps2": "ion-cutelaba",
       "wPts": {
-        "f1": 8.666330791240847,
-        "f2": 11.973810071455027
+        "f1": 8.58813998208858,
+        "f2": 12.15025600725877
       },
       "mPts": {
         "f1": {
@@ -209,8 +211,8 @@
       "ps1": "uran-satybaldiev",
       "ps2": "ivan-gnizditskiy",
       "wPts": {
-        "f1": 9.204180767855645,
-        "f2": 10.986569889867056
+        "f1": 9.196781746246845,
+        "f2": 10.99796835771379
       },
       "mPts": {
         "f1": {
@@ -219,9 +221,9 @@
           "Decision": 6
         },
         "f2": {
-          "KO/TKO": 6,
+          "KO/TKO": 3,
           "Submission": 6,
-          "Decision": 4
+          "Decision": 6
         }
       },
       "rPts": {
@@ -237,8 +239,8 @@
       "ps1": "abdul-hussein",
       "ps2": "hecher-sosa",
       "wPts": {
-        "f1": 8.615999969532831,
-        "f2": 12.086217929538181
+        "f1": 8.609874572222488,
+        "f2": 12.100184226016113
       },
       "mPts": {
         "f1": {
@@ -265,8 +267,8 @@
       "ps1": "mateusz-rebecki",
       "ps2": "elves-brener",
       "wPts": {
-        "f1": 9.385465796303208,
-        "f2": 10.722367579199869
+        "f1": 9.347780675893803,
+        "f2": 10.775009330962922
       },
       "mPts": {
         "f1": {
@@ -293,8 +295,8 @@
       "ps1": "modestino-rodrigues",
       "ps2": "matthieu-letho-duclos",
       "wPts": {
-        "f1": 10.652143858067571,
-        "f2": 9.437034093779864
+        "f1": 10.619817350266246,
+        "f2": 9.461287276654291
       },
       "mPts": {
         "f1": {
@@ -321,8 +323,8 @@
       "ps1": "bruno-gustavo-da-silva",
       "ps2": "jafel-filho",
       "wPts": {
-        "f1": 10.668766507586051,
-        "f2": 9.424690511021687
+        "f1": 10.782160283957772,
+        "f2": 9.342724017106573
       },
       "mPts": {
         "f1": {
@@ -349,8 +351,8 @@
       "ps1": "pavel-andrusca",
       "ps2": "mehemmedeli-osmanli",
       "wPts": {
-        "f1": 9.370411008794445,
-        "f2": 10.74326072675734
+        "f1": 9.378909858133772,
+        "f2": 10.73144381226037
       },
       "mPts": {
         "f1": {
@@ -377,8 +379,8 @@
       "ps1": "marco-tulio",
       "ps2": "junyong-park",
       "wPts": {
-        "f1": 8.643433768041763,
-        "f2": 12.024434871272064
+        "f1": 8.649591248586884,
+        "f2": 12.010737695621598
       },
       "mPts": {
         "f1": {
@@ -405,14 +407,14 @@
       "ps1": "anvarbek-daniyalbekov",
       "ps2": "robert-bryczek",
       "wPts": {
-        "f1": 7.87669008002416,
-        "f2": 14.404792082322968
+        "f1": 7.834782006074777,
+        "f2": 14.590376465953181
       },
       "mPts": {
         "f1": {
-          "KO/TKO": 6,
-          "Submission": 6,
-          "Decision": 3
+          "KO/TKO": 4,
+          "Submission": 7,
+          "Decision": 4
         },
         "f2": {
           "KO/TKO": 3,
