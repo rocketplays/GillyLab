@@ -134255,11 +134255,19 @@ const GL_SHEET = (function () {
     // silently skipping the wait it used to do.
     if (document.fonts.load) {
       try {
+        // Pass a sample string WITH accented letters. load() with no text defaults
+        // to a space, which only fetches Google's base "latin" file; letters like
+        // ę/Ę/ł/ń live in the separate "latin-ext" file (unicode-range), which was
+        // never fetched, so the canvas drew them in the fallback face (deformed
+        // "Rębecki" on iOS). Sampling both subsets makes the browser load both.
+        const SAMPLE = 'Aa ĘęĄąŁłŃńŚśŹźŻżĆćÓóÁáÉéÍíÚúÑñÇçŠšŽžČčŘřĚěŮůÖöÜüß';
         await Promise.all([
-          document.fonts.load('800 104px "Barlow Condensed"'),
-          document.fonts.load('700 24px "Barlow Condensed"'),
-          document.fonts.load('400 27px "Barlow"'),
-          document.fonts.load('500 26px "Barlow"'),
+          document.fonts.load('800 104px "Barlow Condensed"', SAMPLE),
+          document.fonts.load('700 24px "Barlow Condensed"', SAMPLE),
+          document.fonts.load('600 24px "Barlow Condensed"', SAMPLE),
+          document.fonts.load('400 27px "Barlow"', SAMPLE),
+          document.fonts.load('500 26px "Barlow"', SAMPLE),
+          document.fonts.load('600 26px "Barlow"', SAMPLE),
         ]);
       } catch (e) { /* offline, blocked, or no such family — draw in the fallback */ }
     }
@@ -146963,7 +146971,15 @@ function openFighter(name, division, record, rank, initials, country, _skipPush)
   // Drawn on a canvas rather than rasterising the DOM: the card is only text and
   // rules, and html-to-canvas via <foreignObject> is unreliable in Safari — which
   // is exactly the browser that matters for "save to camera roll".
-  function plFontsReady() { return (document.fonts && document.fonts.ready) ? document.fonts.ready : Promise.resolve(); }
+  // load() with sample text that includes latin-ext letters (ę, ł, ń...) so the accented
+  // subset of Barlow is fetched too -- ready alone never starts a fetch (see GL_SHEET).
+  function plFontsReady() {
+    if (!(document.fonts && document.fonts.ready)) return Promise.resolve();
+    const S = 'Aa ĘęĄąŁłŃńŚśŹźŻżĆćÓóÁáÉéÍíÚúÑñÇçŠšŽžČčŘřĚěŮůÖöÜüß';
+    const loads = document.fonts.load ? ['400','500','600','700','800'].flatMap(w =>
+      [document.fonts.load(w + ' 24px "Barlow"', S), document.fonts.load(w + ' 24px "Barlow Condensed"', S)]) : [];
+    return Promise.allSettled(loads).then(() => document.fonts.ready);
+  }
   function plRoundRect(ctx, x, y, w, h, r) {
     ctx.beginPath();
     if (ctx.roundRect) { ctx.roundRect(x, y, w, h, r); return; }
