@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T20:00:41.044Z",
+ "generatedAt": "2026-12-05T20:26:43.118Z",
  "fighters": {
   "Shoaib Yousaf": {
    "history": [
@@ -4322,6 +4322,194 @@
       ]
      },
      "capturedAt": "2026-12-05T20:00:40.891Z"
+    }
+   ]
+  },
+  "Luke Riley": {
+   "history": [
+    {
+     "date": "Dec 5, 2026",
+     "opponent": "Gabriel Santos",
+     "result": "W",
+     "method": "Decision (Unanimous)",
+     "round": 3,
+     "time": "5:00",
+     "event": "UFC Fight Night: Adesanya vs Kopylov",
+     "org": "UFC"
+    }
+   ],
+   "stats": [
+    {
+     "date": "Dec 5, 2026",
+     "opponent": "Gabriel Santos",
+     "result": "W",
+     "f": {
+      "kd": 0,
+      "sigL": 87,
+      "sigA": 167,
+      "totL": 92,
+      "totA": 174,
+      "tdL": 0,
+      "tdA": 0,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "0:00",
+      "head": [
+       61,
+       140
+      ],
+      "body": [
+       22,
+       23
+      ],
+      "leg": [
+       4,
+       4
+      ],
+      "dist": [
+       81,
+       158
+      ],
+      "clinch": [
+       6,
+       9
+      ],
+      "ground": [
+       0,
+       0
+      ]
+     },
+     "o": {
+      "kd": 0,
+      "sigL": 52,
+      "sigA": 97,
+      "totL": 75,
+      "totA": 120,
+      "tdL": 4,
+      "tdA": 9,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "4:22",
+      "head": [
+       32,
+       67
+      ],
+      "body": [
+       12,
+       17
+      ],
+      "leg": [
+       8,
+       13
+      ],
+      "dist": [
+       42,
+       85
+      ],
+      "clinch": [
+       5,
+       7
+      ],
+      "ground": [
+       5,
+       5
+      ]
+     },
+     "capturedAt": "2026-12-05T20:26:42.971Z"
+    }
+   ]
+  },
+  "Gabriel Santos": {
+   "history": [
+    {
+     "date": "Dec 5, 2026",
+     "opponent": "Luke Riley",
+     "result": "L",
+     "method": "Decision (Unanimous)",
+     "round": 3,
+     "time": "5:00",
+     "event": "UFC Fight Night: Adesanya vs Kopylov",
+     "org": "UFC"
+    }
+   ],
+   "stats": [
+    {
+     "date": "Dec 5, 2026",
+     "opponent": "Luke Riley",
+     "result": "L",
+     "f": {
+      "kd": 0,
+      "sigL": 52,
+      "sigA": 97,
+      "totL": 75,
+      "totA": 120,
+      "tdL": 4,
+      "tdA": 9,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "4:22",
+      "head": [
+       32,
+       67
+      ],
+      "body": [
+       12,
+       17
+      ],
+      "leg": [
+       8,
+       13
+      ],
+      "dist": [
+       42,
+       85
+      ],
+      "clinch": [
+       5,
+       7
+      ],
+      "ground": [
+       5,
+       5
+      ]
+     },
+     "o": {
+      "kd": 0,
+      "sigL": 87,
+      "sigA": 167,
+      "totL": 92,
+      "totA": 174,
+      "tdL": 0,
+      "tdA": 0,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "0:00",
+      "head": [
+       61,
+       140
+      ],
+      "body": [
+       22,
+       23
+      ],
+      "leg": [
+       4,
+       4
+      ],
+      "dist": [
+       81,
+       158
+      ],
+      "clinch": [
+       6,
+       9
+      ],
+      "ground": [
+       0,
+       0
+      ]
+     },
+     "capturedAt": "2026-12-05T20:26:42.971Z"
     }
    ]
   }
