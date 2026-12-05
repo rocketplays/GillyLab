@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T15:29:05.684Z",
+ "generatedAt": "2026-12-05T15:55:01.259Z",
  "fighters": {
   "Shoaib Yousaf": {
    "history": [
@@ -2442,6 +2442,194 @@
       ]
      },
      "capturedAt": "2026-12-05T15:29:05.522Z"
+    }
+   ]
+  },
+  "Marco Tulio": {
+   "history": [
+    {
+     "date": "Dec 5, 2026",
+     "opponent": "JunYong Park",
+     "result": "L",
+     "method": "Decision (Split)",
+     "round": 3,
+     "time": "5:00",
+     "event": "UFC Fight Night: Adesanya vs Kopylov",
+     "org": "UFC"
+    }
+   ],
+   "stats": [
+    {
+     "date": "Dec 5, 2026",
+     "opponent": "JunYong Park",
+     "result": "L",
+     "f": {
+      "kd": 0,
+      "sigL": 27,
+      "sigA": 66,
+      "totL": 48,
+      "totA": 92,
+      "tdL": 0,
+      "tdA": 0,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "0:41",
+      "head": [
+       10,
+       48
+      ],
+      "body": [
+       16,
+       17
+      ],
+      "leg": [
+       1,
+       1
+      ],
+      "dist": [
+       26,
+       59
+      ],
+      "clinch": [
+       1,
+       1
+      ],
+      "ground": [
+       0,
+       6
+      ]
+     },
+     "o": {
+      "kd": 0,
+      "sigL": 31,
+      "sigA": 69,
+      "totL": 75,
+      "totA": 128,
+      "tdL": 6,
+      "tdA": 8,
+      "sub": 1,
+      "rev": 0,
+      "ctrl": "10:21",
+      "head": [
+       30,
+       66
+      ],
+      "body": [
+       1,
+       3
+      ],
+      "leg": [
+       0,
+       0
+      ],
+      "dist": [
+       13,
+       43
+      ],
+      "clinch": [
+       0,
+       1
+      ],
+      "ground": [
+       18,
+       25
+      ]
+     },
+     "capturedAt": "2026-12-05T15:55:01.103Z"
+    }
+   ]
+  },
+  "JunYong Park": {
+   "history": [
+    {
+     "date": "Dec 5, 2026",
+     "opponent": "Marco Tulio",
+     "result": "W",
+     "method": "Decision (Split)",
+     "round": 3,
+     "time": "5:00",
+     "event": "UFC Fight Night: Adesanya vs Kopylov",
+     "org": "UFC"
+    }
+   ],
+   "stats": [
+    {
+     "date": "Dec 5, 2026",
+     "opponent": "Marco Tulio",
+     "result": "W",
+     "f": {
+      "kd": 0,
+      "sigL": 31,
+      "sigA": 69,
+      "totL": 75,
+      "totA": 128,
+      "tdL": 6,
+      "tdA": 8,
+      "sub": 1,
+      "rev": 0,
+      "ctrl": "10:21",
+      "head": [
+       30,
+       66
+      ],
+      "body": [
+       1,
+       3
+      ],
+      "leg": [
+       0,
+       0
+      ],
+      "dist": [
+       13,
+       43
+      ],
+      "clinch": [
+       0,
+       1
+      ],
+      "ground": [
+       18,
+       25
+      ]
+     },
+     "o": {
+      "kd": 0,
+      "sigL": 27,
+      "sigA": 66,
+      "totL": 48,
+      "totA": 92,
+      "tdL": 0,
+      "tdA": 0,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "0:41",
+      "head": [
+       10,
+       48
+      ],
+      "body": [
+       16,
+       17
+      ],
+      "leg": [
+       1,
+       1
+      ],
+      "dist": [
+       26,
+       59
+      ],
+      "clinch": [
+       1,
+       1
+      ],
+      "ground": [
+       0,
+       6
+      ]
+     },
+     "capturedAt": "2026-12-05T15:55:01.103Z"
     }
    ]
   }
