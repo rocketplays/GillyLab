@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T20:26:43.118Z",
+ "generatedAt": "2026-12-05T20:57:15.885Z",
  "fighters": {
   "Shoaib Yousaf": {
    "history": [
@@ -4510,6 +4510,194 @@
       ]
      },
      "capturedAt": "2026-12-05T20:26:42.971Z"
+    }
+   ]
+  },
+  "Ian Machado Garry": {
+   "history": [
+    {
+     "date": "Dec 5, 2026",
+     "opponent": "Yaroslav Amosov",
+     "result": "W",
+     "method": "KO/TKO (Punches)",
+     "round": 4,
+     "time": "1:12",
+     "event": "UFC Fight Night: Adesanya vs Kopylov",
+     "org": "UFC"
+    }
+   ],
+   "stats": [
+    {
+     "date": "Dec 5, 2026",
+     "opponent": "Yaroslav Amosov",
+     "result": "W",
+     "f": {
+      "kd": 0,
+      "sigL": 43,
+      "sigA": 87,
+      "totL": 85,
+      "totA": 129,
+      "tdL": 0,
+      "tdA": 0,
+      "sub": 2,
+      "rev": 1,
+      "ctrl": "0:20",
+      "head": [
+       26,
+       60
+      ],
+      "body": [
+       11,
+       16
+      ],
+      "leg": [
+       6,
+       11
+      ],
+      "dist": [
+       31,
+       75
+      ],
+      "clinch": [
+       7,
+       7
+      ],
+      "ground": [
+       5,
+       5
+      ]
+     },
+     "o": {
+      "kd": 0,
+      "sigL": 18,
+      "sigA": 72,
+      "totL": 29,
+      "totA": 90,
+      "tdL": 8,
+      "tdA": 19,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "7:21",
+      "head": [
+       12,
+       61
+      ],
+      "body": [
+       1,
+       4
+      ],
+      "leg": [
+       5,
+       7
+      ],
+      "dist": [
+       18,
+       72
+      ],
+      "clinch": [
+       0,
+       0
+      ],
+      "ground": [
+       0,
+       0
+      ]
+     },
+     "capturedAt": "2026-12-05T20:57:15.737Z"
+    }
+   ]
+  },
+  "Yaroslav Amosov": {
+   "history": [
+    {
+     "date": "Dec 5, 2026",
+     "opponent": "Ian Machado Garry",
+     "result": "L",
+     "method": "KO/TKO (Punches)",
+     "round": 4,
+     "time": "1:12",
+     "event": "UFC Fight Night: Adesanya vs Kopylov",
+     "org": "UFC"
+    }
+   ],
+   "stats": [
+    {
+     "date": "Dec 5, 2026",
+     "opponent": "Ian Machado Garry",
+     "result": "L",
+     "f": {
+      "kd": 0,
+      "sigL": 18,
+      "sigA": 72,
+      "totL": 29,
+      "totA": 90,
+      "tdL": 8,
+      "tdA": 19,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "7:21",
+      "head": [
+       12,
+       61
+      ],
+      "body": [
+       1,
+       4
+      ],
+      "leg": [
+       5,
+       7
+      ],
+      "dist": [
+       18,
+       72
+      ],
+      "clinch": [
+       0,
+       0
+      ],
+      "ground": [
+       0,
+       0
+      ]
+     },
+     "o": {
+      "kd": 0,
+      "sigL": 43,
+      "sigA": 87,
+      "totL": 85,
+      "totA": 129,
+      "tdL": 0,
+      "tdA": 0,
+      "sub": 2,
+      "rev": 1,
+      "ctrl": "0:20",
+      "head": [
+       26,
+       60
+      ],
+      "body": [
+       11,
+       16
+      ],
+      "leg": [
+       6,
+       11
+      ],
+      "dist": [
+       31,
+       75
+      ],
+      "clinch": [
+       7,
+       7
+      ],
+      "ground": [
+       5,
+       5
+      ]
+     },
+     "capturedAt": "2026-12-05T20:57:15.737Z"
     }
    ]
   }
