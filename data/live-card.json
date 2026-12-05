@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T16:25:57.885Z",
+ "generatedAt": "2026-12-05T16:41:54.508Z",
  "fighters": {
   "Shoaib Yousaf": {
    "history": [
@@ -2818,6 +2818,194 @@
       ]
      },
      "capturedAt": "2026-12-05T16:25:57.740Z"
+    }
+   ]
+  },
+  "Bruno Silva": {
+   "history": [
+    {
+     "date": "Dec 5, 2026",
+     "opponent": "Jafel Filho",
+     "result": "L",
+     "method": "Submission (Triangle Choke)",
+     "round": 1,
+     "time": "3:23",
+     "event": "UFC Fight Night: Adesanya vs Kopylov",
+     "org": "UFC"
+    }
+   ],
+   "stats": [
+    {
+     "date": "Dec 5, 2026",
+     "opponent": "Jafel Filho",
+     "result": "L",
+     "f": {
+      "kd": 0,
+      "sigL": 5,
+      "sigA": 12,
+      "totL": 7,
+      "totA": 22,
+      "tdL": 1,
+      "tdA": 1,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "1:41",
+      "head": [
+       2,
+       9
+      ],
+      "body": [
+       2,
+       2
+      ],
+      "leg": [
+       1,
+       1
+      ],
+      "dist": [
+       4,
+       11
+      ],
+      "clinch": [
+       1,
+       1
+      ],
+      "ground": [
+       0,
+       0
+      ]
+     },
+     "o": {
+      "kd": 0,
+      "sigL": 7,
+      "sigA": 18,
+      "totL": 31,
+      "totA": 47,
+      "tdL": 0,
+      "tdA": 1,
+      "sub": 2,
+      "rev": 0,
+      "ctrl": "0:00",
+      "head": [
+       3,
+       11
+      ],
+      "body": [
+       4,
+       6
+      ],
+      "leg": [
+       0,
+       1
+      ],
+      "dist": [
+       3,
+       13
+      ],
+      "clinch": [
+       4,
+       5
+      ],
+      "ground": [
+       0,
+       0
+      ]
+     },
+     "capturedAt": "2026-12-05T16:41:54.355Z"
+    }
+   ]
+  },
+  "Jafel Filho": {
+   "history": [
+    {
+     "date": "Dec 5, 2026",
+     "opponent": "Bruno Silva",
+     "result": "W",
+     "method": "Submission (Triangle Choke)",
+     "round": 1,
+     "time": "3:23",
+     "event": "UFC Fight Night: Adesanya vs Kopylov",
+     "org": "UFC"
+    }
+   ],
+   "stats": [
+    {
+     "date": "Dec 5, 2026",
+     "opponent": "Bruno Silva",
+     "result": "W",
+     "f": {
+      "kd": 0,
+      "sigL": 7,
+      "sigA": 18,
+      "totL": 31,
+      "totA": 47,
+      "tdL": 0,
+      "tdA": 1,
+      "sub": 2,
+      "rev": 0,
+      "ctrl": "0:00",
+      "head": [
+       3,
+       11
+      ],
+      "body": [
+       4,
+       6
+      ],
+      "leg": [
+       0,
+       1
+      ],
+      "dist": [
+       3,
+       13
+      ],
+      "clinch": [
+       4,
+       5
+      ],
+      "ground": [
+       0,
+       0
+      ]
+     },
+     "o": {
+      "kd": 0,
+      "sigL": 5,
+      "sigA": 12,
+      "totL": 7,
+      "totA": 22,
+      "tdL": 1,
+      "tdA": 1,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "1:41",
+      "head": [
+       2,
+       9
+      ],
+      "body": [
+       2,
+       2
+      ],
+      "leg": [
+       1,
+       1
+      ],
+      "dist": [
+       4,
+       11
+      ],
+      "clinch": [
+       1,
+       1
+      ],
+      "ground": [
+       0,
+       0
+      ]
+     },
+     "capturedAt": "2026-12-05T16:41:54.355Z"
     }
    ]
   }
