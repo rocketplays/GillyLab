@@ -1,6 +1,125 @@
 {
-  "generatedAt": "2026-12-05T21:13:11.853Z",
+  "generatedAt": "2026-12-05T22:38:12.012Z",
   "events": [
+    {
+      "slug": "ufc-fight-night-december-05-2026",
+      "name": "UFC Fight Night: Adesanya vs Kopylov",
+      "date": "2026-12-05",
+      "bouts": [
+        {
+          "f1": "Israel Adesanya",
+          "f2": "Roman Kopylov",
+          "winner": "Roman Kopylov",
+          "method": "Decision - Unanimous",
+          "round": 5,
+          "voided": false
+        },
+        {
+          "f1": "Ian Machado Garry",
+          "f2": "Yaroslav Amosov",
+          "winner": "Ian Machado Garry",
+          "method": "KO/TKO",
+          "round": 4,
+          "voided": false
+        },
+        {
+          "f1": "Luke Riley",
+          "f2": "Gabriel Santos",
+          "winner": "Luke Riley",
+          "method": "Decision - Unanimous",
+          "round": 3,
+          "voided": false
+        },
+        {
+          "f1": "Levan Chokheli",
+          "f2": "Islam Dulatov",
+          "winner": "Levan Chokheli",
+          "method": "Decision - Split",
+          "round": 3,
+          "voided": false
+        },
+        {
+          "f1": "Mairon Santos",
+          "f2": "Akbar Abdullaev",
+          "winner": "Mairon Santos",
+          "method": "KO/TKO",
+          "round": 2,
+          "voided": false
+        },
+        {
+          "f1": "Magomed Tuchalov",
+          "f2": "Ion Cutelaba",
+          "winner": "Magomed Tuchalov",
+          "method": "Decision - Split",
+          "round": 3,
+          "voided": false
+        },
+        {
+          "f1": "Uran Satybaldiev",
+          "f2": "Ivan Gnizditskiy",
+          "winner": "Uran Satybaldiev",
+          "method": "KO/TKO",
+          "round": 2,
+          "voided": false
+        },
+        {
+          "f1": "Abdul Hussein",
+          "f2": "Hecher Sosa",
+          "winner": "Abdul Hussein",
+          "method": "Decision - Unanimous",
+          "round": 3,
+          "voided": false
+        },
+        {
+          "f1": "Mateusz Rębecki",
+          "f2": "Elves Brener",
+          "winner": "Elves Brener",
+          "method": "KO/TKO",
+          "round": 2,
+          "voided": false
+        },
+        {
+          "f1": "Modestino Rodrigues",
+          "f2": "Matthieu Letho Duclos",
+          "winner": "Matthieu Letho Duclos",
+          "method": "Decision - Unanimous",
+          "round": 3,
+          "voided": false
+        },
+        {
+          "f1": "Bruno Silva",
+          "f2": "Jafel Filho",
+          "winner": "Jafel Filho",
+          "method": "Submission",
+          "round": 1,
+          "voided": false
+        },
+        {
+          "f1": "Pavel Andrusca",
+          "f2": "Mehemmedeli Osmanli",
+          "winner": "Pavel Andrusca",
+          "method": "Decision - Split",
+          "round": 3,
+          "voided": false
+        },
+        {
+          "f1": "Marco Tulio",
+          "f2": "JunYong Park",
+          "winner": "JunYong Park",
+          "method": "Decision - Split",
+          "round": 3,
+          "voided": false
+        },
+        {
+          "f1": "Anvarbek Daniyalbekov",
+          "f2": "Robert Bryczek",
+          "winner": "Anvarbek Daniyalbekov",
+          "method": "Decision - Unanimous",
+          "round": 3,
+          "voided": false
+        }
+      ]
+    },
     {
       "slug": "ufc-fight-night-november-21-2026",
       "name": "UFC Fight Night: Procházka vs. Stirling",
@@ -3581,106 +3700,6 @@
           "winner": "Talita Alencar",
           "method": "Decision - Unanimous",
           "round": 3,
-          "voided": false
-        }
-      ]
-    },
-    {
-      "slug": "ufc-fight-night-april-18-2026",
-      "name": "UFC Fight Night: Burns vs. Malott",
-      "date": "2026-04-19",
-      "bouts": [
-        {
-          "f1": "Gilbert Burns",
-          "f2": "Mike Malott",
-          "winner": "Mike Malott",
-          "method": "KO/TKO",
-          "round": 3,
-          "voided": false
-        },
-        {
-          "f1": "Kyler Phillips",
-          "f2": "Charles Jourdain",
-          "winner": "Charles Jourdain",
-          "method": "Decision - Unanimous",
-          "round": 3,
-          "voided": false
-        },
-        {
-          "f1": "Mandel Nallo",
-          "f2": "Jai Herbert",
-          "winner": "Jai Herbert",
-          "method": "KO/TKO",
-          "round": 1,
-          "voided": false
-        },
-        {
-          "f1": "Jasmine Jasudavicius",
-          "f2": "Karine Silva",
-          "winner": "Jasmine Jasudavicius",
-          "method": "Decision - Unanimous",
-          "round": 3,
-          "voided": false
-        },
-        {
-          "f1": "Thiago Moisés",
-          "f2": "Gauge Young",
-          "winner": "Gauge Young",
-          "method": "Decision - Split",
-          "round": 3,
-          "voided": false
-        },
-        {
-          "f1": "Dennis Buzukja",
-          "f2": "Marcio Barbosa",
-          "winner": "Marcio Barbosa",
-          "method": "KO/TKO",
-          "round": 1,
-          "voided": false
-        },
-        {
-          "f1": "Julien LeBlanc",
-          "f2": "Robert Valentin",
-          "winner": "Robert Valentin",
-          "method": "Submission",
-          "round": 1,
-          "voided": false
-        },
-        {
-          "f1": "Tanner Boser",
-          "f2": "Gokhan Saricam",
-          "winner": "Gokhan Saricam",
-          "method": "KO/TKO",
-          "round": 2,
-          "voided": false
-        },
-        {
-          "f1": "Melissa Croden",
-          "f2": "Daria Zhelezniakova",
-          "winner": "Melissa Croden",
-          "method": "Decision - Unanimous",
-          "round": 3,
-          "voided": false
-        },
-        {
-          "f1": "JJ Aldrich",
-          "f2": "Jamey-Lyn Horth",
-          "winner": "JJ Aldrich",
-          "method": "Decision - Unanimous",
-          "round": 3,
-          "voided": false
-        },
-        {
-          "f1": "John Castaneda",
-          "f2": "Mark Vologdin",
-          "voided": true
-        },
-        {
-          "f1": "Jamie Siraj",
-          "f2": "John Yannis",
-          "winner": "John Yannis",
-          "method": "KO/TKO",
-          "round": 1,
           "voided": false
         }
       ]
