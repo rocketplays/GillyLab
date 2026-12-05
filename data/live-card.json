@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T20:57:15.885Z",
+ "generatedAt": "2026-12-05T21:02:44.130Z",
  "fighters": {
   "Shoaib Yousaf": {
    "history": [
@@ -4521,7 +4521,7 @@
      "result": "W",
      "method": "KO/TKO (Punches)",
      "round": 4,
-     "time": "1:12",
+     "time": "3:48",
      "event": "UFC Fight Night: Adesanya vs Kopylov",
      "org": "UFC"
     }
@@ -4533,10 +4533,10 @@
      "result": "W",
      "f": {
       "kd": 0,
-      "sigL": 43,
-      "sigA": 87,
-      "totL": 85,
-      "totA": 129,
+      "sigL": 50,
+      "sigA": 91,
+      "totL": 95,
+      "totA": 136,
       "tdL": 0,
       "tdA": 0,
       "sub": 2,
@@ -4544,33 +4544,33 @@
       "ctrl": "0:20",
       "head": [
        26,
-       60
+       62
       ],
       "body": [
-       11,
+       13,
        16
       ],
       "leg": [
-       6,
-       11
+       11,
+       13
       ],
       "dist": [
-       31,
-       75
+       39,
+       80
       ],
       "clinch": [
-       7,
-       7
+       1,
+       1
       ],
       "ground": [
-       5,
-       5
+       10,
+       10
       ]
      },
      "o": {
       "kd": 0,
-      "sigL": 18,
-      "sigA": 72,
+      "sigL": 16,
+      "sigA": 70,
       "totL": 29,
       "totA": 90,
       "tdL": 8,
@@ -4579,20 +4579,20 @@
       "rev": 0,
       "ctrl": "7:21",
       "head": [
-       12,
-       61
+       11,
+       59
       ],
       "body": [
        1,
        4
       ],
       "leg": [
-       5,
+       4,
        7
       ],
       "dist": [
-       18,
-       72
+       16,
+       70
       ],
       "clinch": [
        0,
@@ -4615,7 +4615,7 @@
      "result": "L",
      "method": "KO/TKO (Punches)",
      "round": 4,
-     "time": "1:12",
+     "time": "3:48",
      "event": "UFC Fight Night: Adesanya vs Kopylov",
      "org": "UFC"
     }
@@ -4627,8 +4627,8 @@
      "result": "L",
      "f": {
       "kd": 0,
-      "sigL": 18,
-      "sigA": 72,
+      "sigL": 16,
+      "sigA": 70,
       "totL": 29,
       "totA": 90,
       "tdL": 8,
@@ -4637,20 +4637,20 @@
       "rev": 0,
       "ctrl": "7:21",
       "head": [
-       12,
-       61
+       11,
+       59
       ],
       "body": [
        1,
        4
       ],
       "leg": [
-       5,
+       4,
        7
       ],
       "dist": [
-       18,
-       72
+       16,
+       70
       ],
       "clinch": [
        0,
@@ -4663,10 +4663,10 @@
      },
      "o": {
       "kd": 0,
-      "sigL": 43,
-      "sigA": 87,
-      "totL": 85,
-      "totA": 129,
+      "sigL": 50,
+      "sigA": 91,
+      "totL": 95,
+      "totA": 136,
       "tdL": 0,
       "tdA": 0,
       "sub": 2,
@@ -4674,27 +4674,27 @@
       "ctrl": "0:20",
       "head": [
        26,
-       60
+       62
       ],
       "body": [
-       11,
+       13,
        16
       ],
       "leg": [
-       6,
-       11
+       11,
+       13
       ],
       "dist": [
-       31,
-       75
+       39,
+       80
       ],
       "clinch": [
-       7,
-       7
+       1,
+       1
       ],
       "ground": [
-       5,
-       5
+       10,
+       10
       ]
      },
      "capturedAt": "2026-12-05T20:57:15.737Z"
