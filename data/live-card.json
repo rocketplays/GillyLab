@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T18:27:15.966Z",
+ "generatedAt": "2026-12-05T18:53:14.144Z",
  "fighters": {
   "Shoaib Yousaf": {
    "history": [
@@ -3758,6 +3758,194 @@
       ]
      },
      "capturedAt": "2026-12-05T18:11:40.662Z"
+    }
+   ]
+  },
+  "Magomed Tuchalov": {
+   "history": [
+    {
+     "date": "Dec 5, 2026",
+     "opponent": "Ion Cutelaba",
+     "result": "W",
+     "method": "Decision (Split)",
+     "round": 3,
+     "time": "5:00",
+     "event": "UFC Fight Night: Adesanya vs Kopylov",
+     "org": "UFC"
+    }
+   ],
+   "stats": [
+    {
+     "date": "Dec 5, 2026",
+     "opponent": "Ion Cutelaba",
+     "result": "W",
+     "f": {
+      "kd": 0,
+      "sigL": 34,
+      "sigA": 75,
+      "totL": 50,
+      "totA": 92,
+      "tdL": 3,
+      "tdA": 6,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "1:49",
+      "head": [
+       23,
+       60
+      ],
+      "body": [
+       5,
+       9
+      ],
+      "leg": [
+       6,
+       6
+      ],
+      "dist": [
+       28,
+       68
+      ],
+      "clinch": [
+       6,
+       7
+      ],
+      "ground": [
+       0,
+       0
+      ]
+     },
+     "o": {
+      "kd": 0,
+      "sigL": 45,
+      "sigA": 157,
+      "totL": 80,
+      "totA": 193,
+      "tdL": 0,
+      "tdA": 5,
+      "sub": 0,
+      "rev": 1,
+      "ctrl": "1:54",
+      "head": [
+       22,
+       109
+      ],
+      "body": [
+       16,
+       22
+      ],
+      "leg": [
+       7,
+       26
+      ],
+      "dist": [
+       28,
+       130
+      ],
+      "clinch": [
+       16,
+       26
+      ],
+      "ground": [
+       1,
+       1
+      ]
+     },
+     "capturedAt": "2026-12-05T18:53:13.990Z"
+    }
+   ]
+  },
+  "Ion Cutelaba": {
+   "history": [
+    {
+     "date": "Dec 5, 2026",
+     "opponent": "Magomed Tuchalov",
+     "result": "L",
+     "method": "Decision (Split)",
+     "round": 3,
+     "time": "5:00",
+     "event": "UFC Fight Night: Adesanya vs Kopylov",
+     "org": "UFC"
+    }
+   ],
+   "stats": [
+    {
+     "date": "Dec 5, 2026",
+     "opponent": "Magomed Tuchalov",
+     "result": "L",
+     "f": {
+      "kd": 0,
+      "sigL": 45,
+      "sigA": 157,
+      "totL": 80,
+      "totA": 193,
+      "tdL": 0,
+      "tdA": 5,
+      "sub": 0,
+      "rev": 1,
+      "ctrl": "1:54",
+      "head": [
+       22,
+       109
+      ],
+      "body": [
+       16,
+       22
+      ],
+      "leg": [
+       7,
+       26
+      ],
+      "dist": [
+       28,
+       130
+      ],
+      "clinch": [
+       16,
+       26
+      ],
+      "ground": [
+       1,
+       1
+      ]
+     },
+     "o": {
+      "kd": 0,
+      "sigL": 34,
+      "sigA": 75,
+      "totL": 50,
+      "totA": 92,
+      "tdL": 3,
+      "tdA": 6,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "1:49",
+      "head": [
+       23,
+       60
+      ],
+      "body": [
+       5,
+       9
+      ],
+      "leg": [
+       6,
+       6
+      ],
+      "dist": [
+       28,
+       68
+      ],
+      "clinch": [
+       6,
+       7
+      ],
+      "ground": [
+       0,
+       0
+      ]
+     },
+     "capturedAt": "2026-12-05T18:53:13.990Z"
     }
    ]
   }
