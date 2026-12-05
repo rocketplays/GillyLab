@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T17:55:43.207Z",
+ "generatedAt": "2026-12-05T18:11:40.811Z",
  "fighters": {
   "Shoaib Yousaf": {
    "history": [
@@ -3405,74 +3405,74 @@
      "result": "W",
      "f": {
       "kd": 0,
-      "sigL": 102,
-      "sigA": 169,
-      "totL": 115,
-      "totA": 182,
+      "sigL": 93,
+      "sigA": 183,
+      "totL": 109,
+      "totA": 203,
       "tdL": 6,
       "tdA": 13,
       "sub": 0,
       "rev": 0,
-      "ctrl": "3:59",
+      "ctrl": "4:06",
       "head": [
-       63,
-       118
+       55,
+       127
       ],
       "body": [
-       21,
-       23
+       22,
+       29
       ],
       "leg": [
-       18,
-       28
+       16,
+       27
       ],
       "dist": [
-       94,
-       156
+       71,
+       147
       ],
       "clinch": [
-       7,
-       12
+       22,
+       36
       ],
       "ground": [
-       1,
-       1
+       0,
+       0
       ]
      },
      "o": {
       "kd": 0,
-      "sigL": 73,
-      "sigA": 216,
-      "totL": 87,
-      "totA": 232,
+      "sigL": 65,
+      "sigA": 192,
+      "totL": 83,
+      "totA": 216,
       "tdL": 0,
       "tdA": 0,
       "sub": 0,
       "rev": 0,
       "ctrl": "0:17",
       "head": [
-       51,
-       180
+       44,
+       156
       ],
       "body": [
        9,
-       17
+       18
       ],
       "leg": [
-       13,
-       19
+       12,
+       18
       ],
       "dist": [
-       67,
-       201
+       50,
+       161
       ],
       "clinch": [
-       6,
-       13
+       15,
+       31
       ],
       "ground": [
        0,
-       2
+       0
       ]
      },
      "capturedAt": "2026-12-05T17:55:43.052Z"
@@ -3499,77 +3499,265 @@
      "result": "L",
      "f": {
       "kd": 0,
-      "sigL": 73,
-      "sigA": 216,
-      "totL": 87,
-      "totA": 232,
+      "sigL": 65,
+      "sigA": 192,
+      "totL": 83,
+      "totA": 216,
       "tdL": 0,
       "tdA": 0,
       "sub": 0,
       "rev": 0,
       "ctrl": "0:17",
       "head": [
-       51,
-       180
+       44,
+       156
       ],
       "body": [
        9,
-       17
+       18
       ],
       "leg": [
-       13,
-       19
+       12,
+       18
       ],
       "dist": [
-       67,
-       201
+       50,
+       161
       ],
       "clinch": [
-       6,
-       13
+       15,
+       31
       ],
       "ground": [
        0,
-       2
+       0
       ]
      },
      "o": {
       "kd": 0,
-      "sigL": 102,
-      "sigA": 169,
-      "totL": 115,
-      "totA": 182,
+      "sigL": 93,
+      "sigA": 183,
+      "totL": 109,
+      "totA": 203,
       "tdL": 6,
       "tdA": 13,
       "sub": 0,
       "rev": 0,
-      "ctrl": "3:59",
+      "ctrl": "4:06",
       "head": [
-       63,
-       118
+       55,
+       127
       ],
       "body": [
-       21,
-       23
+       22,
+       29
       ],
       "leg": [
-       18,
-       28
+       16,
+       27
       ],
       "dist": [
-       94,
-       156
+       71,
+       147
       ],
       "clinch": [
-       7,
-       12
+       22,
+       36
       ],
       "ground": [
-       1,
-       1
+       0,
+       0
       ]
      },
      "capturedAt": "2026-12-05T17:55:43.052Z"
+    }
+   ]
+  },
+  "Uran Satybaldiev": {
+   "history": [
+    {
+     "date": "Dec 5, 2026",
+     "opponent": "Ivan Gnizditskiy",
+     "result": "W",
+     "method": "KO/TKO (Punches)",
+     "round": 2,
+     "time": "4:03",
+     "event": "UFC Fight Night: Adesanya vs Kopylov",
+     "org": "UFC"
+    }
+   ],
+   "stats": [
+    {
+     "date": "Dec 5, 2026",
+     "opponent": "Ivan Gnizditskiy",
+     "result": "W",
+     "f": {
+      "kd": 0,
+      "sigL": 41,
+      "sigA": 67,
+      "totL": 50,
+      "totA": 82,
+      "tdL": 4,
+      "tdA": 4,
+      "sub": 0,
+      "rev": 1,
+      "ctrl": "4:18",
+      "head": [
+       34,
+       57
+      ],
+      "body": [
+       2,
+       3
+      ],
+      "leg": [
+       5,
+       7
+      ],
+      "dist": [
+       11,
+       34
+      ],
+      "clinch": [
+       1,
+       2
+      ],
+      "ground": [
+       29,
+       31
+      ]
+     },
+     "o": {
+      "kd": 0,
+      "sigL": 24,
+      "sigA": 52,
+      "totL": 47,
+      "totA": 76,
+      "tdL": 0,
+      "tdA": 0,
+      "sub": 1,
+      "rev": 1,
+      "ctrl": "1:56",
+      "head": [
+       13,
+       38
+      ],
+      "body": [
+       9,
+       12
+      ],
+      "leg": [
+       2,
+       2
+      ],
+      "dist": [
+       14,
+       39
+      ],
+      "clinch": [
+       1,
+       2
+      ],
+      "ground": [
+       9,
+       11
+      ]
+     },
+     "capturedAt": "2026-12-05T18:11:40.662Z"
+    }
+   ]
+  },
+  "Ivan Gnizditskiy": {
+   "history": [
+    {
+     "date": "Dec 5, 2026",
+     "opponent": "Uran Satybaldiev",
+     "result": "L",
+     "method": "KO/TKO (Punches)",
+     "round": 2,
+     "time": "4:03",
+     "event": "UFC Fight Night: Adesanya vs Kopylov",
+     "org": "UFC"
+    }
+   ],
+   "stats": [
+    {
+     "date": "Dec 5, 2026",
+     "opponent": "Uran Satybaldiev",
+     "result": "L",
+     "f": {
+      "kd": 0,
+      "sigL": 24,
+      "sigA": 52,
+      "totL": 47,
+      "totA": 76,
+      "tdL": 0,
+      "tdA": 0,
+      "sub": 1,
+      "rev": 1,
+      "ctrl": "1:56",
+      "head": [
+       13,
+       38
+      ],
+      "body": [
+       9,
+       12
+      ],
+      "leg": [
+       2,
+       2
+      ],
+      "dist": [
+       14,
+       39
+      ],
+      "clinch": [
+       1,
+       2
+      ],
+      "ground": [
+       9,
+       11
+      ]
+     },
+     "o": {
+      "kd": 0,
+      "sigL": 41,
+      "sigA": 67,
+      "totL": 50,
+      "totA": 82,
+      "tdL": 4,
+      "tdA": 4,
+      "sub": 0,
+      "rev": 1,
+      "ctrl": "4:18",
+      "head": [
+       34,
+       57
+      ],
+      "body": [
+       2,
+       3
+      ],
+      "leg": [
+       5,
+       7
+      ],
+      "dist": [
+       11,
+       34
+      ],
+      "clinch": [
+       1,
+       2
+      ],
+      "ground": [
+       29,
+       31
+      ]
+     },
+     "capturedAt": "2026-12-05T18:11:40.662Z"
     }
    ]
   }
