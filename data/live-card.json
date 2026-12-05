@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T17:29:41.782Z",
+ "generatedAt": "2026-12-05T17:55:43.207Z",
  "fighters": {
   "Shoaib Yousaf": {
    "history": [
@@ -3382,6 +3382,194 @@
       ]
      },
      "capturedAt": "2026-12-05T17:24:14.684Z"
+    }
+   ]
+  },
+  "Abdul Hussein": {
+   "history": [
+    {
+     "date": "Dec 5, 2026",
+     "opponent": "Hecher Sosa",
+     "result": "W",
+     "method": "Decision (Unanimous)",
+     "round": 3,
+     "time": "5:00",
+     "event": "UFC Fight Night: Adesanya vs Kopylov",
+     "org": "UFC"
+    }
+   ],
+   "stats": [
+    {
+     "date": "Dec 5, 2026",
+     "opponent": "Hecher Sosa",
+     "result": "W",
+     "f": {
+      "kd": 0,
+      "sigL": 102,
+      "sigA": 169,
+      "totL": 115,
+      "totA": 182,
+      "tdL": 6,
+      "tdA": 13,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "3:59",
+      "head": [
+       63,
+       118
+      ],
+      "body": [
+       21,
+       23
+      ],
+      "leg": [
+       18,
+       28
+      ],
+      "dist": [
+       94,
+       156
+      ],
+      "clinch": [
+       7,
+       12
+      ],
+      "ground": [
+       1,
+       1
+      ]
+     },
+     "o": {
+      "kd": 0,
+      "sigL": 73,
+      "sigA": 216,
+      "totL": 87,
+      "totA": 232,
+      "tdL": 0,
+      "tdA": 0,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "0:17",
+      "head": [
+       51,
+       180
+      ],
+      "body": [
+       9,
+       17
+      ],
+      "leg": [
+       13,
+       19
+      ],
+      "dist": [
+       67,
+       201
+      ],
+      "clinch": [
+       6,
+       13
+      ],
+      "ground": [
+       0,
+       2
+      ]
+     },
+     "capturedAt": "2026-12-05T17:55:43.052Z"
+    }
+   ]
+  },
+  "Hecher Sosa": {
+   "history": [
+    {
+     "date": "Dec 5, 2026",
+     "opponent": "Abdul Hussein",
+     "result": "L",
+     "method": "Decision (Unanimous)",
+     "round": 3,
+     "time": "5:00",
+     "event": "UFC Fight Night: Adesanya vs Kopylov",
+     "org": "UFC"
+    }
+   ],
+   "stats": [
+    {
+     "date": "Dec 5, 2026",
+     "opponent": "Abdul Hussein",
+     "result": "L",
+     "f": {
+      "kd": 0,
+      "sigL": 73,
+      "sigA": 216,
+      "totL": 87,
+      "totA": 232,
+      "tdL": 0,
+      "tdA": 0,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "0:17",
+      "head": [
+       51,
+       180
+      ],
+      "body": [
+       9,
+       17
+      ],
+      "leg": [
+       13,
+       19
+      ],
+      "dist": [
+       67,
+       201
+      ],
+      "clinch": [
+       6,
+       13
+      ],
+      "ground": [
+       0,
+       2
+      ]
+     },
+     "o": {
+      "kd": 0,
+      "sigL": 102,
+      "sigA": 169,
+      "totL": 115,
+      "totA": 182,
+      "tdL": 6,
+      "tdA": 13,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "3:59",
+      "head": [
+       63,
+       118
+      ],
+      "body": [
+       21,
+       23
+      ],
+      "leg": [
+       18,
+       28
+      ],
+      "dist": [
+       94,
+       156
+      ],
+      "clinch": [
+       7,
+       12
+      ],
+      "ground": [
+       1,
+       1
+      ]
+     },
+     "capturedAt": "2026-12-05T17:55:43.052Z"
     }
    ]
   }
