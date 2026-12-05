@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T15:55:01.259Z",
+ "generatedAt": "2026-12-05T16:25:57.885Z",
  "fighters": {
   "Shoaib Yousaf": {
    "history": [
@@ -2630,6 +2630,194 @@
       ]
      },
      "capturedAt": "2026-12-05T15:55:01.103Z"
+    }
+   ]
+  },
+  "Pavel Andrusca": {
+   "history": [
+    {
+     "date": "Dec 5, 2026",
+     "opponent": "Mehemmedeli Osmanli",
+     "result": "W",
+     "method": "Decision (Split)",
+     "round": 3,
+     "time": "5:00",
+     "event": "UFC Fight Night: Adesanya vs Kopylov",
+     "org": "UFC"
+    }
+   ],
+   "stats": [
+    {
+     "date": "Dec 5, 2026",
+     "opponent": "Mehemmedeli Osmanli",
+     "result": "W",
+     "f": {
+      "kd": 0,
+      "sigL": 34,
+      "sigA": 78,
+      "totL": 60,
+      "totA": 111,
+      "tdL": 8,
+      "tdA": 25,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "9:47",
+      "head": [
+       30,
+       72
+      ],
+      "body": [
+       2,
+       4
+      ],
+      "leg": [
+       2,
+       2
+      ],
+      "dist": [
+       17,
+       53
+      ],
+      "clinch": [
+       12,
+       18
+      ],
+      "ground": [
+       5,
+       7
+      ]
+     },
+     "o": {
+      "kd": 1,
+      "sigL": 41,
+      "sigA": 101,
+      "totL": 160,
+      "totA": 247,
+      "tdL": 0,
+      "tdA": 3,
+      "sub": 1,
+      "rev": 0,
+      "ctrl": "0:09",
+      "head": [
+       21,
+       74
+      ],
+      "body": [
+       20,
+       26
+      ],
+      "leg": [
+       0,
+       1
+      ],
+      "dist": [
+       19,
+       72
+      ],
+      "clinch": [
+       17,
+       22
+      ],
+      "ground": [
+       5,
+       7
+      ]
+     },
+     "capturedAt": "2026-12-05T16:25:57.740Z"
+    }
+   ]
+  },
+  "Mehemmedeli Osmanli": {
+   "history": [
+    {
+     "date": "Dec 5, 2026",
+     "opponent": "Pavel Andrusca",
+     "result": "L",
+     "method": "Decision (Split)",
+     "round": 3,
+     "time": "5:00",
+     "event": "UFC Fight Night: Adesanya vs Kopylov",
+     "org": "UFC"
+    }
+   ],
+   "stats": [
+    {
+     "date": "Dec 5, 2026",
+     "opponent": "Pavel Andrusca",
+     "result": "L",
+     "f": {
+      "kd": 1,
+      "sigL": 41,
+      "sigA": 101,
+      "totL": 160,
+      "totA": 247,
+      "tdL": 0,
+      "tdA": 3,
+      "sub": 1,
+      "rev": 0,
+      "ctrl": "0:09",
+      "head": [
+       21,
+       74
+      ],
+      "body": [
+       20,
+       26
+      ],
+      "leg": [
+       0,
+       1
+      ],
+      "dist": [
+       19,
+       72
+      ],
+      "clinch": [
+       17,
+       22
+      ],
+      "ground": [
+       5,
+       7
+      ]
+     },
+     "o": {
+      "kd": 0,
+      "sigL": 34,
+      "sigA": 78,
+      "totL": 60,
+      "totA": 111,
+      "tdL": 8,
+      "tdA": 25,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "9:47",
+      "head": [
+       30,
+       72
+      ],
+      "body": [
+       2,
+       4
+      ],
+      "leg": [
+       2,
+       2
+      ],
+      "dist": [
+       17,
+       53
+      ],
+      "clinch": [
+       12,
+       18
+      ],
+      "ground": [
+       5,
+       7
+      ]
+     },
+     "capturedAt": "2026-12-05T16:25:57.740Z"
     }
    ]
   }
