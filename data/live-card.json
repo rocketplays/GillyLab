@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T21:02:44.130Z",
+ "generatedAt": "2026-12-05T22:27:47.712Z",
  "fighters": {
   "Shoaib Yousaf": {
    "history": [
@@ -4698,6 +4698,194 @@
       ]
      },
      "capturedAt": "2026-12-05T20:57:15.737Z"
+    }
+   ]
+  },
+  "Israel Adesanya": {
+   "history": [
+    {
+     "date": "Dec 5, 2026",
+     "opponent": "Roman Kopylov",
+     "result": "L",
+     "method": "Decision (Unanimous)",
+     "round": 5,
+     "time": "5:00",
+     "event": "UFC Fight Night: Adesanya vs Kopylov",
+     "org": "UFC"
+    }
+   ],
+   "stats": [
+    {
+     "date": "Dec 5, 2026",
+     "opponent": "Roman Kopylov",
+     "result": "L",
+     "f": {
+      "kd": 0,
+      "sigL": 114,
+      "sigA": 202,
+      "totL": 120,
+      "totA": 210,
+      "tdL": 0,
+      "tdA": 0,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "0:00",
+      "head": [
+       40,
+       110
+      ],
+      "body": [
+       31,
+       41
+      ],
+      "leg": [
+       43,
+       51
+      ],
+      "dist": [
+       111,
+       199
+      ],
+      "clinch": [
+       3,
+       3
+      ],
+      "ground": [
+       0,
+       0
+      ]
+     },
+     "o": {
+      "kd": 0,
+      "sigL": 76,
+      "sigA": 159,
+      "totL": 89,
+      "totA": 176,
+      "tdL": 5,
+      "tdA": 6,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "1:52",
+      "head": [
+       47,
+       113
+      ],
+      "body": [
+       23,
+       37
+      ],
+      "leg": [
+       6,
+       9
+      ],
+      "dist": [
+       64,
+       144
+      ],
+      "clinch": [
+       7,
+       8
+      ],
+      "ground": [
+       5,
+       7
+      ]
+     },
+     "capturedAt": "2026-12-05T22:27:47.600Z"
+    }
+   ]
+  },
+  "Roman Kopylov": {
+   "history": [
+    {
+     "date": "Dec 5, 2026",
+     "opponent": "Israel Adesanya",
+     "result": "W",
+     "method": "Decision (Unanimous)",
+     "round": 5,
+     "time": "5:00",
+     "event": "UFC Fight Night: Adesanya vs Kopylov",
+     "org": "UFC"
+    }
+   ],
+   "stats": [
+    {
+     "date": "Dec 5, 2026",
+     "opponent": "Israel Adesanya",
+     "result": "W",
+     "f": {
+      "kd": 0,
+      "sigL": 76,
+      "sigA": 159,
+      "totL": 89,
+      "totA": 176,
+      "tdL": 5,
+      "tdA": 6,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "1:52",
+      "head": [
+       47,
+       113
+      ],
+      "body": [
+       23,
+       37
+      ],
+      "leg": [
+       6,
+       9
+      ],
+      "dist": [
+       64,
+       144
+      ],
+      "clinch": [
+       7,
+       8
+      ],
+      "ground": [
+       5,
+       7
+      ]
+     },
+     "o": {
+      "kd": 0,
+      "sigL": 114,
+      "sigA": 202,
+      "totL": 120,
+      "totA": 210,
+      "tdL": 0,
+      "tdA": 0,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "0:00",
+      "head": [
+       40,
+       110
+      ],
+      "body": [
+       31,
+       41
+      ],
+      "leg": [
+       43,
+       51
+      ],
+      "dist": [
+       111,
+       199
+      ],
+      "clinch": [
+       3,
+       3
+      ],
+      "ground": [
+       0,
+       0
+      ]
+     },
+     "capturedAt": "2026-12-05T22:27:47.600Z"
     }
    ]
   }
