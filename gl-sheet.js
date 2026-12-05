@@ -36,11 +36,19 @@ const GL_SHEET = (function () {
     // silently skipping the wait it used to do.
     if (document.fonts.load) {
       try {
+        // Pass a sample string WITH accented letters. load() with no text defaults
+        // to a space, which only fetches Google's base "latin" file; letters like
+        // ę/Ę/ł/ń live in the separate "latin-ext" file (unicode-range), which was
+        // never fetched, so the canvas drew them in the fallback face (deformed
+        // "Rębecki" on iOS). Sampling both subsets makes the browser load both.
+        const SAMPLE = 'Aa ĘęĄąŁłŃńŚśŹźŻżĆćÓóÁáÉéÍíÚúÑñÇçŠšŽžČčŘřĚěŮůÖöÜüß';
         await Promise.all([
-          document.fonts.load('800 104px "Barlow Condensed"'),
-          document.fonts.load('700 24px "Barlow Condensed"'),
-          document.fonts.load('400 27px "Barlow"'),
-          document.fonts.load('500 26px "Barlow"'),
+          document.fonts.load('800 104px "Barlow Condensed"', SAMPLE),
+          document.fonts.load('700 24px "Barlow Condensed"', SAMPLE),
+          document.fonts.load('600 24px "Barlow Condensed"', SAMPLE),
+          document.fonts.load('400 27px "Barlow"', SAMPLE),
+          document.fonts.load('500 26px "Barlow"', SAMPLE),
+          document.fonts.load('600 26px "Barlow"', SAMPLE),
         ]);
       } catch (e) { /* offline, blocked, or no such family — draw in the fallback */ }
     }
