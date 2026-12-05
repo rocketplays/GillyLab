@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T17:13:20.849Z",
+ "generatedAt": "2026-12-05T17:24:14.835Z",
  "fighters": {
   "Shoaib Yousaf": {
    "history": [
@@ -3194,6 +3194,194 @@
       ]
      },
      "capturedAt": "2026-12-05T17:07:51.916Z"
+    }
+   ]
+  },
+  "Mateusz Rębecki": {
+   "history": [
+    {
+     "date": "Dec 5, 2026",
+     "opponent": "Elves Brener",
+     "result": "L",
+     "method": "KO/TKO (Punches)",
+     "round": 2,
+     "time": "4:01",
+     "event": "UFC Fight Night: Adesanya vs Kopylov",
+     "org": "UFC"
+    }
+   ],
+   "stats": [
+    {
+     "date": "Dec 5, 2026",
+     "opponent": "Elves Brener",
+     "result": "L",
+     "f": {
+      "kd": 0,
+      "sigL": 11,
+      "sigA": 23,
+      "totL": 31,
+      "totA": 45,
+      "tdL": 2,
+      "tdA": 5,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "4:32",
+      "head": [
+       8,
+       19
+      ],
+      "body": [
+       0,
+       0
+      ],
+      "leg": [
+       3,
+       4
+      ],
+      "dist": [
+       10,
+       21
+      ],
+      "clinch": [
+       0,
+       1
+      ],
+      "ground": [
+       1,
+       1
+      ]
+     },
+     "o": {
+      "kd": 0,
+      "sigL": 67,
+      "sigA": 91,
+      "totL": 99,
+      "totA": 128,
+      "tdL": 2,
+      "tdA": 2,
+      "sub": 1,
+      "rev": 0,
+      "ctrl": "1:55",
+      "head": [
+       54,
+       76
+      ],
+      "body": [
+       3,
+       4
+      ],
+      "leg": [
+       10,
+       11
+      ],
+      "dist": [
+       21,
+       36
+      ],
+      "clinch": [
+       6,
+       6
+      ],
+      "ground": [
+       40,
+       49
+      ]
+     },
+     "capturedAt": "2026-12-05T17:24:14.684Z"
+    }
+   ]
+  },
+  "Elves Brener": {
+   "history": [
+    {
+     "date": "Dec 5, 2026",
+     "opponent": "Mateusz Rębecki",
+     "result": "W",
+     "method": "KO/TKO (Punches)",
+     "round": 2,
+     "time": "4:01",
+     "event": "UFC Fight Night: Adesanya vs Kopylov",
+     "org": "UFC"
+    }
+   ],
+   "stats": [
+    {
+     "date": "Dec 5, 2026",
+     "opponent": "Mateusz Rębecki",
+     "result": "W",
+     "f": {
+      "kd": 0,
+      "sigL": 67,
+      "sigA": 91,
+      "totL": 99,
+      "totA": 128,
+      "tdL": 2,
+      "tdA": 2,
+      "sub": 1,
+      "rev": 0,
+      "ctrl": "1:55",
+      "head": [
+       54,
+       76
+      ],
+      "body": [
+       3,
+       4
+      ],
+      "leg": [
+       10,
+       11
+      ],
+      "dist": [
+       21,
+       36
+      ],
+      "clinch": [
+       6,
+       6
+      ],
+      "ground": [
+       40,
+       49
+      ]
+     },
+     "o": {
+      "kd": 0,
+      "sigL": 11,
+      "sigA": 23,
+      "totL": 31,
+      "totA": 45,
+      "tdL": 2,
+      "tdA": 5,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "4:32",
+      "head": [
+       8,
+       19
+      ],
+      "body": [
+       0,
+       0
+      ],
+      "leg": [
+       3,
+       4
+      ],
+      "dist": [
+       10,
+       21
+      ],
+      "clinch": [
+       0,
+       1
+      ],
+      "ground": [
+       1,
+       1
+      ]
+     },
+     "capturedAt": "2026-12-05T17:24:14.684Z"
     }
    ]
   }
