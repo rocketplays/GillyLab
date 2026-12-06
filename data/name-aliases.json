@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T04:52:58.790Z",
+  "generatedAt": "2026-12-06T04:28:44.491Z",
   "note": "Resolves a written opponent name to the real fighter key. Keyed \"<claimant>|<date>|<written name>\" because the SAME written name can mean different people in different records — that is the whole bug. Aliases only: date-matched, so both records describe one real bout. Collisions are deliberately NOT here; they need new identities, not renames.",
   "aliases": {
     "RJ Harris|Jun 7, 2025|Charlie Cleveland": {
@@ -1335,6 +1335,11 @@
     "Mizuki|Nov 1, 2014|Karolina Kowalkiewicz": {
       "real": "Karolina Kowalkiewicz",
       "theyCallHim": "Mizuki Inoue",
+      "note": "alias"
+    },
+    "Bruno Gustavo da Silva|Dec 5, 2026|Jafel Filho": {
+      "real": "Jafel Filho",
+      "theyCallHim": "Bruno Silva",
       "note": "alias"
     },
     "Mike Brown|Jan 22, 2011|Rani Yahya": {
