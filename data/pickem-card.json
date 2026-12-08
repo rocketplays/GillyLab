@@ -1,6 +1,6 @@
 {
   "slug": "ufc-335",
-  "generatedAt": "2026-12-07T04:49:54.132Z",
+  "generatedAt": "2026-12-08T01:08:11.004Z",
   "slugs": [
     "charles-oliveira",
     "diego-lopes",
@@ -10,6 +10,8 @@
     "charles-johnson",
     "damian-pinas",
     "chris-ewert",
+    "bobby-green",
+    "jared-gordon",
     "kyler-phillips",
     "ethyn-ewing",
     "chase-hooper",
@@ -20,6 +22,8 @@
     "junior-tafa",
     "jacqueline-cavalcanti",
     "michelle-montague",
+    "angela-hill",
+    "shanelle-dyer",
     "roque-conceicao",
     "nilson-rojas"
   ],
@@ -31,8 +35,8 @@
       "ps1": "charles-oliveira",
       "ps2": "diego-lopes",
       "wPts": {
-        "f1": 9.105273805273438,
-        "f2": 11.143278559280287
+        "f1": 9.097939184108071,
+        "f2": 11.155284737144546
       },
       "mPts": {
         "f1": {
@@ -61,8 +65,8 @@
       "ps1": "alex-pereira",
       "ps2": "sergei-pavlovich",
       "wPts": {
-        "f1": 12.478619080981234,
-        "f2": 8.453852154131729
+        "f1": 12.380962369281203,
+        "f2": 8.492359407467625
       },
       "mPts": {
         "f1": {
@@ -91,8 +95,8 @@
       "ps1": "brandon-moreno",
       "ps2": "charles-johnson",
       "wPts": {
-        "f1": 8.12031355923754,
-        "f2": 13.467672480657809
+        "f1": 8.11711668437408,
+        "f2": 13.478611201495836
       },
       "mPts": {
         "f1": {
@@ -119,8 +123,8 @@
       "ps1": "damian-pinas",
       "ps2": "chris-ewert",
       "wPts": {
-        "f1": 6.869892225818082,
-        "f2": 23.770768687348202
+        "f1": 6.8897424676234875,
+        "f2": 23.3757403148714
       },
       "mPts": {
         "f1": {
@@ -141,14 +145,42 @@
       }
     },
     {
+      "id": "espn-king-green-vs-jared-gordon",
+      "f1": "King Green",
+      "f2": "Jared Gordon",
+      "ps1": "bobby-green",
+      "ps2": "jared-gordon",
+      "wPts": {
+        "f1": 8.088805022121292,
+        "f2": 13.576902633104186
+      },
+      "mPts": {
+        "f1": {
+          "KO/TKO": 5,
+          "Submission": 6,
+          "Decision": 4
+        },
+        "f2": {
+          "KO/TKO": 3,
+          "Submission": 7,
+          "Decision": 5
+        }
+      },
+      "rPts": {
+        "1": 4,
+        "2": 5,
+        "3": 6
+      }
+    },
+    {
       "id": "espn-kyler-phillips-vs-ethyn-ewing",
       "f1": "Kyler Phillips",
       "f2": "Ethyn Ewing",
       "ps1": "kyler-phillips",
       "ps2": "ethyn-ewing",
       "wPts": {
-        "f1": 14.329164456700127,
-        "f2": 7.8943079332380615
+        "f1": 14.393832842581446,
+        "f2": 7.879223278599078
       },
       "mPts": {
         "f1": {
@@ -175,8 +207,8 @@
       "ps1": "chase-hooper",
       "ps2": "chris-padilla",
       "wPts": {
-        "f1": 13.515891303308349,
-        "f2": 8.106291380104295
+        "f1": 12.277811755188218,
+        "f2": 8.53432213478537
       },
       "mPts": {
         "f1": {
@@ -203,8 +235,8 @@
       "ps1": "chris-gutierrez",
       "ps2": "cody-haddon",
       "wPts": {
-        "f1": 15.638017975263296,
-        "f2": 7.628785490054951
+        "f1": 15.66002072965382,
+        "f2": 7.624944701106756
       },
       "mPts": {
         "f1": {
@@ -231,8 +263,8 @@
       "ps1": "quentin-pasley",
       "ps2": "junior-tafa",
       "wPts": {
-        "f1": 7.551270081028512,
-        "f2": 16.102805885269596
+        "f1": 7.531942254030065,
+        "f2": 16.225907030359057
       },
       "mPts": {
         "f1": {
@@ -259,8 +291,8 @@
       "ps1": "jacqueline-cavalcanti",
       "ps2": "michelle-montague",
       "wPts": {
-        "f1": 11.254606345863605,
-        "f2": 9.038524384315567
+        "f1": 11.516989655906151,
+        "f2": 8.89167577081451
       },
       "mPts": {
         "f1": {
@@ -281,14 +313,42 @@
       }
     },
     {
+      "id": "espn-angela-hill-vs-shanelle-dyer",
+      "f1": "Angela Hill",
+      "f2": "Shanelle Dyer",
+      "ps1": "angela-hill",
+      "ps2": "shanelle-dyer",
+      "wPts": {
+        "f1": 13.80975725224469,
+        "f2": 8.024581813627968
+      },
+      "mPts": {
+        "f1": {
+          "KO/TKO": 7,
+          "Submission": 7,
+          "Decision": 2
+        },
+        "f2": {
+          "KO/TKO": 5,
+          "Submission": 7,
+          "Decision": 2
+        }
+      },
+      "rPts": {
+        "1": 4,
+        "2": 5,
+        "3": 6
+      }
+    },
+    {
       "id": "espn-roque-conceicao-vs-nilson-rojas",
       "f1": "Roque Conceição",
       "f2": "Nilson Rojas",
       "ps1": "roque-conceicao",
       "ps2": "nilson-rojas",
       "wPts": {
-        "f1": 8.167901105703098,
-        "f2": 13.308544405744545
+        "f1": 8.177717260880007,
+        "f2": 13.276559511367447
       },
       "mPts": {
         "f1": {
