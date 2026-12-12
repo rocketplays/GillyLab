@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T22:43:33.333Z",
+ "generatedAt": "2026-12-12T23:14:00.956Z",
  "fighters": {
   "Anvarbek Daniyalbekov": {
    "history": [
@@ -2818,6 +2818,194 @@
       ]
      },
      "capturedAt": "2026-12-12T22:43:33.175Z"
+    }
+   ]
+  },
+  "Angela Hill": {
+   "history": [
+    {
+     "date": "Dec 12, 2026",
+     "opponent": "Shanelle Dyer",
+     "result": "W",
+     "method": "Decision (Unanimous)",
+     "round": 3,
+     "time": "5:00",
+     "event": "UFC 335: Oliveira vs. Lopes",
+     "org": "UFC"
+    }
+   ],
+   "stats": [
+    {
+     "date": "Dec 12, 2026",
+     "opponent": "Shanelle Dyer",
+     "result": "W",
+     "f": {
+      "kd": 0,
+      "sigL": 97,
+      "sigA": 189,
+      "totL": 116,
+      "totA": 211,
+      "tdL": 1,
+      "tdA": 2,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "2:49",
+      "head": [
+       78,
+       157
+      ],
+      "body": [
+       19,
+       32
+      ],
+      "leg": [
+       0,
+       0
+      ],
+      "dist": [
+       55,
+       137
+      ],
+      "clinch": [
+       42,
+       50
+      ],
+      "ground": [
+       0,
+       2
+      ]
+     },
+     "o": {
+      "kd": 0,
+      "sigL": 121,
+      "sigA": 261,
+      "totL": 176,
+      "totA": 316,
+      "tdL": 0,
+      "tdA": 3,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "0:57",
+      "head": [
+       73,
+       200
+      ],
+      "body": [
+       33,
+       45
+      ],
+      "leg": [
+       15,
+       16
+      ],
+      "dist": [
+       102,
+       238
+      ],
+      "clinch": [
+       19,
+       23
+      ],
+      "ground": [
+       0,
+       0
+      ]
+     },
+     "capturedAt": "2026-12-12T23:14:00.803Z"
+    }
+   ]
+  },
+  "Shanelle Dyer": {
+   "history": [
+    {
+     "date": "Dec 12, 2026",
+     "opponent": "Angela Hill",
+     "result": "L",
+     "method": "Decision (Unanimous)",
+     "round": 3,
+     "time": "5:00",
+     "event": "UFC 335: Oliveira vs. Lopes",
+     "org": "UFC"
+    }
+   ],
+   "stats": [
+    {
+     "date": "Dec 12, 2026",
+     "opponent": "Angela Hill",
+     "result": "L",
+     "f": {
+      "kd": 0,
+      "sigL": 121,
+      "sigA": 261,
+      "totL": 176,
+      "totA": 316,
+      "tdL": 0,
+      "tdA": 3,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "0:57",
+      "head": [
+       73,
+       200
+      ],
+      "body": [
+       33,
+       45
+      ],
+      "leg": [
+       15,
+       16
+      ],
+      "dist": [
+       102,
+       238
+      ],
+      "clinch": [
+       19,
+       23
+      ],
+      "ground": [
+       0,
+       0
+      ]
+     },
+     "o": {
+      "kd": 0,
+      "sigL": 97,
+      "sigA": 189,
+      "totL": 116,
+      "totA": 211,
+      "tdL": 1,
+      "tdA": 2,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "2:49",
+      "head": [
+       78,
+       157
+      ],
+      "body": [
+       19,
+       32
+      ],
+      "leg": [
+       0,
+       0
+      ],
+      "dist": [
+       55,
+       137
+      ],
+      "clinch": [
+       42,
+       50
+      ],
+      "ground": [
+       0,
+       2
+      ]
+     },
+     "capturedAt": "2026-12-12T23:14:00.803Z"
     }
    ]
   }
