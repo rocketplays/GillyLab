@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T23:14:00.956Z",
+ "generatedAt": "2026-12-12T23:44:52.713Z",
  "fighters": {
   "Anvarbek Daniyalbekov": {
    "history": [
@@ -3006,6 +3006,194 @@
       ]
      },
      "capturedAt": "2026-12-12T23:14:00.803Z"
+    }
+   ]
+  },
+  "Malcolm Wellmaker": {
+   "history": [
+    {
+     "date": "Dec 12, 2026",
+     "opponent": "John Yannis",
+     "result": "L",
+     "method": "Decision (Split)",
+     "round": 3,
+     "time": "5:00",
+     "event": "UFC 335: Oliveira vs. Lopes",
+     "org": "UFC"
+    }
+   ],
+   "stats": [
+    {
+     "date": "Dec 12, 2026",
+     "opponent": "John Yannis",
+     "result": "L",
+     "f": {
+      "kd": 0,
+      "sigL": 83,
+      "sigA": 167,
+      "totL": 83,
+      "totA": 167,
+      "tdL": 0,
+      "tdA": 1,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "0:15",
+      "head": [
+       36,
+       108
+      ],
+      "body": [
+       37,
+       48
+      ],
+      "leg": [
+       10,
+       11
+      ],
+      "dist": [
+       79,
+       161
+      ],
+      "clinch": [
+       4,
+       6
+      ],
+      "ground": [
+       0,
+       0
+      ]
+     },
+     "o": {
+      "kd": 2,
+      "sigL": 103,
+      "sigA": 188,
+      "totL": 109,
+      "totA": 195,
+      "tdL": 1,
+      "tdA": 1,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "0:24",
+      "head": [
+       65,
+       139
+      ],
+      "body": [
+       16,
+       24
+      ],
+      "leg": [
+       22,
+       25
+      ],
+      "dist": [
+       97,
+       181
+      ],
+      "clinch": [
+       5,
+       6
+      ],
+      "ground": [
+       1,
+       1
+      ]
+     },
+     "capturedAt": "2026-12-12T23:44:52.520Z"
+    }
+   ]
+  },
+  "John Yannis": {
+   "history": [
+    {
+     "date": "Dec 12, 2026",
+     "opponent": "Malcolm Wellmaker",
+     "result": "W",
+     "method": "Decision (Split)",
+     "round": 3,
+     "time": "5:00",
+     "event": "UFC 335: Oliveira vs. Lopes",
+     "org": "UFC"
+    }
+   ],
+   "stats": [
+    {
+     "date": "Dec 12, 2026",
+     "opponent": "Malcolm Wellmaker",
+     "result": "W",
+     "f": {
+      "kd": 2,
+      "sigL": 103,
+      "sigA": 188,
+      "totL": 109,
+      "totA": 195,
+      "tdL": 1,
+      "tdA": 1,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "0:24",
+      "head": [
+       65,
+       139
+      ],
+      "body": [
+       16,
+       24
+      ],
+      "leg": [
+       22,
+       25
+      ],
+      "dist": [
+       97,
+       181
+      ],
+      "clinch": [
+       5,
+       6
+      ],
+      "ground": [
+       1,
+       1
+      ]
+     },
+     "o": {
+      "kd": 0,
+      "sigL": 83,
+      "sigA": 167,
+      "totL": 83,
+      "totA": 167,
+      "tdL": 0,
+      "tdA": 1,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "0:15",
+      "head": [
+       36,
+       108
+      ],
+      "body": [
+       37,
+       48
+      ],
+      "leg": [
+       10,
+       11
+      ],
+      "dist": [
+       79,
+       161
+      ],
+      "clinch": [
+       4,
+       6
+      ],
+      "ground": [
+       0,
+       0
+      ]
+     },
+     "capturedAt": "2026-12-12T23:44:52.520Z"
     }
    ]
   }
