@@ -1089,16 +1089,18 @@ window.GL_SIMULATOR = (function(){
 
       const sec = (side, nm) => `<div class="mvm-msub ${side === 'a' ? 'sa' : 'sb'}">${nm}</div>` + cols.map(c => {
         const v = sp(side)[c[0]], mk = mkOf(side, c[0]);
-        let sub = '', tick = '';
+        let tick = '';
+        const share = ds[side][{ ko: 'KO/TKO', sub: 'Submission', dec: 'Decision' }[c[0]]];
+        let sub = `<div class="mvm-msubline">${mvmPct(share)} of ${lastOf(nm)}'s wins</div>`;
         if (hasMeth) {
           const bb = mvmBest(meth, x => x[side] && x[side][c[0]]);
           if (mk != null) tick = `<u class="mvm-tick" style="left:${Math.min(99, Math.round(mk / mx * 100))}%"></u>`;
-          sub = `<div class="mvm-msubline">${mk != null ? `Market ${mvmPct(mk)} <span class="mvm-d ${dcls(v - mk)}">${mvmDelta(v - mk)}</span> · ` : ''}Best ${fmtBest(bb)}</div>`;
+          sub = `<div class="mvm-msubline">${mvmPct(share)} of ${lastOf(nm)}'s wins · ${mk != null ? `Market ${mvmPct(mk)} <span class="mvm-d ${dcls(v - mk)}">${mvmDelta(v - mk)}</span> · ` : ''}Best ${fmtBest(bb)}</div>`;
         }
         return `<div class="mvm-mrow"><span class="mvm-nm">${c[1]}</span><div class="mvm-mbar"><i style="width:${Math.max(3, Math.round(v / mx * 100))}%"></i>${tick}</div><b>${mvmPct(v)}</b><span class="mvm-pill sm">Fair ${mvmAm(v)}</span>${sub}</div>`;
       }).join('');
 
-      let note = "Each percentage is the chance of that outcome across all fights: win probability × how often that fighter wins that way. The rows under the win bar instead split each fighter's wins only (a 40% KO there means 40% of their wins). Fair price is what the sim's probability would pay with no margin, not a sportsbook price.";
+      let note = "Each big percentage is the chance of that outcome across all fights: win probability × the share of that fighter's wins that come that way (shown under each row). For example, 50% to win × 36% of wins by decision = 18% to win by decision. The rows under the win bar instead split each fighter's wins only (a 40% KO there means 40% of their wins). Fair price is what the sim's probability would pay with no margin, not a sportsbook price.";
       if (hasMeth) note += ` The tick on each bar is the market's number (median across books, normalised); the figure after it is sim minus market in points. Prop prices as of ${P.asOf || 'the last pull'}.`;
       else if (hasMkt) note += ' Book method prices appear once props post, usually Thursday or Friday of fight week; these are the sim\'s own numbers until then.';
       h += `<div class="mvm-panel"><div class="mvm-title">Method of victory</div>
