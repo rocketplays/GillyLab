@@ -151987,11 +151987,12 @@ function openFighter(name, division, record, rank, initials, country, _skipPush)
     const colA = 'var(--accent)', colB = 'var(--text)';
     const pts = simLine.filter(x => Date.parse(x[0]) >= t0);
     const xe = X(line[line.length - 1][0]);
-    let sim = '';
-    if (pts.length >= 2) {
-      sim = `<path d="${path(pts, false)}" fill="none" style="stroke:${colA}" stroke-width="2" stroke-dasharray="5 4"/>
-             <path d="${path(pts, true)}" fill="none" style="stroke:${colB}" stroke-width="2" stroke-dasharray="5 4"/>`;
-    }
+    // One dotted sim line, for the first fighter (the second fighter's would just
+    // mirror it), drawn in that fighter's color so it reads against their market line.
+    const dot = `stroke-width="2.5" stroke-linecap="round" stroke-dasharray="1 6"`;
+    const sim = pts.length >= 2
+      ? `<path d="${path(pts, false)}" fill="none" style="stroke:${colA}" ${dot}/>`
+      : `<line x1="${L}" x2="${xe.toFixed(1)}" y1="${Y(simNow).toFixed(1)}" y2="${Y(simNow).toFixed(1)}" style="stroke:${colA}" ${dot}/>`;
     const mA = line[line.length - 1][1], mB = 1 - mA;
     // end labels, nudged apart if the two lines are nearly level
     let yA = Y(mA), yB = Y(mB);
@@ -152001,13 +152002,12 @@ function openFighter(name, division, record, rank, initials, country, _skipPush)
       <path d="${path(line, true)}" fill="none" style="stroke:${colB}" stroke-width="2"/>
       <path d="${path(line, false)}" fill="none" style="stroke:${colA}" stroke-width="2"/>
       <circle cx="${xe.toFixed(1)}" cy="${Y(simNow).toFixed(1)}" r="4" fill="var(--bg,#0a0a0b)" style="stroke:${colA}" stroke-width="2"/>
-      <circle cx="${xe.toFixed(1)}" cy="${Y(1 - simNow).toFixed(1)}" r="4" fill="var(--bg,#0a0a0b)" style="stroke:${colB}" stroke-width="2"/>
       <text x="${(xe + 10).toFixed(1)}" y="${(yA + 4).toFixed(1)}" class="mvm-ax" style="fill:${colA};font-weight:700">${lastOf(nameA)} ${Math.round(mA * 100)}%</text>
       <text x="${(xe + 10).toFixed(1)}" y="${(yB + 4).toFixed(1)}" class="mvm-ax" style="fill:${colB};font-weight:700">${lastOf(nameB)} ${Math.round(mB * 100)}%</text>
       <text x="${L}" y="${H - 6}" class="mvm-ax">${fmt(line[0][0])}</text>
       <text x="${xe.toFixed(1)}" y="${H - 6}" text-anchor="end" class="mvm-ax">${fmt(line[line.length - 1][0])}</text>
     </svg>
-    <div class="mvm-note" style="margin-top:0.4rem">Solid lines are the market's win probability for each fighter (margin removed). The hollow dots are where the sim has them today: ${lastOf(nameA)} ${mvmPct(simNow)}, ${lastOf(nameB)} ${mvmPct(1 - simNow)}.${pts.length >= 2 ? ' Dashed lines show how the sim has moved.' : ''}</div>`;
+    <div class="mvm-note" style="margin-top:0.4rem">Solid lines are the market's win probability for each fighter (margin removed). The dotted line is the sim for ${lastOf(nameA)} (${mvmPct(simNow)} today)${pts.length >= 2 ? '' : ', held flat until the sim has more history'}; ${lastOf(nameB)}'s would be its mirror image.</div>`;
   }
 
   function mvmCalib(simA, simB, rec) {
