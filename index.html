@@ -2224,7 +2224,7 @@
     .mvm-link { display: inline-block; margin-top: 0.5rem; font-size: 0.78rem; color: var(--accent); text-decoration: none; }
     .mvm-chart { width: 100%; height: auto; display: block; }
     .mvm-grid { stroke: var(--border); stroke-width: 1; }
-    .mvm-ax { fill: var(--muted); font-size: 10px; }
+    .mvm-ax { fill: var(--muted); font-size: 13px; }
     .mvm-mktline { fill: none; stroke: var(--text); stroke-width: 2; }
     .mvm-simline { fill: none; stroke: var(--accent); stroke-width: 2; }
     .mvm-simline.dash { stroke-dasharray: 5 4; }
@@ -151964,43 +151964,52 @@ function openFighter(name, division, record, rank, initials, country, _skipPush)
   }
   function mvmFmtAm(v) { return v == null ? '—' : (v > 0 ? '+' : '') + v; }
 
-  function mvmChart(line, simLine, simNow, nameA) {
+  // Both fighters' win probability over time (the two lines mirror each other
+  // around 50%). Solid = market, dashed/hollow = the sim.
+  function mvmChart(line, simLine, simNow, nameA, nameB) {
     if (!line || line.length < 2) return '';
-    const W = 640, H = 190, L = 34, R = 10, T = 12, B = 24;
+    const W = 640, H = 210, L = 38, R = 104, T = 14, B = 26;
+    const lastOf = (n) => (n.trim().split(/\s+/).pop() || n);
     const t0 = Date.parse(line[0][0]), t1 = Date.parse(line[line.length - 1][0]);
     const span = Math.max(1, t1 - t0);
     const all = line.map(x => x[1]).concat(simLine.map(x => x[1]), [simNow]);
-    let lo = Math.max(0, Math.floor((Math.min.apply(null, all) - 0.05) * 10) / 10);
-    let hi = Math.min(1, Math.ceil((Math.max.apply(null, all) + 0.05) * 10) / 10);
-    if (hi - lo < 0.2) { hi = Math.min(1, lo + 0.2); }
+    all.push.apply(all, all.map(v => 1 - v));
+    let lo = Math.max(0, Math.floor((Math.min.apply(null, all) - 0.04) * 10) / 10);
+    let hi = Math.min(1, Math.ceil((Math.max.apply(null, all) + 0.04) * 10) / 10);
     const X = (d) => L + ((Date.parse(d) - t0) / span) * (W - L - R);
     const Y = (p) => T + (1 - (p - lo) / (hi - lo)) * (H - T - B);
-    const mk = line.map((x, i) => (i ? 'L' : 'M') + X(x[0]).toFixed(1) + ' ' + Y(x[1]).toFixed(1)).join(' ');
+    const path = (arr, inv) => arr.map((x, i) => (i ? 'L' : 'M') + X(x[0]).toFixed(1) + ' ' + Y(inv ? 1 - x[1] : x[1]).toFixed(1)).join(' ');
     let grid = '';
     for (let p = Math.ceil(lo * 10) / 10; p <= hi + 1e-9; p += 0.1) {
       grid += `<line x1="${L}" x2="${W - R}" y1="${Y(p).toFixed(1)}" y2="${Y(p).toFixed(1)}" class="mvm-grid"/><text x="${L - 6}" y="${(Y(p) + 3).toFixed(1)}" text-anchor="end" class="mvm-ax">${Math.round(p * 100)}%</text>`;
     }
     const fmt = (d) => new Date(d + 'T00:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
-    let simPath;
+    const colA = 'var(--accent)', colB = 'var(--text)';
     const pts = simLine.filter(x => Date.parse(x[0]) >= t0);
+    const xe = X(line[line.length - 1][0]);
+    let sim = '';
     if (pts.length >= 2) {
-      simPath = `<path d="${pts.map((x, i) => (i ? 'L' : 'M') + X(x[0]).toFixed(1) + ' ' + Y(x[1]).toFixed(1)).join(' ')}" class="mvm-simline"/>`;
-    } else {
-      simPath = `<line x1="${L}" x2="${W - R}" y1="${Y(simNow).toFixed(1)}" y2="${Y(simNow).toFixed(1)}" class="mvm-simline dash"/>`;
+      sim = `<path d="${path(pts, false)}" fill="none" style="stroke:${colA}" stroke-width="2" stroke-dasharray="5 4"/>
+             <path d="${path(pts, true)}" fill="none" style="stroke:${colB}" stroke-width="2" stroke-dasharray="5 4"/>`;
     }
-    const lastX = X(line[line.length - 1][0]).toFixed(1);
-    return `<svg viewBox="0 0 ${W} ${H}" class="mvm-chart" role="img" aria-label="Market line movement for ${escHtmlAttr(nameA)}">
-      ${grid}${simPath}
-      <path d="${mk}" class="mvm-mktline"/>
-      <circle cx="${lastX}" cy="${Y(line[line.length - 1][1]).toFixed(1)}" r="3.5" class="mvm-mktdot"/>
-      <circle cx="${lastX}" cy="${Y(simNow).toFixed(1)}" r="3.5" class="mvm-simdot"/>
+    const mA = line[line.length - 1][1], mB = 1 - mA;
+    // end labels, nudged apart if the two lines are nearly level
+    let yA = Y(mA), yB = Y(mB);
+    if (Math.abs(yA - yB) < 14) { const mid = (yA + yB) / 2, s = yA <= yB ? 1 : -1; yA = mid - 7 * s; yB = mid + 7 * s; }
+    return `<svg viewBox="0 0 ${W} ${H}" class="mvm-chart" role="img" aria-label="Market win probability for ${escHtmlAttr(nameA)} and ${escHtmlAttr(nameB)}">
+      ${grid}${sim}
+      <path d="${path(line, true)}" fill="none" style="stroke:${colB}" stroke-width="2"/>
+      <path d="${path(line, false)}" fill="none" style="stroke:${colA}" stroke-width="2"/>
+      <circle cx="${xe.toFixed(1)}" cy="${Y(simNow).toFixed(1)}" r="4" fill="var(--bg,#0a0a0b)" style="stroke:${colA}" stroke-width="2"/>
+      <circle cx="${xe.toFixed(1)}" cy="${Y(1 - simNow).toFixed(1)}" r="4" fill="var(--bg,#0a0a0b)" style="stroke:${colB}" stroke-width="2"/>
+      <text x="${(xe + 10).toFixed(1)}" y="${(yA + 4).toFixed(1)}" class="mvm-ax" style="fill:${colA};font-weight:700">${lastOf(nameA)} ${Math.round(mA * 100)}%</text>
+      <text x="${(xe + 10).toFixed(1)}" y="${(yB + 4).toFixed(1)}" class="mvm-ax" style="fill:${colB};font-weight:700">${lastOf(nameB)} ${Math.round(mB * 100)}%</text>
       <text x="${L}" y="${H - 6}" class="mvm-ax">${fmt(line[0][0])}</text>
-      <text x="${W - R}" y="${H - 6}" text-anchor="end" class="mvm-ax">${fmt(line[line.length - 1][0])}</text>
+      <text x="${xe.toFixed(1)}" y="${H - 6}" text-anchor="end" class="mvm-ax">${fmt(line[line.length - 1][0])}</text>
     </svg>
-    <div class="mvm-legend"><span class="mvm-lg mkt"></span>Market (de-vigged)<span class="mvm-lg sim"></span>Sim${pts.length >= 2 ? '' : ' (today)'}</div>`;
+    <div class="mvm-note" style="margin-top:0.4rem">Solid lines are the market's win probability for each fighter (margin removed). The hollow dots are where the sim has them today: ${lastOf(nameA)} ${mvmPct(simNow)}, ${lastOf(nameB)} ${mvmPct(1 - simNow)}.${pts.length >= 2 ? ' Dashed lines show how the sim has moved.' : ''}</div>`;
   }
 
-  // Calibration context: how the sim's favorites at this confidence have fared.
   function mvmCalib(simA, simB, rec) {
     if (!rec || !rec.fav) return '';
     const fp = Math.max(simA, simB);
@@ -152065,8 +152074,8 @@ function openFighter(name, division, record, rank, initials, country, _skipPush)
 
     // ───────── 2. Line movement ─────────
     if (hasMkt) {
-      const chart = mvmChart(swap ? f.line.map(x => [x[0], 1 - x[1]]) : f.line, swap ? f.simLine.map(x => [x[0], 1 - x[1]]) : f.simLine, simA, nameA);
-      if (chart) h += `<div class="mvm-panel"><div class="mvm-title">Line movement · ${lastOf(nameA)}</div>${chart}</div>`;
+      const chart = mvmChart(swap ? f.line.map(x => [x[0], 1 - x[1]]) : f.line, swap ? f.simLine.map(x => [x[0], 1 - x[1]]) : f.simLine, simA, nameA, nameB);
+      if (chart) h += `<div class="mvm-panel"><div class="mvm-title">Line movement</div>${chart}</div>`;
     }
 
     // ───────── 3 + 4. Method of victory / double chance ─────────

@@ -2889,7 +2889,7 @@ html.gl-no-upgrade #portalBtn{ display:none !important; }
     .mvm-link { display: inline-block; margin-top: 0.5rem; font-size: 0.78rem; color: var(--accent); text-decoration: none; }
     .mvm-chart { width: 100%; height: auto; display: block; }
     .mvm-grid { stroke: var(--border); stroke-width: 1; }
-    .mvm-ax { fill: var(--muted); font-size: 10px; }
+    .mvm-ax { fill: var(--muted); font-size: 13px; }
     .mvm-mktline { fill: none; stroke: var(--text); stroke-width: 2; }
     .mvm-simline { fill: none; stroke: var(--accent); stroke-width: 2; }
     .mvm-simline.dash { stroke-dasharray: 5 4; }
