@@ -2951,3 +2951,23 @@ html.gl-no-upgrade #portalBtn{ display:none !important; }
     .mvm-mbar i.c-sim { background: var(--accent); } .mvm-mbar i.c-mkt { background: #8a8f99; } .mvm-mbar i.c-won { background: #4da3ff; }
     .mvm-mrow .mvm-nm { white-space: nowrap; }
     @media (max-width: 640px) { .mvm-mrow { grid-template-columns: 6.8rem 1fr 2.6rem 3.2rem; gap: 0.4rem; font-size: 0.8rem; } .mvm-hpct { font-size: 2.5rem; } }
+
+
+    /* plain, on-site look for the no-odds panels */
+    .mvm-title::before { display: none; }
+    .mvm-hcard, .mvm-hcard.fav, .mvm-hcard.dog { background: var(--surface2); border: 1px solid var(--border); }
+    .mvm-hcard.fav .mvm-hpct { color: var(--accent); } .mvm-hcard.dog .mvm-hpct { color: var(--text); }
+    .mvm-hcard.fav .mvm-pill, .mvm-hcard.dog .mvm-pill { border-color: var(--border); }
+    .mvm-msub.sa, .mvm-msub.sb { color: var(--muted); font-family: inherit; font-size: 0.78rem; font-weight: 600; letter-spacing: 0; text-transform: none; margin: 0.8rem 0 0.2rem; }
+    .mvm-mrow { grid-template-columns: 6.6rem 1fr 3rem 5.2rem; }
+    .c-ko, .c-sub, .c-dec { --c: var(--accent); }
+    .mvm-split .c-fin { background: var(--accent); } .mvm-split .c-dist { background: #3a3a44; }
+    .mvm-splitlg .fin b, .mvm-splitlg .dist b { color: var(--text); }
+    .mvm-dc, .mvm-dcs.sb .mvm-dc { border-top: none; border: 1px solid var(--border); }
+    .mvm-dcs.sa .mvm-dcv, .mvm-dcs.sb .mvm-dcv { color: var(--text); }
+    .mvm-dcv { font-size: 1.5rem; }
+    @media (max-width: 640px) { .mvm-mrow { grid-template-columns: 6rem 1fr 2.6rem 4.6rem; } }
+    .mvm-pill { white-space: nowrap; }
+    .mvm-mrow { grid-template-columns: 6.4rem 1fr 2.8rem 5.6rem; gap: 0.5rem; }
+    .mvm-mbar i.c-won { background: var(--text); }
+    @media (max-width: 640px) { .mvm-mrow { grid-template-columns: 5.6rem 1fr 2.6rem 5.4rem; gap: 0.35rem; } }

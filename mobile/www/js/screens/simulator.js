@@ -1016,15 +1016,16 @@ window.GL_SIMULATOR = (function(){
       const mx = Math.max.apply(null, all) || 1;
       const cols = [['ko', 'KO/TKO', 'c-ko'], ['sub', 'Submission', 'c-sub'], ['dec', 'Decision', 'c-dec']];
       const sec = (side, nm) => `<div class="mvm-msec"><div class="mvm-msub ${side === 'a' ? 'sa' : 'sb'}">${nm}</div>` +
-        cols.map(c => { const v = sp(side)[c[0]]; return `<div class="mvm-mrow ${c[2]}"><span class="mvm-nm"><i class="mvm-dot"></i>${c[1]}</span><div class="mvm-mbar"><i style="width:${Math.max(3, Math.round(v / mx * 100))}%"></i></div><b>${mvmPct(v)}</b><span class="mvm-pill sm">${mvmAm(v)}</span></div>`; }).join('') + '</div>';
+        cols.map(c => { const v = sp(side)[c[0]]; return `<div class="mvm-mrow ${c[2]}"><span class="mvm-nm">${c[1]}</span><div class="mvm-mbar"><i style="width:${Math.max(3, Math.round(v / mx * 100))}%"></i></div><b>${mvmPct(v)}</b><span class="mvm-pill sm">Fair ${mvmAm(v)}</span></div>`; }).join('') + '</div>';
       h += `<div class="mvm-panel"><div class="mvm-title">Method of victory</div>
         <div class="mvm-split"><i class="c-fin" style="width:${Math.round((1 - dtd) * 100)}%"></i><i class="c-dist" style="width:${Math.round(dtd * 100)}%"></i></div>
         <div class="mvm-splitlg"><div class="fin"><b>${mvmPct(1 - dtd)}</b><span>Finish</span></div><div class="dist"><b>${mvmPct(dtd)}</b><span>Goes the distance</span></div></div>
-        ${sec('a', nameA)}${sec('b', nameB)}</div>`;
+        ${sec('a', nameA)}${sec('b', nameB)}
+        <div class="mvm-note">Fair price is what the sim's probability would pay with no margin. It is not a sportsbook price.</div></div>`;
       const defs = [['KO or Sub', (s) => s.ko + s.sub], ['KO or Dec', (s) => s.ko + s.dec], ['Sub or Dec', (s) => s.sub + s.dec]];
       const grp = (side, nm) => `<div class="mvm-msub ${side === 'a' ? 'sa' : 'sb'}">${nm}</div><div class="mvm-dcs ${side === 'a' ? 'sa' : 'sb'}">` +
-        defs.map(df => { const v = df[1](sp(side)); return `<div class="mvm-dc"><div class="mvm-dcl">${df[0]}</div><div class="mvm-dcv">${mvmPct(v)}</div><div class="mvm-pill sm">${mvmAm(v)}</div></div>`; }).join('') + '</div>';
-      h += `<div class="mvm-panel"><div class="mvm-title">Double chance</div>${grp('a', nameA)}${grp('b', nameB)}</div>`;
+        defs.map(df => { const v = df[1](sp(side)); return `<div class="mvm-dc"><div class="mvm-dcl">${df[0]}</div><div class="mvm-dcv">${mvmPct(v)}</div><div class="mvm-pill sm">Fair ${mvmAm(v)}</div></div>`; }).join('') + '</div>';
+      h += `<div class="mvm-panel"><div class="mvm-title">Double chance</div>${grp('a', nameA)}${grp('b', nameB)}<div class="mvm-note">Pills show the fair price: what the sim's probability would pay with no margin, not a sportsbook price.</div></div>`;
     }
     return h + mvmCalib(simA, simB, rec);
   }
