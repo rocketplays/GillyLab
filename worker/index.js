@@ -4767,7 +4767,7 @@ export default {
           const sm = await loadAssetJson(env, url, "/data/sim-market.json");
           const nrm = (x) => String(x || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
           marketFight = (sm && sm.fights && sm.fights[[nrm(nameA), nrm(nameB)].sort().join("|")]) || null;
-          if (marketFight) marketRecord = await loadAssetJson(env, url, "/data/sim-record.json");
+          marketRecord = await loadAssetJson(env, url, "/data/sim-record.json");
         } catch (e) { marketFight = null; marketRecord = null; }
         return json({
           a: nameA, b: nameB, rounds, result,

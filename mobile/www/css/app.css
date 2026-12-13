@@ -2905,6 +2905,7 @@ html.gl-no-upgrade #portalBtn{ display:none !important; }
     .mvm-mgrid { display: grid; grid-template-columns: 1.3fr 0.7fr 0.7fr 0.6fr 0.8fr 1.6fr; gap: 0.3rem; align-items: center; font-size: 0.84rem; padding: 0.4rem 0; border-top: 1px solid var(--border); font-variant-numeric: tabular-nums; }
     .mvm-mgrid > span:not(:first-child) { text-align: right; }
     .mvm-mhead { font-size: 0.66rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); border-top: none; }
+    .mvm-mgrid.mvm-m3 { grid-template-columns: 1.4fr 1fr 1fr; }
     @media (max-width: 640px) {
       .mvm-panel { padding: 0.85rem 0.75rem; }
       .mvm-mgrid { grid-template-columns: 1.2fr 0.7fr 0.7fr 0.55fr 0.8fr 1.4fr; font-size: 0.78rem; }

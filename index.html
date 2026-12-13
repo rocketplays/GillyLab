@@ -2240,6 +2240,7 @@
     .mvm-mgrid { display: grid; grid-template-columns: 1.3fr 0.7fr 0.7fr 0.6fr 0.8fr 1.6fr; gap: 0.3rem; align-items: center; font-size: 0.84rem; padding: 0.4rem 0; border-top: 1px solid var(--border); font-variant-numeric: tabular-nums; }
     .mvm-mgrid > span:not(:first-child) { text-align: right; }
     .mvm-mhead { font-size: 0.66rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); border-top: none; }
+    .mvm-mgrid.mvm-m3 { grid-template-columns: 1.4fr 1fr 1fr; }
     @media (max-width: 640px) {
       .mvm-panel { padding: 0.85rem 0.75rem; }
       .mvm-mgrid { grid-template-columns: 1.2fr 0.7fr 0.7fr 0.55fr 0.8fr 1.4fr; font-size: 0.78rem; }
@@ -151915,12 +151916,50 @@ function openFighter(name, division, record, rank, initials, country, _skipPush)
     <div class="mvm-legend"><span class="mvm-lg mkt"></span>Market (de-vigged)<span class="mvm-lg sim"></span>Sim${pts.length >= 2 ? '' : ' (today)'}</div>`;
   }
 
+  // Calibration context: how the sim's favorites at this confidence have fared.
+  function mvmCalib(simA, simB, rec) {
+    if (!rec || !rec.fav) return '';
+    const fp = Math.max(simA, simB);
+    const band = rec.fav.find(b => fp >= b.lo && fp < (b.hi >= 1 ? 1.01 : b.hi));
+    if (!band || band.n < 10) return '';
+    return `<div class="mvm-panel"><div class="mvm-title">How has the sim done at this confidence?</div>
+      <div class="mvm-note" style="margin-top:0">When the sim made a fighter a ${Math.round(band.lo * 100)}–${Math.round(band.hi * 100)}% favorite, that fighter won ${band.won} of ${band.n} (${Math.round(band.won / band.n * 100)}%). The sim averaged ${Math.round(band.avgSim * 100)}% and the market ${Math.round(band.avgMkt * 100)}% on those fights. Small samples; treat as context.</div></div>`;
+  }
+
+  // No sportsbook lines for this pair (off-weeks, hypothetical matchups): show
+  // everything the sim itself can say, in betting terms, so the page isn't just
+  // two percentages. Fair price = the odds that exactly match the sim's probability.
+  function mvmProjection(nameA, nameB, result, rec) {
+    const simA = result.probA, simB = 1 - simA;
+    const lastOf = (n) => (n.trim().split(/\s+/).pop() || n);
+    let h = `<div class="mvm-panel"><div class="mvm-title">Sim projection</div>
+      <table class="mvm-tbl"><thead><tr><th></th><th>Win</th><th>Fair price</th></tr></thead><tbody>
+      <tr><td class="mvm-nm">${lastOf(nameA)}</td><td>${mvmPct(simA)}</td><td>${mvmAm(simA)}</td></tr>
+      <tr><td class="mvm-nm">${lastOf(nameB)}</td><td>${mvmPct(simB)}</td><td>${mvmAm(simB)}</td></tr></tbody></table>
+      <div class="mvm-note">No sportsbook lines are posted for this matchup yet. Fair price is the odds that match the sim's probability with no margin added; once books post lines, this page compares them side by side.</div></div>`;
+    const ds = result.distA && result.distB ? { a: result.distA, b: result.distB } : null;
+    if (ds) {
+      const sp = (side) => { const pw = side === 'a' ? simA : simB, d = ds[side]; return { ko: pw * d['KO/TKO'], sub: pw * d['Submission'], dec: pw * d['Decision'] }; };
+      const dtd = simA * ds.a['Decision'] + simB * ds.b['Decision'];
+      const cols = [['ko', 'KO/TKO'], ['sub', 'Submission'], ['dec', 'Decision']];
+      const sec = (side, nm) => `<div class="mvm-msec"><div class="mvm-msub">${nm}</div><div class="mvm-mgrid mvm-m3 mvm-mhead"><span></span><span>Sim</span><span>Fair price</span></div>` +
+        cols.map(c => { const v = sp(side)[c[0]]; return `<div class="mvm-mgrid mvm-m3"><span class="mvm-nm">${c[1]}</span><span>${mvmPct(v)}</span><span>${mvmAm(v)}</span></div>`; }).join('') + '</div>';
+      h += `<div class="mvm-panel"><div class="mvm-title">Method of victory</div>
+        <div class="mvm-tiles"><div><b>${mvmPct(dtd)}</b><span>Goes the distance</span></div><div><b>${mvmPct(1 - dtd)}</b><span>Finish</span></div></div>
+        ${sec('a', nameA)}${sec('b', nameB)}</div>`;
+      const defs = [['KO or Sub', (s) => s.ko + s.sub], ['KO or Dec', (s) => s.ko + s.dec], ['Sub or Dec', (s) => s.sub + s.dec]];
+      const rows = ['a', 'b'].map(side => defs.map(df => { const v = df[1](sp(side)); return `<tr><td class="mvm-nm">${lastOf(side === 'a' ? nameA : nameB)} · ${df[0]}</td><td>${mvmPct(v)}</td><td>${mvmAm(v)}</td></tr>`; }).join('')).join('');
+      h += `<div class="mvm-panel"><div class="mvm-title">Double chance</div>
+        <table class="mvm-tbl"><thead><tr><th></th><th>Sim</th><th>Fair price</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+    }
+    return h + mvmCalib(simA, simB, rec);
+  }
+
   function mvmBuild(nameA, nameB, result, d) {
     const m = d.market && d.market.fights;
-    if (!m) return '';
     const na = mvmNorm(nameA), nb = mvmNorm(nameB);
-    const f = m[[na, nb].sort().join('|')];
-    if (!f || f.consensusA == null) return '';
+    const f = m && m[[na, nb].sort().join('|')];
+    if (!f || f.consensusA == null) return mvmProjection(nameA, nameB, result, d.record);
     const swap = mvmNorm(f.a) !== na;   // entry stores A = alphabetically-first
     const o = (x) => (x == null ? null : (swap ? { a: x.b, b: x.a } : x));
     const mktA = swap ? 1 - f.consensusA : f.consensusA;
@@ -152010,15 +152049,7 @@ function openFighter(name, division, record, rank, initials, country, _skipPush)
       h += `<div class="mvm-note mvm-pad">Method and double-chance prop comparison appears once books post props, usually Thursday or Friday of fight week.</div>`;
     }
 
-    // ---- calibration at this confidence ----
-    if (rec && rec.fav) {
-      const fp = Math.max(simA, simB);
-      const band = rec.fav.find(b => fp >= b.lo && fp < (b.hi >= 1 ? 1.01 : b.hi));
-      if (band && band.n >= 10) {
-        h += `<div class="mvm-panel"><div class="mvm-title">How has the sim done at this confidence?</div>
-          <div class="mvm-note" style="margin-top:0">When the sim made a fighter a ${Math.round(band.lo * 100)}–${Math.round(band.hi * 100)}% favorite, that fighter won ${band.won} of ${band.n} (${Math.round(band.won / band.n * 100)}%). The sim averaged ${Math.round(band.avgSim * 100)}% and the market ${Math.round(band.avgMkt * 100)}% on those fights. Small samples; treat as context.</div></div>`;
-      }
-    }
+    h += mvmCalib(simA, simB, rec);
     return h;
   }
 
