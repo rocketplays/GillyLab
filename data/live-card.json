@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T02:14:15.022Z",
+ "generatedAt": "2026-12-13T02:45:10.268Z",
  "fighters": {
   "Anvarbek Daniyalbekov": {
    "history": [
@@ -4134,6 +4134,194 @@
       ]
      },
      "capturedAt": "2026-12-13T02:14:14.832Z"
+    }
+   ]
+  },
+  "Damian Pinas": {
+   "history": [
+    {
+     "date": "Dec 12, 2026",
+     "opponent": "Chris Ewert",
+     "result": "W",
+     "method": "KO/TKO (Punch)",
+     "round": 1,
+     "time": "2:31",
+     "event": "UFC 335: Oliveira vs. Lopes",
+     "org": "UFC"
+    }
+   ],
+   "stats": [
+    {
+     "date": "Dec 12, 2026",
+     "opponent": "Chris Ewert",
+     "result": "W",
+     "f": {
+      "kd": 1,
+      "sigL": 27,
+      "sigA": 40,
+      "totL": 27,
+      "totA": 40,
+      "tdL": 0,
+      "tdA": 0,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "0:02",
+      "head": [
+       14,
+       26
+      ],
+      "body": [
+       6,
+       6
+      ],
+      "leg": [
+       7,
+       8
+      ],
+      "dist": [
+       23,
+       32
+      ],
+      "clinch": [
+       4,
+       7
+      ],
+      "ground": [
+       0,
+       1
+      ]
+     },
+     "o": {
+      "kd": 0,
+      "sigL": 19,
+      "sigA": 45,
+      "totL": 19,
+      "totA": 45,
+      "tdL": 0,
+      "tdA": 0,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "0:00",
+      "head": [
+       10,
+       34
+      ],
+      "body": [
+       0,
+       0
+      ],
+      "leg": [
+       9,
+       11
+      ],
+      "dist": [
+       17,
+       43
+      ],
+      "clinch": [
+       2,
+       2
+      ],
+      "ground": [
+       0,
+       0
+      ]
+     },
+     "capturedAt": "2026-12-13T02:45:10.001Z"
+    }
+   ]
+  },
+  "Chris Ewert": {
+   "history": [
+    {
+     "date": "Dec 12, 2026",
+     "opponent": "Damian Pinas",
+     "result": "L",
+     "method": "KO/TKO (Punch)",
+     "round": 1,
+     "time": "2:31",
+     "event": "UFC 335: Oliveira vs. Lopes",
+     "org": "UFC"
+    }
+   ],
+   "stats": [
+    {
+     "date": "Dec 12, 2026",
+     "opponent": "Damian Pinas",
+     "result": "L",
+     "f": {
+      "kd": 0,
+      "sigL": 19,
+      "sigA": 45,
+      "totL": 19,
+      "totA": 45,
+      "tdL": 0,
+      "tdA": 0,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "0:00",
+      "head": [
+       10,
+       34
+      ],
+      "body": [
+       0,
+       0
+      ],
+      "leg": [
+       9,
+       11
+      ],
+      "dist": [
+       17,
+       43
+      ],
+      "clinch": [
+       2,
+       2
+      ],
+      "ground": [
+       0,
+       0
+      ]
+     },
+     "o": {
+      "kd": 1,
+      "sigL": 27,
+      "sigA": 40,
+      "totL": 27,
+      "totA": 40,
+      "tdL": 0,
+      "tdA": 0,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "0:02",
+      "head": [
+       14,
+       26
+      ],
+      "body": [
+       6,
+       6
+      ],
+      "leg": [
+       7,
+       8
+      ],
+      "dist": [
+       23,
+       32
+      ],
+      "clinch": [
+       4,
+       7
+      ],
+      "ground": [
+       0,
+       1
+      ]
+     },
+     "capturedAt": "2026-12-13T02:45:10.001Z"
     }
    ]
   }
