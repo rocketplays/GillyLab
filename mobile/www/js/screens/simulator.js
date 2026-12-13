@@ -1021,7 +1021,7 @@ window.GL_SIMULATOR = (function(){
         <div class="mvm-split"><i class="c-fin" style="width:${Math.round((1 - dtd) * 100)}%"></i><i class="c-dist" style="width:${Math.round(dtd * 100)}%"></i></div>
         <div class="mvm-splitlg"><div class="fin"><b>${mvmPct(1 - dtd)}</b><span>Finish</span></div><div class="dist"><b>${mvmPct(dtd)}</b><span>Goes the distance</span></div></div>
         ${sec('a', nameA)}${sec('b', nameB)}
-        <div class="mvm-note">Fair price is what the sim's probability would pay with no margin. It is not a sportsbook price.</div></div>`;
+        <div class="mvm-note">Each percentage is the chance of that outcome across all fights: win probability × how often that fighter wins that way. The rows under the win bar instead split each fighter's wins only (a 40% KO there means 40% of their wins). Fair price is what the sim's probability would pay with no margin, not a sportsbook price.</div></div>`;
       const defs = [['KO or Sub', (s) => s.ko + s.sub], ['KO or Dec', (s) => s.ko + s.dec], ['Sub or Dec', (s) => s.sub + s.dec]];
       const grp = (side, nm) => `<div class="mvm-msub ${side === 'a' ? 'sa' : 'sb'}">${nm}</div><div class="mvm-dcs ${side === 'a' ? 'sa' : 'sb'}">` +
         defs.map(df => { const v = df[1](sp(side)); return `<div class="mvm-dc"><div class="mvm-dcl">${df[0]}</div><div class="mvm-dcv">${mvmPct(v)}</div><div class="mvm-pill sm">Fair ${mvmAm(v)}</div></div>`; }).join('') + '</div>';
@@ -1104,7 +1104,7 @@ window.GL_SIMULATOR = (function(){
       h += `<div class="mvm-panel"><div class="mvm-title">Method of victory · Sim vs props</div>
         <div class="mvm-tiles"><div><b>${mvmPct(dtd)}</b><span>Goes the distance</span></div><div><b>${mvmPct(1 - dtd)}</b><span>Finish</span></div></div>
         ${sec('a', nameA)}${sec('b', nameB)}
-        <div class="mvm-note">Prop prices as of ${P.asOf || 'last pull'}. Market % is the median across books, normalised.</div></div>`;
+        <div class="mvm-note">Sim % is the chance of each outcome across all fights (win probability × how they usually win), so it is lower than the split shown under the win bar. Prop prices as of ${P.asOf || 'last pull'}; market % is the median across books, normalised.</div></div>`;
       if (P.doubleChance && Object.keys(P.doubleChance).length) {
         const dc = {}; Object.keys(P.doubleChance).forEach(b => { dc[b] = o(P.doubleChance[b]); });
         const defs = [['koSub', 'KO or Sub', (s) => s.ko + s.sub], ['koDec', 'KO or Dec', (s) => s.ko + s.dec], ['subDec', 'Sub or Dec', (s) => s.sub + s.dec]];

@@ -2991,3 +2991,5 @@ html.gl-no-upgrade #portalBtn{ display:none !important; }
     .mvm-mrow:first-of-type { border-top: none; }
     .mvm-chip { background: none; }
     .mvm-note { margin-top: 0.8rem; }
+
+    .mvm-splitlg .dist b { margin-left: 0; margin-right: 0.4rem; }
