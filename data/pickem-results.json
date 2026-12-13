@@ -1,6 +1,114 @@
 {
-  "generatedAt": "2026-12-13T03:41:30.454Z",
+  "generatedAt": "2026-12-13T10:29:05.845Z",
   "events": [
+    {
+      "slug": "ufc-335",
+      "name": "UFC 335: Oliveira vs. Lopes",
+      "date": "2026-12-13",
+      "bouts": [
+        {
+          "f1": "Charles Oliveira",
+          "f2": "Diego Lopes",
+          "winner": "Diego Lopes",
+          "method": "KO/TKO",
+          "round": 1,
+          "voided": false
+        },
+        {
+          "f1": "Alex Pereira",
+          "f2": "Sergei Pavlovich",
+          "winner": "Alex Pereira",
+          "method": "KO/TKO",
+          "round": 2,
+          "voided": false
+        },
+        {
+          "f1": "Brandon Moreno",
+          "f2": "Charles Johnson",
+          "winner": "Brandon Moreno",
+          "method": "Decision - Unanimous",
+          "round": 3,
+          "voided": false
+        },
+        {
+          "f1": "King Green",
+          "f2": "Jared Gordon",
+          "winner": "Jared Gordon",
+          "method": "Decision - Unanimous",
+          "round": 3,
+          "voided": false
+        },
+        {
+          "f1": "Damian Pinas",
+          "f2": "Chris Ewert",
+          "winner": "Damian Pinas",
+          "method": "KO/TKO",
+          "round": 1,
+          "voided": false
+        },
+        {
+          "f1": "Kyler Phillips",
+          "f2": "Ethyn Ewing",
+          "winner": "Ethyn Ewing",
+          "method": "Decision - Unanimous",
+          "round": 3,
+          "voided": false
+        },
+        {
+          "f1": "Chase Hooper",
+          "f2": "Chris Padilla",
+          "voided": true
+        },
+        {
+          "f1": "Chris Gutierrez",
+          "f2": "Cody Haddon",
+          "winner": "Cody Haddon",
+          "method": "Submission",
+          "round": 2,
+          "voided": false
+        },
+        {
+          "f1": "Quentin Pasley",
+          "f2": "Junior Tafa",
+          "winner": "Junior Tafa",
+          "method": "KO/TKO",
+          "round": 1,
+          "voided": false
+        },
+        {
+          "f1": "Jacqueline Cavalcanti",
+          "f2": "Michelle Montague",
+          "winner": "Michelle Montague",
+          "method": "Submission",
+          "round": 2,
+          "voided": false
+        },
+        {
+          "f1": "Malcolm Wellmaker",
+          "f2": "John Yannis",
+          "winner": "John Yannis",
+          "method": "Decision - Split",
+          "round": 3,
+          "voided": false
+        },
+        {
+          "f1": "Angela Hill",
+          "f2": "Shanelle Dyer",
+          "winner": "Angela Hill",
+          "method": "Decision - Unanimous",
+          "round": 3,
+          "voided": false
+        },
+        {
+          "f1": "Roque Conceição",
+          "f2": "Nilson Rojas",
+          "winner": "Roque Conceição",
+          "method": "Decision - Unanimous",
+          "round": 3,
+          "voided": false
+        }
+      ]
+    },
     {
       "slug": "ufc-fight-night-december-05-2026",
       "name": "UFC Fight Night: Adesanya vs Kopylov",
@@ -3589,117 +3697,6 @@
           "winner": "Kody Steele",
           "method": "Submission",
           "round": 1,
-          "voided": false
-        }
-      ]
-    },
-    {
-      "slug": "ufc-fight-night-april-25-2026",
-      "name": "UFC Fight Night: Sterling vs. Zalal",
-      "date": "2026-04-26",
-      "bouts": [
-        {
-          "f1": "Aljamain Sterling",
-          "f2": "Youssef Zalal",
-          "winner": "Aljamain Sterling",
-          "method": "Decision - Unanimous",
-          "round": 5,
-          "voided": false
-        },
-        {
-          "f1": "Norma Dumont",
-          "f2": "Joselyne Edwards",
-          "winner": "Joselyne Edwards",
-          "method": "Decision - Unanimous",
-          "round": 3,
-          "voided": false
-        },
-        {
-          "f1": "Rafa Garcia",
-          "f2": "Alexander Hernandez",
-          "winner": "Rafa Garcia",
-          "method": "Decision - Unanimous",
-          "round": 3,
-          "voided": false
-        },
-        {
-          "f1": "Davey Grant",
-          "f2": "Adrian Luna Martinetti",
-          "winner": "Davey Grant",
-          "method": "Decision - Unanimous",
-          "round": 3,
-          "voided": false
-        },
-        {
-          "f1": "Montel Jackson",
-          "f2": "Raoni Barcelos",
-          "winner": "Raoni Barcelos",
-          "method": "Decision - Split",
-          "round": 3,
-          "voided": false
-        },
-        {
-          "f1": "Marcus Buchecha",
-          "f2": "Ryan Spann",
-          "winner": "Ryan Spann",
-          "method": "KO/TKO",
-          "round": 2,
-          "voided": false
-        },
-        {
-          "f1": "Rodolfo Vieira",
-          "f2": "Eric McConico",
-          "winner": "Eric McConico",
-          "method": "Decision - Unanimous",
-          "round": 3,
-          "voided": false
-        },
-        {
-          "f1": "Jackson McVey",
-          "f2": "Sedriques Dumas",
-          "winner": "Jackson McVey",
-          "method": "Submission",
-          "round": 1,
-          "voided": false
-        },
-        {
-          "f1": "Mayra Bueno Silva",
-          "f2": "Michelle Montague",
-          "winner": "Michelle Montague",
-          "method": "Decision - Unanimous",
-          "round": 3,
-          "voided": false
-        },
-        {
-          "f1": "Jafel Filho",
-          "f2": "Cody Durden",
-          "winner": "Cody Durden",
-          "method": "Decision - Unanimous",
-          "round": 3,
-          "voided": false
-        },
-        {
-          "f1": "Francis Marshall",
-          "f2": "Lucas Brennan",
-          "winner": "Francis Marshall",
-          "method": "Decision - Unanimous",
-          "round": 3,
-          "voided": false
-        },
-        {
-          "f1": "Max Griffin",
-          "f2": "Victor Valenzuela",
-          "winner": "Victor Valenzuela",
-          "method": "Decision - Unanimous",
-          "round": 3,
-          "voided": false
-        },
-        {
-          "f1": "Talita Alencar",
-          "f2": "Julia Polastri",
-          "winner": "Talita Alencar",
-          "method": "Decision - Unanimous",
-          "round": 3,
           "voided": false
         }
       ]
