@@ -101,6 +101,11 @@ window.GL_API = (function(){
       body: opts.body ? JSON.stringify(opts.body) : undefined,
     }).then(function(res){
       return res.json().catch(function(){ return {}; }).then(function(data){
+        // A bearer token the worker no longer accepts (expired while the app sat
+        // idle): sign out locally instead of limping on as a nameless free user.
+        // Login/signup 401s are just bad credentials, and only a request that
+        // actually carried a token can mean "your session died".
+        if (res.status === 401 && token && !/^\/api\/(login|signup|magic)/.test(path) && window.GL_AUTH && window.GL_AUTH.expire) window.GL_AUTH.expire();
         if (!res.ok) throw Object.assign(new Error(data.error || 'Request failed'), { status: res.status, data: data });
         return data;
       });

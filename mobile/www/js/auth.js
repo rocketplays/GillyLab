@@ -68,6 +68,13 @@ window.GL_AUTH = (function(){
     } catch(e){ return null; }
   }
 
+  // Clears a dead session locally (no network). Safe to call repeatedly.
+  function expire(){
+    if (!state.loggedIn && !state.token) return Promise.resolve();
+    state = { loggedIn:false, email:null, token:null };
+    return save().then(notify);
+  }
+
   function maybeRefresh(){
     if (!state.loggedIn || !state.token) return Promise.resolve();
     var exp = decodeExp(state.token);
@@ -76,7 +83,12 @@ window.GL_AUTH = (function(){
     // (readSession rejects an already-expired token -- see worker
     // comment), so don't spend a request finding that out. The next
     // login/signup is what recovers from that state, same as today.
-    if (!exp || exp <= now) return Promise.resolve();
+    if (!exp) return Promise.resolve();
+    // Already expired: the worker rejects it on every call, so keeping it only
+    // leaves the app looking logged-in but behaving like a free, nameless
+    // account with every screen failing to load. Drop it so the signed-out
+    // state (and its login prompts) shows instead.
+    if (exp <= now) return expire();
     if (exp - now > REFRESH_MARGIN_SEC) return Promise.resolve();
     if (refreshing) return refreshing;
     refreshing = window.GL_API.refresh().then(function(data){
@@ -109,6 +121,7 @@ window.GL_AUTH = (function(){
 
   return {
     onChange: function(fn){ listeners.push(fn); },
+    expire: expire,
     ready: ready,
     isLoggedIn: function(){ return state.loggedIn; },
     email: function(){ return state.email; },
