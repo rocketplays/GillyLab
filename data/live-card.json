@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T01:02:08.762Z",
+ "generatedAt": "2026-12-13T01:32:37.506Z",
  "fighters": {
   "Anvarbek Daniyalbekov": {
    "history": [
@@ -3758,6 +3758,194 @@
       ]
      },
      "capturedAt": "2026-12-13T01:02:08.612Z"
+    }
+   ]
+  },
+  "Chase Hooper": {
+   "history": [
+    {
+     "date": "Dec 12, 2026",
+     "opponent": "Chris Padilla",
+     "result": "NC",
+     "method": "No Contest",
+     "round": 2,
+     "time": "1:28",
+     "event": "UFC 335: Oliveira vs. Lopes",
+     "org": "UFC"
+    }
+   ],
+   "stats": [
+    {
+     "date": "Dec 12, 2026",
+     "opponent": "Chris Padilla",
+     "result": "NC",
+     "f": {
+      "kd": 0,
+      "sigL": 22,
+      "sigA": 45,
+      "totL": 26,
+      "totA": 49,
+      "tdL": 1,
+      "tdA": 4,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "1:08",
+      "head": [
+       14,
+       32
+      ],
+      "body": [
+       6,
+       10
+      ],
+      "leg": [
+       2,
+       3
+      ],
+      "dist": [
+       14,
+       34
+      ],
+      "clinch": [
+       1,
+       1
+      ],
+      "ground": [
+       7,
+       10
+      ]
+     },
+     "o": {
+      "kd": 0,
+      "sigL": 14,
+      "sigA": 37,
+      "totL": 19,
+      "totA": 42,
+      "tdL": 0,
+      "tdA": 0,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "0:30",
+      "head": [
+       5,
+       22
+      ],
+      "body": [
+       1,
+       2
+      ],
+      "leg": [
+       8,
+       13
+      ],
+      "dist": [
+       13,
+       35
+      ],
+      "clinch": [
+       1,
+       1
+      ],
+      "ground": [
+       0,
+       1
+      ]
+     },
+     "capturedAt": "2026-12-13T01:32:37.327Z"
+    }
+   ]
+  },
+  "Chris Padilla": {
+   "history": [
+    {
+     "date": "Dec 12, 2026",
+     "opponent": "Chase Hooper",
+     "result": "NC",
+     "method": "No Contest",
+     "round": 2,
+     "time": "1:28",
+     "event": "UFC 335: Oliveira vs. Lopes",
+     "org": "UFC"
+    }
+   ],
+   "stats": [
+    {
+     "date": "Dec 12, 2026",
+     "opponent": "Chase Hooper",
+     "result": "NC",
+     "f": {
+      "kd": 0,
+      "sigL": 14,
+      "sigA": 37,
+      "totL": 19,
+      "totA": 42,
+      "tdL": 0,
+      "tdA": 0,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "0:30",
+      "head": [
+       5,
+       22
+      ],
+      "body": [
+       1,
+       2
+      ],
+      "leg": [
+       8,
+       13
+      ],
+      "dist": [
+       13,
+       35
+      ],
+      "clinch": [
+       1,
+       1
+      ],
+      "ground": [
+       0,
+       1
+      ]
+     },
+     "o": {
+      "kd": 0,
+      "sigL": 22,
+      "sigA": 45,
+      "totL": 26,
+      "totA": 49,
+      "tdL": 1,
+      "tdA": 4,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "1:08",
+      "head": [
+       14,
+       32
+      ],
+      "body": [
+       6,
+       10
+      ],
+      "leg": [
+       2,
+       3
+      ],
+      "dist": [
+       14,
+       34
+      ],
+      "clinch": [
+       1,
+       1
+      ],
+      "ground": [
+       7,
+       10
+      ]
+     },
+     "capturedAt": "2026-12-13T01:32:37.327Z"
     }
    ]
   }
