@@ -2298,6 +2298,24 @@
     .mvm-mrow { grid-template-columns: 6.4rem 1fr 2.8rem 5.6rem; gap: 0.5rem; }
     .mvm-mbar i.c-won { background: var(--text); }
     @media (max-width: 640px) { .mvm-mrow { grid-template-columns: 5.6rem 1fr 2.6rem 5.4rem; gap: 0.35rem; } }
+    /* flat layout: sections separated by rules, no boxes inside boxes */
+    .mvm-panel { background: none; border: none; border-top: 1px solid var(--border); border-radius: 0; padding: 1.1rem 0 0.2rem; margin-top: 1.1rem; }
+    .mvm-hero { gap: 0; }
+    .mvm-hcard, .mvm-hcard.fav, .mvm-hcard.dog { background: none; border: none; border-radius: 0; padding: 0.3rem 0.6rem; }
+    .mvm-hcard + .mvm-hcard { border-left: 1px solid var(--border); }
+    .mvm-hcard .mvm-pill { background: none; }
+    .mvm-tiles > div { background: none; border-radius: 0; padding: 0.1rem 0; }
+    .mvm-tiles > div + div { border-left: 1px solid var(--border); padding-left: 1rem; }
+    .mvm-dcs { gap: 0; }
+    .mvm-dc, .mvm-dcs.sb .mvm-dc { background: none; border: none; border-radius: 0; padding: 0.3rem 0.3rem; }
+    .mvm-dc + .mvm-dc { border-left: 1px solid var(--border); }
+    .mvm-pill { background: none; }
+    .mvm-split { gap: 0; height: 10px; }
+    .mvm-msub.sa, .mvm-msub.sb { margin: 0.9rem 0 0.1rem; }
+    .mvm-mrow { border-top: 1px solid var(--border); padding: 0.5rem 0; }
+    .mvm-mrow:first-of-type { border-top: none; }
+    .mvm-chip { background: none; }
+    .mvm-note { margin-top: 0.8rem; }
     @media (max-width: 640px) {
       .mvm-panel { padding: 0.85rem 0.75rem; }
       .mvm-mgrid { grid-template-columns: 1.2fr 0.7fr 0.7fr 0.55fr 0.8fr 1.4fr; font-size: 0.78rem; }
