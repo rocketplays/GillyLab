@@ -49,7 +49,13 @@ function extractLiteral(name) {
   let start = -1, isArr = false;
   for (let i = 0; i < lines.length; i++) {
     const m = re.exec(lines[i]);
-    if (m) { start = i; isArr = m[1] === '['; break; }
+    if (!m) continue;
+    // Skip same-line empty literals like `var FIGHTERS = [];` (the Legends Bracket
+    // embed declares one at 2026-09-25) -- the real data literal is multi-line.
+    // Without this the extractor grabbed the empty stub, threw, and silently
+    // stopped prediction logging from Sep 26 on.
+    if (/^[\[{]\s*[\]}]\s*;?\s*(\/\/.*)?$/.test(lines[i].slice(m.index + m[0].length - 1))) continue;
+    start = i; isArr = m[1] === '['; break;
   }
   if (start < 0) throw new Error('literal not found: ' + name);
   const closeRe = isArr ? /^\s*\];\s*$/ : /^\s*\};\s*$/;

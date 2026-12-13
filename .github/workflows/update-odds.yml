@@ -447,8 +447,11 @@ jobs:
       # blocks the odds update/deploy.
       - name: Log model predictions vs market
         run: |
-          node scripts/sim-backtest/extract-sim.cjs || true
-          node scripts/log-predictions.cjs || true
+          # Still non-fatal, but a failure now raises a red annotation on the run
+          # summary instead of passing silently (extract-sim broke unnoticed from
+          # 2026-09-26 to 12-13 and prediction logging stopped).
+          node scripts/sim-backtest/extract-sim.cjs || echo "::error title=Prediction logging::extract-sim.cjs failed - predictions are NOT being logged"
+          node scripts/log-predictions.cjs || echo "::error title=Prediction logging::log-predictions.cjs failed"
 
       # data/climb.json (The Climb's ladder — name/rank/record/power/style per
       # fighter) was never wired into this pipeline at all before 2026-07-30;
