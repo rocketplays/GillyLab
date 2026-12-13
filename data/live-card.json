@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T02:45:10.268Z",
+ "generatedAt": "2026-12-13T03:31:04.668Z",
  "fighters": {
   "Anvarbek Daniyalbekov": {
    "history": [
@@ -4322,6 +4322,194 @@
       ]
      },
      "capturedAt": "2026-12-13T02:45:10.001Z"
+    }
+   ]
+  },
+  "King Green": {
+   "history": [
+    {
+     "date": "Dec 12, 2026",
+     "opponent": "Jared Gordon",
+     "result": "L",
+     "method": "Decision (Unanimous)",
+     "round": 3,
+     "time": "5:00",
+     "event": "UFC 335: Oliveira vs. Lopes",
+     "org": "UFC"
+    }
+   ],
+   "stats": [
+    {
+     "date": "Dec 12, 2026",
+     "opponent": "Jared Gordon",
+     "result": "L",
+     "f": {
+      "kd": 0,
+      "sigL": 47,
+      "sigA": 97,
+      "totL": 62,
+      "totA": 117,
+      "tdL": 1,
+      "tdA": 3,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "2:03",
+      "head": [
+       24,
+       65
+      ],
+      "body": [
+       19,
+       25
+      ],
+      "leg": [
+       4,
+       7
+      ],
+      "dist": [
+       33,
+       80
+      ],
+      "clinch": [
+       14,
+       17
+      ],
+      "ground": [
+       0,
+       0
+      ]
+     },
+     "o": {
+      "kd": 0,
+      "sigL": 40,
+      "sigA": 91,
+      "totL": 101,
+      "totA": 167,
+      "tdL": 3,
+      "tdA": 5,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "5:41",
+      "head": [
+       24,
+       59
+      ],
+      "body": [
+       9,
+       19
+      ],
+      "leg": [
+       7,
+       13
+      ],
+      "dist": [
+       37,
+       85
+      ],
+      "clinch": [
+       3,
+       6
+      ],
+      "ground": [
+       0,
+       0
+      ]
+     },
+     "capturedAt": "2026-12-13T03:31:04.504Z"
+    }
+   ]
+  },
+  "Jared Gordon": {
+   "history": [
+    {
+     "date": "Dec 12, 2026",
+     "opponent": "King Green",
+     "result": "W",
+     "method": "Decision (Unanimous)",
+     "round": 3,
+     "time": "5:00",
+     "event": "UFC 335: Oliveira vs. Lopes",
+     "org": "UFC"
+    }
+   ],
+   "stats": [
+    {
+     "date": "Dec 12, 2026",
+     "opponent": "King Green",
+     "result": "W",
+     "f": {
+      "kd": 0,
+      "sigL": 40,
+      "sigA": 91,
+      "totL": 101,
+      "totA": 167,
+      "tdL": 3,
+      "tdA": 5,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "5:41",
+      "head": [
+       24,
+       59
+      ],
+      "body": [
+       9,
+       19
+      ],
+      "leg": [
+       7,
+       13
+      ],
+      "dist": [
+       37,
+       85
+      ],
+      "clinch": [
+       3,
+       6
+      ],
+      "ground": [
+       0,
+       0
+      ]
+     },
+     "o": {
+      "kd": 0,
+      "sigL": 47,
+      "sigA": 97,
+      "totL": 62,
+      "totA": 117,
+      "tdL": 1,
+      "tdA": 3,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "2:03",
+      "head": [
+       24,
+       65
+      ],
+      "body": [
+       19,
+       25
+      ],
+      "leg": [
+       4,
+       7
+      ],
+      "dist": [
+       33,
+       80
+      ],
+      "clinch": [
+       14,
+       17
+      ],
+      "ground": [
+       0,
+       0
+      ]
+     },
+     "capturedAt": "2026-12-13T03:31:04.504Z"
     }
    ]
   }
