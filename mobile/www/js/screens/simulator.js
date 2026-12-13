@@ -989,8 +989,12 @@ window.GL_SIMULATOR = (function(){
     const fp = Math.max(simA, simB);
     const band = rec.fav.find(b => fp >= b.lo && fp < (b.hi >= 1 ? 1.01 : b.hi));
     if (!band || band.n < 10) return '';
+    const won = band.won / band.n;
+    const bar = (lbl, v, cls) => `<div class="mvm-crow"><span class="mvm-clbl">${lbl}</span><div class="mvm-mbar"><i class="${cls}" style="width:${Math.round(v * 100)}%"></i></div><b>${Math.round(v * 100)}%</b></div>`;
     return `<div class="mvm-panel"><div class="mvm-title">How has the sim done at this confidence?</div>
-      <div class="mvm-note" style="margin-top:0">When the sim made a fighter a ${Math.round(band.lo * 100)}–${Math.round(band.hi * 100)}% favorite, that fighter won ${band.won} of ${band.n} (${Math.round(band.won / band.n * 100)}%). The sim averaged ${Math.round(band.avgSim * 100)}% and the market ${Math.round(band.avgMkt * 100)}% on those fights. Small samples; treat as context.</div></div>`;
+      <div class="mvm-note" style="margin-top:0">Fights where the sim made a fighter a ${Math.round(band.lo * 100)}–${Math.round(band.hi * 100)}% favorite: that fighter won <b class="mvm-hi">${band.won} of ${band.n}</b>.</div>
+      <div class="mvm-cbars">${bar('Sim said', band.avgSim, 'c-sim')}${bar('Market said', band.avgMkt, 'c-mkt')}${bar('Actually won', won, 'c-won')}</div>
+      <div class="mvm-note">Small samples; treat as context.</div></div>`;
   }
 
   // No sportsbook lines for this pair (off-weeks, hypothetical matchups): show
@@ -999,25 +1003,28 @@ window.GL_SIMULATOR = (function(){
   function mvmProjection(nameA, nameB, result, rec) {
     const simA = result.probA, simB = 1 - simA;
     const lastOf = (n) => (n.trim().split(/\s+/).pop() || n);
+    const aFav = simA >= simB;
+    const card = (nm, p, fav, side) => `<div class="mvm-hcard ${fav ? 'fav' : 'dog'}"><div class="mvm-hname">${lastOf(nm)}</div><div class="mvm-hpct">${mvmPct(p)}</div><div class="mvm-pill">Fair ${mvmAm(p)}</div></div>`;
     let h = `<div class="mvm-panel"><div class="mvm-title">Sim projection</div>
-      <table class="mvm-tbl"><thead><tr><th></th><th>Win</th><th>Fair price</th></tr></thead><tbody>
-      <tr><td class="mvm-nm">${lastOf(nameA)}</td><td>${mvmPct(simA)}</td><td>${mvmAm(simA)}</td></tr>
-      <tr><td class="mvm-nm">${lastOf(nameB)}</td><td>${mvmPct(simB)}</td><td>${mvmAm(simB)}</td></tr></tbody></table>
-      <div class="mvm-note">No sportsbook lines are posted for this matchup yet. Fair price is the odds that match the sim's probability with no margin added; once books post lines, this page compares them side by side.</div></div>`;
+      <div class="mvm-hero">${card(nameA, simA, aFav)}${card(nameB, simB, !aFav)}</div>
+      <div class="mvm-note">No sportsbook lines are posted for this matchup yet. Fair price is the odds that match the sim's probability with no margin added. Once books post lines, this page compares them side by side.</div></div>`;
     const ds = result.distA && result.distB ? { a: result.distA, b: result.distB } : null;
     if (ds) {
       const sp = (side) => { const pw = side === 'a' ? simA : simB, d = ds[side]; return { ko: pw * d['KO/TKO'], sub: pw * d['Submission'], dec: pw * d['Decision'] }; };
       const dtd = simA * ds.a['Decision'] + simB * ds.b['Decision'];
-      const cols = [['ko', 'KO/TKO'], ['sub', 'Submission'], ['dec', 'Decision']];
-      const sec = (side, nm) => `<div class="mvm-msec"><div class="mvm-msub">${nm}</div><div class="mvm-mgrid mvm-m3 mvm-mhead"><span></span><span>Sim</span><span>Fair price</span></div>` +
-        cols.map(c => { const v = sp(side)[c[0]]; return `<div class="mvm-mgrid mvm-m3"><span class="mvm-nm">${c[1]}</span><span>${mvmPct(v)}</span><span>${mvmAm(v)}</span></div>`; }).join('') + '</div>';
+      const all = [].concat(Object.values(sp('a')), Object.values(sp('b')));
+      const mx = Math.max.apply(null, all) || 1;
+      const cols = [['ko', 'KO/TKO', 'c-ko'], ['sub', 'Submission', 'c-sub'], ['dec', 'Decision', 'c-dec']];
+      const sec = (side, nm) => `<div class="mvm-msec"><div class="mvm-msub ${side === 'a' ? 'sa' : 'sb'}">${nm}</div>` +
+        cols.map(c => { const v = sp(side)[c[0]]; return `<div class="mvm-mrow ${c[2]}"><span class="mvm-nm"><i class="mvm-dot"></i>${c[1]}</span><div class="mvm-mbar"><i style="width:${Math.max(3, Math.round(v / mx * 100))}%"></i></div><b>${mvmPct(v)}</b><span class="mvm-pill sm">${mvmAm(v)}</span></div>`; }).join('') + '</div>';
       h += `<div class="mvm-panel"><div class="mvm-title">Method of victory</div>
-        <div class="mvm-tiles"><div><b>${mvmPct(dtd)}</b><span>Goes the distance</span></div><div><b>${mvmPct(1 - dtd)}</b><span>Finish</span></div></div>
+        <div class="mvm-split"><i class="c-fin" style="width:${Math.round((1 - dtd) * 100)}%"></i><i class="c-dist" style="width:${Math.round(dtd * 100)}%"></i></div>
+        <div class="mvm-splitlg"><div class="fin"><b>${mvmPct(1 - dtd)}</b><span>Finish</span></div><div class="dist"><b>${mvmPct(dtd)}</b><span>Goes the distance</span></div></div>
         ${sec('a', nameA)}${sec('b', nameB)}</div>`;
       const defs = [['KO or Sub', (s) => s.ko + s.sub], ['KO or Dec', (s) => s.ko + s.dec], ['Sub or Dec', (s) => s.sub + s.dec]];
-      const rows = ['a', 'b'].map(side => defs.map(df => { const v = df[1](sp(side)); return `<tr><td class="mvm-nm">${lastOf(side === 'a' ? nameA : nameB)} · ${df[0]}</td><td>${mvmPct(v)}</td><td>${mvmAm(v)}</td></tr>`; }).join('')).join('');
-      h += `<div class="mvm-panel"><div class="mvm-title">Double chance</div>
-        <table class="mvm-tbl"><thead><tr><th></th><th>Sim</th><th>Fair price</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+      const grp = (side, nm) => `<div class="mvm-msub ${side === 'a' ? 'sa' : 'sb'}">${nm}</div><div class="mvm-dcs ${side === 'a' ? 'sa' : 'sb'}">` +
+        defs.map(df => { const v = df[1](sp(side)); return `<div class="mvm-dc"><div class="mvm-dcl">${df[0]}</div><div class="mvm-dcv">${mvmPct(v)}</div><div class="mvm-pill sm">${mvmAm(v)}</div></div>`; }).join('') + '</div>';
+      h += `<div class="mvm-panel"><div class="mvm-title">Double chance</div>${grp('a', nameA)}${grp('b', nameB)}</div>`;
     }
     return h + mvmCalib(simA, simB, rec);
   }
@@ -1143,7 +1150,6 @@ window.GL_SIMULATOR = (function(){
         '</div>' +
         powerRowHTML(result) +
         (marketHtml || '') +
-        ddBarHTML(nameA, nameB) +
         '<p class="gl-muted" style="margin-top:1rem;font-size:.72rem">Based on ' + result.n.toLocaleString() + ' simulated fights. A projection, not a prediction — anyone can win on the night.</p>' +
         (window.GL_SHEET ? '<button type="button" class="gl-sheet-btn" id="simShareBtn">Share this simulation</button>' : '') +
       '</div>'

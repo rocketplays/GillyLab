@@ -2241,6 +2241,45 @@
     .mvm-mgrid > span:not(:first-child) { text-align: right; }
     .mvm-mhead { font-size: 0.66rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); border-top: none; }
     .mvm-mgrid.mvm-m3 { grid-template-columns: 1.4fr 1fr 1fr; }
+    .mvm-title::before { content: ''; display: inline-block; width: 4px; height: 0.95em; background: var(--accent); border-radius: 2px; margin-right: 0.55rem; vertical-align: -0.1em; }
+    .mvm-hi { color: var(--accent); }
+    .mvm-pill { display: inline-block; background: var(--surface2); border: 1px solid var(--border); border-radius: 99px; padding: 0.15rem 0.65rem; font-size: 0.8rem; font-weight: 700; color: var(--text); font-variant-numeric: tabular-nums; }
+    .mvm-pill.sm { padding: 0.05rem 0.5rem; font-size: 0.74rem; justify-self: end; }
+    .mvm-hero { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; }
+    .mvm-hcard { border-radius: 12px; padding: 0.9rem 0.6rem; text-align: center; border: 1px solid var(--border); background: var(--surface2); }
+    .mvm-hcard.fav { border-color: var(--accent); background: linear-gradient(180deg, rgba(0,230,104,0.16), rgba(0,230,104,0.03)); }
+    .mvm-hcard.dog { border-color: rgba(255,61,0,0.45); background: linear-gradient(180deg, rgba(255,61,0,0.12), rgba(255,61,0,0.02)); }
+    .mvm-hname { font-size: 0.78rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+    .mvm-hpct { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 2.9rem; line-height: 1.05; margin: 0.15rem 0 0.4rem; }
+    .mvm-hcard.fav .mvm-hpct { color: var(--accent); } .mvm-hcard.dog .mvm-hpct { color: var(--accent2); }
+    .mvm-hcard.fav .mvm-pill { border-color: rgba(0,230,104,0.5); } .mvm-hcard.dog .mvm-pill { border-color: rgba(255,61,0,0.5); }
+    .c-ko { --c: #ff3d00; } .c-sub { --c: #4da3ff; } .c-dec { --c: #00e668; }
+    .mvm-dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: var(--c); margin-right: 0.5rem; }
+    .mvm-msub.sa, .mvm-msub.sb { display: flex; align-items: center; gap: 0.4rem; font-family: 'Barlow Condensed', sans-serif; font-size: 1rem; letter-spacing: 0.05em; text-transform: uppercase; margin: 0.9rem 0 0.35rem; }
+    .mvm-msub.sa { color: var(--accent); } .mvm-msub.sb { color: var(--accent2); }
+    .mvm-mrow { display: grid; grid-template-columns: 7.4rem 1fr 3rem 3.6rem; gap: 0.6rem; align-items: center; padding: 0.38rem 0; font-size: 0.86rem; }
+    .mvm-mrow b { text-align: right; font-variant-numeric: tabular-nums; }
+    .mvm-mbar { height: 8px; background: var(--surface2); border-radius: 99px; overflow: hidden; }
+    .mvm-mbar i { display: block; height: 100%; border-radius: 99px; background: var(--c, var(--accent)); }
+    .mvm-split { display: flex; height: 14px; border-radius: 99px; overflow: hidden; background: var(--surface2); gap: 2px; }
+    .mvm-split i { display: block; height: 100%; } .mvm-split .c-fin { background: #ff3d00; } .mvm-split .c-dist { background: #00e668; }
+    .mvm-splitlg { display: flex; justify-content: space-between; margin: 0.5rem 0 0.2rem; }
+    .mvm-splitlg b { font-family: 'Barlow Condensed', sans-serif; font-size: 1.7rem; line-height: 1; margin-right: 0.4rem; }
+    .mvm-splitlg span { font-size: 0.74rem; color: var(--muted); }
+    .mvm-splitlg .fin b { color: #ff3d00; } .mvm-splitlg .dist { text-align: right; } .mvm-splitlg .dist b { color: #00e668; margin-right: 0; margin-left: 0.4rem; }
+    .mvm-dcs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.5rem; }
+    .mvm-dc { background: var(--surface2); border-radius: 10px; padding: 0.6rem 0.4rem; text-align: center; border-top: 3px solid var(--accent); }
+    .mvm-dcs.sb .mvm-dc { border-top-color: var(--accent2); }
+    .mvm-dcl { font-size: 0.68rem; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); }
+    .mvm-dcv { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 1.7rem; margin: 0.1rem 0 0.3rem; }
+    .mvm-dcs.sa .mvm-dcv { color: var(--accent); } .mvm-dcs.sb .mvm-dcv { color: var(--accent2); }
+    .mvm-cbars { margin: 0.7rem 0 0.2rem; }
+    .mvm-crow { display: grid; grid-template-columns: 5.6rem 1fr 2.6rem; gap: 0.6rem; align-items: center; padding: 0.3rem 0; font-size: 0.84rem; }
+    .mvm-crow b { text-align: right; } .mvm-clbl { color: var(--muted); }
+    .c-sim { background: var(--accent); } .c-mkt { background: #8a8f99; } .c-won { background: #4da3ff; }
+    .mvm-mbar i.c-sim { background: var(--accent); } .mvm-mbar i.c-mkt { background: #8a8f99; } .mvm-mbar i.c-won { background: #4da3ff; }
+    .mvm-mrow .mvm-nm { white-space: nowrap; }
+    @media (max-width: 640px) { .mvm-mrow { grid-template-columns: 6.8rem 1fr 2.6rem 3.2rem; gap: 0.4rem; font-size: 0.8rem; } .mvm-hpct { font-size: 2.5rem; } }
     @media (max-width: 640px) {
       .mvm-panel { padding: 0.85rem 0.75rem; }
       .mvm-mgrid { grid-template-columns: 1.2fr 0.7fr 0.7fr 0.55fr 0.8fr 1.4fr; font-size: 0.78rem; }
@@ -151922,8 +151961,12 @@ function openFighter(name, division, record, rank, initials, country, _skipPush)
     const fp = Math.max(simA, simB);
     const band = rec.fav.find(b => fp >= b.lo && fp < (b.hi >= 1 ? 1.01 : b.hi));
     if (!band || band.n < 10) return '';
+    const won = band.won / band.n;
+    const bar = (lbl, v, cls) => `<div class="mvm-crow"><span class="mvm-clbl">${lbl}</span><div class="mvm-mbar"><i class="${cls}" style="width:${Math.round(v * 100)}%"></i></div><b>${Math.round(v * 100)}%</b></div>`;
     return `<div class="mvm-panel"><div class="mvm-title">How has the sim done at this confidence?</div>
-      <div class="mvm-note" style="margin-top:0">When the sim made a fighter a ${Math.round(band.lo * 100)}–${Math.round(band.hi * 100)}% favorite, that fighter won ${band.won} of ${band.n} (${Math.round(band.won / band.n * 100)}%). The sim averaged ${Math.round(band.avgSim * 100)}% and the market ${Math.round(band.avgMkt * 100)}% on those fights. Small samples; treat as context.</div></div>`;
+      <div class="mvm-note" style="margin-top:0">Fights where the sim made a fighter a ${Math.round(band.lo * 100)}–${Math.round(band.hi * 100)}% favorite: that fighter won <b class="mvm-hi">${band.won} of ${band.n}</b>.</div>
+      <div class="mvm-cbars">${bar('Sim said', band.avgSim, 'c-sim')}${bar('Market said', band.avgMkt, 'c-mkt')}${bar('Actually won', won, 'c-won')}</div>
+      <div class="mvm-note">Small samples; treat as context.</div></div>`;
   }
 
   // No sportsbook lines for this pair (off-weeks, hypothetical matchups): show
@@ -151932,25 +151975,28 @@ function openFighter(name, division, record, rank, initials, country, _skipPush)
   function mvmProjection(nameA, nameB, result, rec) {
     const simA = result.probA, simB = 1 - simA;
     const lastOf = (n) => (n.trim().split(/\s+/).pop() || n);
+    const aFav = simA >= simB;
+    const card = (nm, p, fav, side) => `<div class="mvm-hcard ${fav ? 'fav' : 'dog'}"><div class="mvm-hname">${lastOf(nm)}</div><div class="mvm-hpct">${mvmPct(p)}</div><div class="mvm-pill">Fair ${mvmAm(p)}</div></div>`;
     let h = `<div class="mvm-panel"><div class="mvm-title">Sim projection</div>
-      <table class="mvm-tbl"><thead><tr><th></th><th>Win</th><th>Fair price</th></tr></thead><tbody>
-      <tr><td class="mvm-nm">${lastOf(nameA)}</td><td>${mvmPct(simA)}</td><td>${mvmAm(simA)}</td></tr>
-      <tr><td class="mvm-nm">${lastOf(nameB)}</td><td>${mvmPct(simB)}</td><td>${mvmAm(simB)}</td></tr></tbody></table>
-      <div class="mvm-note">No sportsbook lines are posted for this matchup yet. Fair price is the odds that match the sim's probability with no margin added; once books post lines, this page compares them side by side.</div></div>`;
+      <div class="mvm-hero">${card(nameA, simA, aFav)}${card(nameB, simB, !aFav)}</div>
+      <div class="mvm-note">No sportsbook lines are posted for this matchup yet. Fair price is the odds that match the sim's probability with no margin added. Once books post lines, this page compares them side by side.</div></div>`;
     const ds = result.distA && result.distB ? { a: result.distA, b: result.distB } : null;
     if (ds) {
       const sp = (side) => { const pw = side === 'a' ? simA : simB, d = ds[side]; return { ko: pw * d['KO/TKO'], sub: pw * d['Submission'], dec: pw * d['Decision'] }; };
       const dtd = simA * ds.a['Decision'] + simB * ds.b['Decision'];
-      const cols = [['ko', 'KO/TKO'], ['sub', 'Submission'], ['dec', 'Decision']];
-      const sec = (side, nm) => `<div class="mvm-msec"><div class="mvm-msub">${nm}</div><div class="mvm-mgrid mvm-m3 mvm-mhead"><span></span><span>Sim</span><span>Fair price</span></div>` +
-        cols.map(c => { const v = sp(side)[c[0]]; return `<div class="mvm-mgrid mvm-m3"><span class="mvm-nm">${c[1]}</span><span>${mvmPct(v)}</span><span>${mvmAm(v)}</span></div>`; }).join('') + '</div>';
+      const all = [].concat(Object.values(sp('a')), Object.values(sp('b')));
+      const mx = Math.max.apply(null, all) || 1;
+      const cols = [['ko', 'KO/TKO', 'c-ko'], ['sub', 'Submission', 'c-sub'], ['dec', 'Decision', 'c-dec']];
+      const sec = (side, nm) => `<div class="mvm-msec"><div class="mvm-msub ${side === 'a' ? 'sa' : 'sb'}">${nm}</div>` +
+        cols.map(c => { const v = sp(side)[c[0]]; return `<div class="mvm-mrow ${c[2]}"><span class="mvm-nm"><i class="mvm-dot"></i>${c[1]}</span><div class="mvm-mbar"><i style="width:${Math.max(3, Math.round(v / mx * 100))}%"></i></div><b>${mvmPct(v)}</b><span class="mvm-pill sm">${mvmAm(v)}</span></div>`; }).join('') + '</div>';
       h += `<div class="mvm-panel"><div class="mvm-title">Method of victory</div>
-        <div class="mvm-tiles"><div><b>${mvmPct(dtd)}</b><span>Goes the distance</span></div><div><b>${mvmPct(1 - dtd)}</b><span>Finish</span></div></div>
+        <div class="mvm-split"><i class="c-fin" style="width:${Math.round((1 - dtd) * 100)}%"></i><i class="c-dist" style="width:${Math.round(dtd * 100)}%"></i></div>
+        <div class="mvm-splitlg"><div class="fin"><b>${mvmPct(1 - dtd)}</b><span>Finish</span></div><div class="dist"><b>${mvmPct(dtd)}</b><span>Goes the distance</span></div></div>
         ${sec('a', nameA)}${sec('b', nameB)}</div>`;
       const defs = [['KO or Sub', (s) => s.ko + s.sub], ['KO or Dec', (s) => s.ko + s.dec], ['Sub or Dec', (s) => s.sub + s.dec]];
-      const rows = ['a', 'b'].map(side => defs.map(df => { const v = df[1](sp(side)); return `<tr><td class="mvm-nm">${lastOf(side === 'a' ? nameA : nameB)} · ${df[0]}</td><td>${mvmPct(v)}</td><td>${mvmAm(v)}</td></tr>`; }).join('')).join('');
-      h += `<div class="mvm-panel"><div class="mvm-title">Double chance</div>
-        <table class="mvm-tbl"><thead><tr><th></th><th>Sim</th><th>Fair price</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+      const grp = (side, nm) => `<div class="mvm-msub ${side === 'a' ? 'sa' : 'sb'}">${nm}</div><div class="mvm-dcs ${side === 'a' ? 'sa' : 'sb'}">` +
+        defs.map(df => { const v = df[1](sp(side)); return `<div class="mvm-dc"><div class="mvm-dcl">${df[0]}</div><div class="mvm-dcv">${mvmPct(v)}</div><div class="mvm-pill sm">${mvmAm(v)}</div></div>`; }).join('') + '</div>';
+      h += `<div class="mvm-panel"><div class="mvm-title">Double chance</div>${grp('a', nameA)}${grp('b', nameB)}</div>`;
     }
     return h + mvmCalib(simA, simB, rec);
   }
@@ -152134,36 +152180,6 @@ function openFighter(name, division, record, rank, initials, country, _skipPush)
       // Sits above the deep-dive breakdown, not buried beneath it.
       const bd = box.querySelector('#simBreakdown');
       if (bd) box.insertBefore(sb, bd.previousElementSibling || bd); else box.appendChild(sb);
-    }
-    {
-      // Matchup Analytics Deep Dive button — the Fight Info dropdown has had this
-      // since renderScouting grew it; the simulator's printout never did. Appended
-      // to #simBreakdown BEFORE renderMatchupBreakdown runs below, so the Head-to-
-      // head table (taleOfTape:true) ends up above it via its own insertBefore
-      // (host.firstChild), and Style/Pace/Path to victory/Storylines land below —
-      // same "after the tape, before Style" placement the app already uses
-      // elsewhere. No real fight date (this is a hypothetical matchup, not a
-      // scheduled bout), so meta.date stays blank; weight class comes from
-      // fighter A's own roster division, the same source the simulator's own
-      // warning/error messages use.
-      const _bd = document.getElementById('simBreakdown');
-      if (_bd) {
-        const rosterA = simGetFighterRoster(nameA);
-        const wcLabel = rosterA ? simDivisionLabel(rosterA.division) : '';
-        const dd = document.createElement('button');
-        dd.type = 'button';
-        dd.className = 'fight-dd-bar';
-        dd.style.display = 'none';
-        dd.dataset.ddF1 = nameA;
-        dd.dataset.ddF2 = nameB;
-        dd.innerHTML = 'Matchup Analytics Deep Dive <span class="dd-go">&rsaquo;</span>';
-        dd.addEventListener('click', function (e) {
-          e.stopPropagation();
-          openMatchupHub(nameA, nameB, { wc: wcLabel, rounds: simSelectedRounds + ' rounds', date: '' });
-        });
-        _bd.appendChild(dd);
-        if (typeof glRevealDeepDives === 'function') glRevealDeepDives();
-      }
     }
     // Style / Pace / Path to victory / Storylines / Head-to-head used to render here via
     // renderMatchupBreakdown(). Removed from the simulator on purpose: the same sections
