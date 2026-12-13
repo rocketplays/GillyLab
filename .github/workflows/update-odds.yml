@@ -471,6 +471,11 @@ jobs:
       - name: Grade resolved predictions
         run: node scripts/grade-predictions.cjs || true
 
+      # Public, aggregate-only data behind the simulator's "Sim vs Market" panels
+      # (site + app). Reads the files above; non-fatal -- the previous files stay put.
+      - name: Build simulator vs-market data
+        run: node scripts/gen-sim-market.cjs || echo "::error title=Sim vs market::gen-sim-market.cjs failed"
+
       # Finalized results for pick'em grading (winner/method/round per bout of each
       # fully-final card). The Worker reads data/pickem-results.json to score picks.
       - name: Emit pick'em results
@@ -500,7 +505,7 @@ jobs:
           #     fatal: pathspec 'data/_fight-grid-all.json' did not match any files
           # git exits 128, the whole odds job dies, twice a day. It is excluded from
           # public/ BY NAME in build-site.sh instead. If you rename it, change both.
-          FILES="index.html data/odds.json data/odds-history.json data/event.json data/event-recent.json data/card-changes.json data/photos/ data/odds-alert-state.json data/predictions-log.json data/predictions-graded.json data/predictions-scorecard.json data/fighter-news.json data/missing-bout-overrides.json data/espn-athletes.json data/espn-event-cache.json data/opponent-record-cache.json data/opponent-record-cache-lite.json data/fight-stats.json data/fight-grid.json data/fight-grid-all.json data/grid-names.json data/live-card.json data/pickem-results.json data/pickem-card.json data/rankings-extra.json data/roster.json data/fighter-lite.json data/name-aliases.json data/climb.json gl-sheet.js climb-app.js worker/landing-data.js worker/matchup-free.js worker/landing-grid.js worker/subscribe-features.js worker/pickem-model.js worker/scorecard-data.js"
+          FILES="index.html data/odds.json data/odds-history.json data/event.json data/event-recent.json data/card-changes.json data/photos/ data/odds-alert-state.json data/predictions-log.json data/predictions-graded.json data/predictions-scorecard.json data/sim-market.json data/sim-record.json data/fighter-news.json data/missing-bout-overrides.json data/espn-athletes.json data/espn-event-cache.json data/opponent-record-cache.json data/opponent-record-cache-lite.json data/fight-stats.json data/fight-grid.json data/fight-grid-all.json data/grid-names.json data/live-card.json data/pickem-results.json data/pickem-card.json data/rankings-extra.json data/roster.json data/fighter-lite.json data/name-aliases.json data/climb.json gl-sheet.js climb-app.js worker/landing-data.js worker/matchup-free.js worker/landing-grid.js worker/subscribe-features.js worker/pickem-model.js worker/scorecard-data.js"
           # ONE BAD PATH IN $FILES USED TO KILL THE WHOLE ODDS JOB.
           # `git add` on a path that doesn't exist is a fatal:
           #     fatal: pathspec 'data/_fight-grid-all.json' did not match any files

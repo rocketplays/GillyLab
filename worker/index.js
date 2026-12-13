@@ -4758,8 +4758,20 @@ export default {
           if (!slugB && f.name === nameB) slugB = f.slug || slug;
           if (slugA && slugB) break;
         }
+        // Sim-vs-market payload: the precomputed entry for this exact pair (null for a
+        // hypothetical matchup the books haven't posted) plus the sim's track record.
+        // Both files are built by scripts/gen-sim-market.cjs; any failure just omits
+        // the panels rather than failing the simulation.
+        let marketFight = null, marketRecord = null;
+        try {
+          const sm = await loadAssetJson(env, url, "/data/sim-market.json");
+          const nrm = (x) => String(x || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
+          marketFight = (sm && sm.fights && sm.fights[[nrm(nameA), nrm(nameB)].sort().join("|")]) || null;
+          if (marketFight) marketRecord = await loadAssetJson(env, url, "/data/sim-record.json");
+        } catch (e) { marketFight = null; marketRecord = null; }
         return json({
           a: nameA, b: nameB, rounds, result,
+          marketFight, marketRecord,
           slugA, slugB,
           tapeA: fighterTaleOfTape(nameA),
           tapeB: fighterTaleOfTape(nameB),

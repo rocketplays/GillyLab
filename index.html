@@ -2201,6 +2201,51 @@
       line-height: 1.4;
     }
 
+    /* ── Sim vs Market panels ── */
+    .mvm-panel { margin-top: 1.1rem; padding: 1rem 1.1rem; background: var(--card); border: 1px solid var(--border); border-radius: 12px; }
+    .mvm-title { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 1.05rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text); margin-bottom: 0.7rem; }
+    .mvm-gap { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; margin-bottom: 0.8rem; }
+    .mvm-big { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 2.3rem; line-height: 1; color: var(--accent); }
+    .mvm-big.mk { color: var(--text); }
+    .mvm-cap { font-size: 0.72rem; color: var(--muted); margin-top: 0.2rem; }
+    .mvm-gapmid { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 1.15rem; color: var(--muted); }
+    .mvm-gapmid.up, .mvm-d.up { color: var(--accent); }
+    .mvm-gapmid.dn, .mvm-d.dn { color: var(--accent2); }
+    .mvm-tbl { width: 100%; border-collapse: collapse; font-size: 0.86rem; }
+    .mvm-tbl th { font-weight: 600; font-size: 0.68rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); text-align: right; padding: 0.3rem 0.35rem; }
+    .mvm-tbl td { text-align: right; padding: 0.45rem 0.35rem; border-top: 1px solid var(--border); font-variant-numeric: tabular-nums; }
+    .mvm-tbl th:first-child, .mvm-tbl td:first-child { text-align: left; }
+    .mvm-nm { font-weight: 600; color: var(--text); }
+    .mvm-bk { font-size: 0.68rem; color: var(--muted); margin-left: 0.2rem; }
+    .mvm-chips { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 0.7rem; }
+    .mvm-chip { font-size: 0.68rem; padding: 0.15rem 0.5rem; border: 1px solid var(--border); border-radius: 99px; color: var(--muted); }
+    .mvm-note { font-size: 0.78rem; color: var(--muted); line-height: 1.45; margin-top: 0.7rem; }
+    .mvm-pad { margin-top: 1.1rem; text-align: center; }
+    .mvm-link { display: inline-block; margin-top: 0.5rem; font-size: 0.78rem; color: var(--accent); text-decoration: none; }
+    .mvm-chart { width: 100%; height: auto; display: block; }
+    .mvm-grid { stroke: var(--border); stroke-width: 1; }
+    .mvm-ax { fill: var(--muted); font-size: 10px; }
+    .mvm-mktline { fill: none; stroke: var(--text); stroke-width: 2; }
+    .mvm-simline { fill: none; stroke: var(--accent); stroke-width: 2; }
+    .mvm-simline.dash { stroke-dasharray: 5 4; }
+    .mvm-mktdot { fill: var(--text); } .mvm-simdot { fill: var(--accent); }
+    .mvm-legend { display: flex; gap: 0.5rem; align-items: center; font-size: 0.72rem; color: var(--muted); margin-top: 0.3rem; }
+    .mvm-lg { width: 14px; height: 3px; border-radius: 2px; margin-left: 0.6rem; } .mvm-lg:first-child { margin-left: 0; }
+    .mvm-lg.mkt { background: var(--text); } .mvm-lg.sim { background: var(--accent); }
+    .mvm-tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; margin-bottom: 0.8rem; }
+    .mvm-tiles > div { background: var(--surface2); border-radius: 10px; padding: 0.6rem 0.8rem; display: flex; flex-direction: column; }
+    .mvm-tiles b { font-family: 'Barlow Condensed', sans-serif; font-size: 1.6rem; color: var(--text); }
+    .mvm-tiles span { font-size: 0.72rem; color: var(--muted); }
+    .mvm-msub { font-size: 0.78rem; font-weight: 600; color: var(--muted); margin: 0.6rem 0 0.2rem; }
+    .mvm-mgrid { display: grid; grid-template-columns: 1.3fr 0.7fr 0.7fr 0.6fr 0.8fr 1.6fr; gap: 0.3rem; align-items: center; font-size: 0.84rem; padding: 0.4rem 0; border-top: 1px solid var(--border); font-variant-numeric: tabular-nums; }
+    .mvm-mgrid > span:not(:first-child) { text-align: right; }
+    .mvm-mhead { font-size: 0.66rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); border-top: none; }
+    @media (max-width: 640px) {
+      .mvm-panel { padding: 0.85rem 0.75rem; }
+      .mvm-mgrid { grid-template-columns: 1.2fr 0.7fr 0.7fr 0.55fr 0.8fr 1.4fr; font-size: 0.78rem; }
+      .mvm-tbl { font-size: 0.78rem; }
+    }
+
     @media (max-width: 640px) {
       .sim-fighters-row { flex-direction: column; align-items: stretch; }
       .sim-vs { text-align: center; padding-bottom: 0; }
@@ -151755,7 +151800,7 @@ function openFighter(name, division, record, rank, initials, country, _skipPush)
       if (Math.random() < probA) { winsA++; methodsA[simPickMethod(distA)]++; }
       else { winsB++; methodsB[simPickMethod(distB)]++; }
     }
-    return { probA, powerA, powerB, winsA, winsB, methodsA, methodsB, n };
+    return { probA, powerA, powerB, winsA, winsB, methodsA, methodsB, n, distA, distB };
   }
 
   function simMethodRowsHtml(methods, wins) {
@@ -151787,6 +151832,205 @@ function openFighter(name, division, record, rank, initials, country, _skipPush)
     return 'onclick="openFighter(\'' + escJsAttr(f.name) + '\',\'' + escJsAttr(f.division) + '\',\'' +
       escJsAttr(f.record) + '\',\'' + escJsAttr(f.rank) + '\',\'' + escJsAttr(f.initials) + '\',\'' +
       escJsAttr(f.country || '') + '\')"';
+  }
+
+  // ───────────────────────── Sim vs Market ─────────────────────────
+  // Reads data/sim-market.json + data/sim-record.json (built by
+  // scripts/gen-sim-market.cjs). Only fights the books have posted get panels;
+  // hypothetical matchups render nothing here.
+  let _mvmPromise = null;
+  function mvmLoad() {
+    if (!_mvmPromise) {
+      const get = (u) => fetch(u).then(r => r.ok ? r.json() : null).catch(() => null);
+      _mvmPromise = Promise.all([get('./data/sim-market.json'), get('./data/sim-record.json')])
+        .then(([m, r]) => ({ market: m, record: r }));
+    }
+    return _mvmPromise;
+  }
+  function mvmNorm(s) {
+    return String(s == null ? '' : s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+  }
+  function mvmAm(p) {
+    if (!(p > 0 && p < 1)) return '—';
+    const v = p >= 0.5 ? -Math.round(100 * p / (1 - p)) : Math.round(100 * (1 - p) / p);
+    return (v > 0 ? '+' : '') + v;
+  }
+  function mvmImpl(a) { return a < 0 ? -a / (-a + 100) : 100 / (a + 100); }
+  function mvmPct(p) { return (p * 100).toFixed(p < 0.1 ? 1 : 0) + '%'; }
+  function mvmDelta(d) {
+    const v = Math.round(d * 100);
+    return (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v);
+  }
+  function mvmMed(a) {
+    if (!a.length) return null;
+    const s = a.slice().sort((x, y) => x - y), m = s.length >> 1;
+    return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2;
+  }
+  const MVM_BOOKS = { fanduel: 'FanDuel', draftkings: 'DraftKings', betmgm: 'BetMGM', betonlineag: 'BetOnline', bovada: 'Bovada', betrivers: 'BetRivers' };
+  // best (highest-paying) book price among {book:{...}} for a getter
+  function mvmBest(map, get) {
+    let best = null, bk = null;
+    Object.keys(map || {}).forEach(b => {
+      const v = get(map[b]);
+      if (typeof v !== 'number') return;
+      if (best == null || v > best) { best = v; bk = b; }
+    });
+    return best == null ? null : { price: best, book: bk };
+  }
+  function mvmFmtAm(v) { return v == null ? '—' : (v > 0 ? '+' : '') + v; }
+
+  function mvmChart(line, simLine, simNow, nameA) {
+    if (!line || line.length < 2) return '';
+    const W = 640, H = 190, L = 34, R = 10, T = 12, B = 24;
+    const t0 = Date.parse(line[0][0]), t1 = Date.parse(line[line.length - 1][0]);
+    const span = Math.max(1, t1 - t0);
+    const all = line.map(x => x[1]).concat(simLine.map(x => x[1]), [simNow]);
+    let lo = Math.max(0, Math.floor((Math.min.apply(null, all) - 0.05) * 10) / 10);
+    let hi = Math.min(1, Math.ceil((Math.max.apply(null, all) + 0.05) * 10) / 10);
+    if (hi - lo < 0.2) { hi = Math.min(1, lo + 0.2); }
+    const X = (d) => L + ((Date.parse(d) - t0) / span) * (W - L - R);
+    const Y = (p) => T + (1 - (p - lo) / (hi - lo)) * (H - T - B);
+    const mk = line.map((x, i) => (i ? 'L' : 'M') + X(x[0]).toFixed(1) + ' ' + Y(x[1]).toFixed(1)).join(' ');
+    let grid = '';
+    for (let p = Math.ceil(lo * 10) / 10; p <= hi + 1e-9; p += 0.1) {
+      grid += `<line x1="${L}" x2="${W - R}" y1="${Y(p).toFixed(1)}" y2="${Y(p).toFixed(1)}" class="mvm-grid"/><text x="${L - 6}" y="${(Y(p) + 3).toFixed(1)}" text-anchor="end" class="mvm-ax">${Math.round(p * 100)}%</text>`;
+    }
+    const fmt = (d) => new Date(d + 'T00:00:00Z').toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
+    let simPath;
+    const pts = simLine.filter(x => Date.parse(x[0]) >= t0);
+    if (pts.length >= 2) {
+      simPath = `<path d="${pts.map((x, i) => (i ? 'L' : 'M') + X(x[0]).toFixed(1) + ' ' + Y(x[1]).toFixed(1)).join(' ')}" class="mvm-simline"/>`;
+    } else {
+      simPath = `<line x1="${L}" x2="${W - R}" y1="${Y(simNow).toFixed(1)}" y2="${Y(simNow).toFixed(1)}" class="mvm-simline dash"/>`;
+    }
+    const lastX = X(line[line.length - 1][0]).toFixed(1);
+    return `<svg viewBox="0 0 ${W} ${H}" class="mvm-chart" role="img" aria-label="Market line movement for ${escHtmlAttr(nameA)}">
+      ${grid}${simPath}
+      <path d="${mk}" class="mvm-mktline"/>
+      <circle cx="${lastX}" cy="${Y(line[line.length - 1][1]).toFixed(1)}" r="3.5" class="mvm-mktdot"/>
+      <circle cx="${lastX}" cy="${Y(simNow).toFixed(1)}" r="3.5" class="mvm-simdot"/>
+      <text x="${L}" y="${H - 6}" class="mvm-ax">${fmt(line[0][0])}</text>
+      <text x="${W - R}" y="${H - 6}" text-anchor="end" class="mvm-ax">${fmt(line[line.length - 1][0])}</text>
+    </svg>
+    <div class="mvm-legend"><span class="mvm-lg mkt"></span>Market (de-vigged)<span class="mvm-lg sim"></span>Sim${pts.length >= 2 ? '' : ' (today)'}</div>`;
+  }
+
+  function mvmBuild(nameA, nameB, result, d) {
+    const m = d.market && d.market.fights;
+    if (!m) return '';
+    const na = mvmNorm(nameA), nb = mvmNorm(nameB);
+    const f = m[[na, nb].sort().join('|')];
+    if (!f || f.consensusA == null) return '';
+    const swap = mvmNorm(f.a) !== na;   // entry stores A = alphabetically-first
+    const o = (x) => (x == null ? null : (swap ? { a: x.b, b: x.a } : x));
+    const mktA = swap ? 1 - f.consensusA : f.consensusA;
+    const simA = result.probA, simB = 1 - simA;
+    const mktB = 1 - mktA;
+    const ml = {};
+    Object.keys(f.ml).forEach(b => { ml[b] = o(f.ml[b]); });
+    const gap = simA - mktA;
+    const lastOf = (n) => (n.trim().split(/\s+/).pop() || n);
+    const bestMl = (side) => mvmBest(ml, v => v[side]);
+    const row = (nm, simP, mktP, side) => {
+      const bb = bestMl(side);
+      return `<tr><td class="mvm-nm">${lastOf(nm)}</td><td>${mvmPct(simP)}</td><td>${mvmPct(mktP)}</td>
+        <td class="mvm-d ${simP - mktP > 0.005 ? 'up' : simP - mktP < -0.005 ? 'dn' : ''}">${mvmDelta(simP - mktP)}</td>
+        <td>${mvmAm(simP)}</td><td>${bb ? mvmFmtAm(bb.price) + ' <span class="mvm-bk">' + (MVM_BOOKS[bb.book] || bb.book) + '</span>' : '—'}</td><td>${mvmAm(mktP)}</td></tr>`;
+    };
+    const rec = d.record;
+    let recNote = '';
+    if (rec && rec.n && rec.accuracy) {
+      recNote = `<div class="mvm-note">Across ${rec.n} graded fights the sim has been ${Math.abs(rec.accuracy.model - rec.accuracy.marketClose) < 0.02 ? 'about as accurate as' : rec.accuracy.model > rec.accuracy.marketClose ? 'more accurate than' : 'less accurate than'} the market close (${(rec.accuracy.model * 100).toFixed(1)}% vs ${(rec.accuracy.marketClose * 100).toFixed(1)}%). Where it disagrees with the market it is showing where the model differs, not a pick.</div>`;
+    }
+    const chips = Object.keys(ml).map(b => `<span class="mvm-chip">${MVM_BOOKS[b] || b}</span>`).join('');
+    let h = `<div class="mvm-panel">
+      <div class="mvm-title">Sim vs Market</div>
+      <div class="mvm-gap"><div><div class="mvm-big">${mvmPct(simA)}</div><div class="mvm-cap">Sim · ${lastOf(nameA)}</div></div>
+        <div class="mvm-gapmid ${gap > 0.005 ? 'up' : gap < -0.005 ? 'dn' : ''}">${mvmDelta(gap)} pts</div>
+        <div><div class="mvm-big mk">${mvmPct(mktA)}</div><div class="mvm-cap">Market · ${f.nBooks} book${f.nBooks === 1 ? '' : 's'}</div></div></div>
+      <table class="mvm-tbl"><thead><tr><th></th><th>Sim</th><th>Mkt</th><th>Δ</th><th>Fair</th><th>Best book</th><th>Mkt</th></tr></thead>
+        <tbody>${row(nameA, simA, mktA, 'a')}${row(nameB, simB, mktB, 'b')}</tbody></table>
+      <div class="mvm-chips">${chips}</div>${recNote}
+    </div>`;
+
+    const chart = mvmChart(swap ? f.line.map(x => [x[0], 1 - x[1]]) : f.line, (swap ? f.simLine.map(x => [x[0], 1 - x[1]]) : f.simLine), simA, nameA);
+    if (chart) h += `<div class="mvm-panel"><div class="mvm-title">Line movement · ${lastOf(nameA)}</div>${chart}</div>`;
+
+    // ---- props ----
+    const P = f.props;
+    const dist = result.distA && result.distB ? { a: result.distA, b: result.distB } : null;
+    if (P && dist && P.method && Object.keys(P.method).length) {
+      const meth = {}; Object.keys(P.method).forEach(b => { meth[b] = o(P.method[b]); });
+      const cols = [['ko', 'KO/TKO', 'KO/TKO'], ['sub', 'Submission', 'Submission'], ['dec', 'Decision', 'Decision']];
+      const simP = (side) => {
+        const pw = side === 'a' ? simA : simB, ds = dist[side];
+        return { ko: pw * ds['KO/TKO'], sub: pw * ds['Submission'], dec: pw * ds['Decision'] };
+      };
+      // market consensus: median implied per outcome, normalised across all six
+      const books = Object.keys(meth);
+      const med = {};
+      ['a', 'b'].forEach(s => cols.forEach(c => {
+        med[s + c[0]] = mvmMed(books.map(b => meth[b][s] && meth[b][s][c[0]] != null ? mvmImpl(meth[b][s][c[0]]) : null).filter(x => x != null));
+      }));
+      const tot = Object.keys(med).reduce((t, k) => t + (med[k] || 0), 0) || 1;
+      const sec = (side, nm) => {
+        const sp = simP(side);
+        return `<div class="mvm-msec"><div class="mvm-msub">${nm}</div><div class="mvm-mgrid mvm-mhead"><span></span><span>Sim</span><span>Mkt</span><span>Δ</span><span>Fair</span><span>Best book</span></div>` +
+          cols.map(c => {
+            const mp = med[side + c[0]] == null ? null : med[side + c[0]] / tot;
+            const bb = mvmBest(meth, v => v[side] && v[side][c[0]]);
+            const dlt = mp == null ? null : sp[c[0]] - mp;
+            return `<div class="mvm-mgrid"><span class="mvm-nm">${c[1]}</span><span>${mvmPct(sp[c[0]])}</span><span>${mp == null ? '—' : mvmPct(mp)}</span>
+              <span class="mvm-d ${dlt > 0.005 ? 'up' : dlt < -0.005 ? 'dn' : ''}">${dlt == null ? '—' : mvmDelta(dlt)}</span><span>${mvmAm(sp[c[0]])}</span>
+              <span>${bb ? mvmFmtAm(bb.price) + ' <span class="mvm-bk">' + (MVM_BOOKS[bb.book] || bb.book) + '</span>' : '—'}</span></div>`;
+          }).join('') + '</div>';
+      };
+      const dtd = (simA * dist.a['Decision'] + simB * dist.b['Decision']);
+      h += `<div class="mvm-panel"><div class="mvm-title">Method of victory · Sim vs props</div>
+        <div class="mvm-tiles"><div><b>${mvmPct(dtd)}</b><span>Goes the distance</span></div><div><b>${mvmPct(1 - dtd)}</b><span>Finish</span></div></div>
+        ${sec('a', nameA)}${sec('b', nameB)}
+        <div class="mvm-note">Prop prices as of ${P.asOf || 'last pull'}. Market % is the median across books, normalised.</div></div>`;
+      if (P.doubleChance && Object.keys(P.doubleChance).length) {
+        const dc = {}; Object.keys(P.doubleChance).forEach(b => { dc[b] = o(P.doubleChance[b]); });
+        const defs = [['koSub', 'KO or Sub', (s) => s.ko + s.sub], ['koDec', 'KO or Dec', (s) => s.ko + s.dec], ['subDec', 'Sub or Dec', (s) => s.sub + s.dec]];
+        const rows = ['a', 'b'].map(side => {
+          const sp = simP(side), nm = side === 'a' ? nameA : nameB;
+          return defs.map(df => {
+            const bb = mvmBest(dc, v => v[side] && v[side][df[0]]);
+            if (!bb) return '';
+            const mp = mvmImpl(bb.price), sv = df[2](sp);
+            return `<tr><td class="mvm-nm">${lastOf(nm)} · ${df[1]}</td><td>${mvmPct(sv)}</td><td>${mvmPct(mp)}</td><td class="mvm-d ${sv - mp > 0.005 ? 'up' : sv - mp < -0.005 ? 'dn' : ''}">${mvmDelta(sv - mp)}</td><td>${mvmAm(sv)}</td><td>${mvmFmtAm(bb.price)} <span class="mvm-bk">${MVM_BOOKS[bb.book] || bb.book}</span></td></tr>`;
+          }).join('');
+        }).join('');
+        h += `<div class="mvm-panel"><div class="mvm-title">Double chance</div>
+          <table class="mvm-tbl"><thead><tr><th></th><th>Sim</th><th>Book</th><th>Δ</th><th>Fair</th><th>Best book</th></tr></thead><tbody>${rows}</tbody></table>
+          <div class="mvm-note">Book % is the best price's implied probability and includes the book's margin.</div></div>`;
+      }
+    } else {
+      h += `<div class="mvm-note mvm-pad">Method and double-chance prop comparison appears once books post props, usually Thursday or Friday of fight week.</div>`;
+    }
+
+    // ---- calibration at this confidence ----
+    if (rec && rec.fav) {
+      const fp = Math.max(simA, simB);
+      const band = rec.fav.find(b => fp >= b.lo && fp < (b.hi >= 1 ? 1.01 : b.hi));
+      if (band && band.n >= 10) {
+        h += `<div class="mvm-panel"><div class="mvm-title">How has the sim done at this confidence?</div>
+          <div class="mvm-note" style="margin-top:0">When the sim made a fighter a ${Math.round(band.lo * 100)}–${Math.round(band.hi * 100)}% favorite, that fighter won ${band.won} of ${band.n} (${Math.round(band.won / band.n * 100)}%). The sim averaged ${Math.round(band.avgSim * 100)}% and the market ${Math.round(band.avgMkt * 100)}% on those fights. Small samples; treat as context.</div></div>`;
+      }
+    }
+    return h;
+  }
+
+  function renderSimMarket(nameA, nameB, result) {
+    const host = document.getElementById('simMarket');
+    if (!host) return;
+    mvmLoad().then(d => {
+      if (!document.getElementById('simMarket') || host !== document.getElementById('simMarket')) return;
+      let html = '';
+      try { html = mvmBuild(nameA, nameB, result, d); } catch (e) { console.warn('sim market render', e); }
+      host.innerHTML = html;
+    });
   }
 
   function renderSimResults(nameA, nameB, result) {
@@ -151844,10 +152088,12 @@ function openFighter(name, division, record, rank, initials, country, _skipPush)
         </div>
       </div>
       <div class="sim-power-note">Composite rating from striking output/defense, grappling &amp; finishing rate, and recent form — drives the win-probability estimate above.</div>
+      <div id="simMarket"></div>
       <div style="margin-top:1.25rem;border-top:1px solid var(--border);"></div>
       <div id="simBreakdown"></div>
     `;
     loadSimResultPhotos();
+    renderSimMarket(nameA, nameB, result);
     // Shareable story sheet: win %, method split and power score only — none of
     // the deep-dive that follows below it on the page.
     if (window.GL_SHEET) {
@@ -151888,7 +152134,10 @@ function openFighter(name, division, record, rank, initials, country, _skipPush)
         if (typeof glRevealDeepDives === 'function') glRevealDeepDives();
       }
     }
-    { const _bd = document.getElementById('simBreakdown'); if (_bd && typeof renderMatchupBreakdown === 'function') renderMatchupBreakdown(_bd, nameA, nameB, { taleOfTape: true }); }
+    // Style / Pace / Path to victory / Storylines / Head-to-head used to render here via
+    // renderMatchupBreakdown(). Removed from the simulator on purpose: the same sections
+    // already live in Fight Info on the Events page, so the sim page stays focused on
+    // the sim vs market comparison. The Deep Dive button above is all that remains.
   }
 
   // Same local-photo-first / PHOTO_MAP-fallback approach as
