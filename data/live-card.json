@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T03:31:04.668Z",
+ "generatedAt": "2026-12-13T09:34:28.026Z",
  "fighters": {
   "Anvarbek Daniyalbekov": {
    "history": [
@@ -4510,6 +4510,570 @@
       ]
      },
      "capturedAt": "2026-12-13T03:31:04.504Z"
+    }
+   ]
+  },
+  "Brandon Moreno": {
+   "history": [
+    {
+     "date": "Dec 12, 2026",
+     "opponent": "Charles Johnson",
+     "result": "W",
+     "method": "Decision (Unanimous)",
+     "round": 3,
+     "time": "5:00",
+     "event": "UFC 335: Oliveira vs. Lopes",
+     "org": "UFC"
+    }
+   ],
+   "stats": [
+    {
+     "date": "Dec 12, 2026",
+     "opponent": "Charles Johnson",
+     "result": "W",
+     "f": {
+      "kd": 0,
+      "sigL": 99,
+      "sigA": 212,
+      "totL": 105,
+      "totA": 218,
+      "tdL": 3,
+      "tdA": 5,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "2:10",
+      "head": [
+       67,
+       175
+      ],
+      "body": [
+       24,
+       29
+      ],
+      "leg": [
+       8,
+       8
+      ],
+      "dist": [
+       87,
+       193
+      ],
+      "clinch": [
+       11,
+       15
+      ],
+      "ground": [
+       1,
+       4
+      ]
+     },
+     "o": {
+      "kd": 0,
+      "sigL": 56,
+      "sigA": 112,
+      "totL": 81,
+      "totA": 139,
+      "tdL": 1,
+      "tdA": 1,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "0:33",
+      "head": [
+       35,
+       81
+      ],
+      "body": [
+       10,
+       15
+      ],
+      "leg": [
+       11,
+       16
+      ],
+      "dist": [
+       41,
+       96
+      ],
+      "clinch": [
+       4,
+       4
+      ],
+      "ground": [
+       11,
+       12
+      ]
+     },
+     "capturedAt": "2026-12-13T09:34:27.808Z"
+    }
+   ]
+  },
+  "Charles Johnson": {
+   "history": [
+    {
+     "date": "Dec 12, 2026",
+     "opponent": "Brandon Moreno",
+     "result": "L",
+     "method": "Decision (Unanimous)",
+     "round": 3,
+     "time": "5:00",
+     "event": "UFC 335: Oliveira vs. Lopes",
+     "org": "UFC"
+    }
+   ],
+   "stats": [
+    {
+     "date": "Dec 12, 2026",
+     "opponent": "Brandon Moreno",
+     "result": "L",
+     "f": {
+      "kd": 0,
+      "sigL": 56,
+      "sigA": 112,
+      "totL": 81,
+      "totA": 139,
+      "tdL": 1,
+      "tdA": 1,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "0:33",
+      "head": [
+       35,
+       81
+      ],
+      "body": [
+       10,
+       15
+      ],
+      "leg": [
+       11,
+       16
+      ],
+      "dist": [
+       41,
+       96
+      ],
+      "clinch": [
+       4,
+       4
+      ],
+      "ground": [
+       11,
+       12
+      ]
+     },
+     "o": {
+      "kd": 0,
+      "sigL": 99,
+      "sigA": 212,
+      "totL": 105,
+      "totA": 218,
+      "tdL": 3,
+      "tdA": 5,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "2:10",
+      "head": [
+       67,
+       175
+      ],
+      "body": [
+       24,
+       29
+      ],
+      "leg": [
+       8,
+       8
+      ],
+      "dist": [
+       87,
+       193
+      ],
+      "clinch": [
+       11,
+       15
+      ],
+      "ground": [
+       1,
+       4
+      ]
+     },
+     "capturedAt": "2026-12-13T09:34:27.808Z"
+    }
+   ]
+  },
+  "Alex Pereira": {
+   "history": [
+    {
+     "date": "Dec 12, 2026",
+     "opponent": "Sergei Pavlovich",
+     "result": "W",
+     "method": "KO/TKO (Punches)",
+     "round": 2,
+     "time": "2:28",
+     "event": "UFC 335: Oliveira vs. Lopes",
+     "org": "UFC"
+    }
+   ],
+   "stats": [
+    {
+     "date": "Dec 12, 2026",
+     "opponent": "Sergei Pavlovich",
+     "result": "W",
+     "f": {
+      "kd": 1,
+      "sigL": 28,
+      "sigA": 69,
+      "totL": 31,
+      "totA": 72,
+      "tdL": 0,
+      "tdA": 0,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "0:01",
+      "head": [
+       13,
+       48
+      ],
+      "body": [
+       3,
+       6
+      ],
+      "leg": [
+       12,
+       15
+      ],
+      "dist": [
+       28,
+       69
+      ],
+      "clinch": [
+       0,
+       0
+      ],
+      "ground": [
+       0,
+       0
+      ]
+     },
+     "o": {
+      "kd": 0,
+      "sigL": 25,
+      "sigA": 66,
+      "totL": 31,
+      "totA": 73,
+      "tdL": 0,
+      "tdA": 2,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "1:03",
+      "head": [
+       21,
+       58
+      ],
+      "body": [
+       1,
+       4
+      ],
+      "leg": [
+       3,
+       4
+      ],
+      "dist": [
+       24,
+       65
+      ],
+      "clinch": [
+       1,
+       1
+      ],
+      "ground": [
+       0,
+       0
+      ]
+     },
+     "capturedAt": "2026-12-13T09:34:27.857Z"
+    }
+   ]
+  },
+  "Sergei Pavlovich": {
+   "history": [
+    {
+     "date": "Dec 12, 2026",
+     "opponent": "Alex Pereira",
+     "result": "L",
+     "method": "KO/TKO (Punches)",
+     "round": 2,
+     "time": "2:28",
+     "event": "UFC 335: Oliveira vs. Lopes",
+     "org": "UFC"
+    }
+   ],
+   "stats": [
+    {
+     "date": "Dec 12, 2026",
+     "opponent": "Alex Pereira",
+     "result": "L",
+     "f": {
+      "kd": 0,
+      "sigL": 25,
+      "sigA": 66,
+      "totL": 31,
+      "totA": 73,
+      "tdL": 0,
+      "tdA": 2,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "1:03",
+      "head": [
+       21,
+       58
+      ],
+      "body": [
+       1,
+       4
+      ],
+      "leg": [
+       3,
+       4
+      ],
+      "dist": [
+       24,
+       65
+      ],
+      "clinch": [
+       1,
+       1
+      ],
+      "ground": [
+       0,
+       0
+      ]
+     },
+     "o": {
+      "kd": 1,
+      "sigL": 28,
+      "sigA": 69,
+      "totL": 31,
+      "totA": 72,
+      "tdL": 0,
+      "tdA": 0,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "0:01",
+      "head": [
+       13,
+       48
+      ],
+      "body": [
+       3,
+       6
+      ],
+      "leg": [
+       12,
+       15
+      ],
+      "dist": [
+       28,
+       69
+      ],
+      "clinch": [
+       0,
+       0
+      ],
+      "ground": [
+       0,
+       0
+      ]
+     },
+     "capturedAt": "2026-12-13T09:34:27.857Z"
+    }
+   ]
+  },
+  "Charles Oliveira": {
+   "history": [
+    {
+     "date": "Dec 12, 2026",
+     "opponent": "Diego Lopes",
+     "result": "L",
+     "method": "KO/TKO (Punch)",
+     "round": 1,
+     "time": "0:58",
+     "event": "UFC 335: Oliveira vs. Lopes",
+     "org": "UFC"
+    }
+   ],
+   "stats": [
+    {
+     "date": "Dec 12, 2026",
+     "opponent": "Diego Lopes",
+     "result": "L",
+     "f": {
+      "kd": 0,
+      "sigL": 7,
+      "sigA": 13,
+      "totL": 7,
+      "totA": 13,
+      "tdL": 0,
+      "tdA": 0,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "0:00",
+      "head": [
+       2,
+       5
+      ],
+      "body": [
+       3,
+       3
+      ],
+      "leg": [
+       2,
+       5
+      ],
+      "dist": [
+       7,
+       13
+      ],
+      "clinch": [
+       0,
+       0
+      ],
+      "ground": [
+       0,
+       0
+      ]
+     },
+     "o": {
+      "kd": 1,
+      "sigL": 7,
+      "sigA": 10,
+      "totL": 7,
+      "totA": 10,
+      "tdL": 0,
+      "tdA": 0,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "0:01",
+      "head": [
+       5,
+       8
+      ],
+      "body": [
+       0,
+       0
+      ],
+      "leg": [
+       2,
+       2
+      ],
+      "dist": [
+       5,
+       8
+      ],
+      "clinch": [
+       0,
+       0
+      ],
+      "ground": [
+       2,
+       2
+      ]
+     },
+     "capturedAt": "2026-12-13T09:34:27.906Z"
+    }
+   ]
+  },
+  "Diego Lopes": {
+   "history": [
+    {
+     "date": "Dec 12, 2026",
+     "opponent": "Charles Oliveira",
+     "result": "W",
+     "method": "KO/TKO (Punch)",
+     "round": 1,
+     "time": "0:58",
+     "event": "UFC 335: Oliveira vs. Lopes",
+     "org": "UFC"
+    }
+   ],
+   "stats": [
+    {
+     "date": "Dec 12, 2026",
+     "opponent": "Charles Oliveira",
+     "result": "W",
+     "f": {
+      "kd": 1,
+      "sigL": 7,
+      "sigA": 10,
+      "totL": 7,
+      "totA": 10,
+      "tdL": 0,
+      "tdA": 0,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "0:01",
+      "head": [
+       5,
+       8
+      ],
+      "body": [
+       0,
+       0
+      ],
+      "leg": [
+       2,
+       2
+      ],
+      "dist": [
+       5,
+       8
+      ],
+      "clinch": [
+       0,
+       0
+      ],
+      "ground": [
+       2,
+       2
+      ]
+     },
+     "o": {
+      "kd": 0,
+      "sigL": 7,
+      "sigA": 13,
+      "totL": 7,
+      "totA": 13,
+      "tdL": 0,
+      "tdA": 0,
+      "sub": 0,
+      "rev": 0,
+      "ctrl": "0:00",
+      "head": [
+       2,
+       5
+      ],
+      "body": [
+       3,
+       3
+      ],
+      "leg": [
+       2,
+       5
+      ],
+      "dist": [
+       7,
+       13
+      ],
+      "clinch": [
+       0,
+       0
+      ],
+      "ground": [
+       0,
+       0
+      ]
+     },
+     "capturedAt": "2026-12-13T09:34:27.906Z"
     }
    ]
   }
