@@ -997,136 +997,123 @@ window.GL_SIMULATOR = (function(){
       <div class="mvm-note">Small samples; treat as context.</div></div>`;
   }
 
-  // No sportsbook lines for this pair (off-weeks, hypothetical matchups): show
-  // everything the sim itself can say, in betting terms, so the page isn't just
-  // two percentages. Fair price = the odds that exactly match the sim's probability.
-  function mvmProjection(nameA, nameB, result, rec) {
-    const simA = result.probA, simB = 1 - simA;
-    const lastOf = (n) => (n.trim().split(/\s+/).pop() || n);
-    const aFav = simA >= simB;
-    const card = (nm, p, fav, side) => `<div class="mvm-hcard ${fav ? 'fav' : 'dog'}"><div class="mvm-hname">${lastOf(nm)}</div><div class="mvm-hpct">${mvmPct(p)}</div><div class="mvm-pill">Fair ${mvmAm(p)}</div></div>`;
-    let h = `<div class="mvm-panel"><div class="mvm-title">Sim projection</div>
-      <div class="mvm-hero">${card(nameA, simA, aFav)}${card(nameB, simB, !aFav)}</div>
-      <div class="mvm-note">No sportsbook lines are posted for this matchup yet. Fair price is the odds that match the sim's probability with no margin added. Once books post lines, this page compares them side by side.</div></div>`;
-    const ds = result.distA && result.distB ? { a: result.distA, b: result.distB } : null;
-    if (ds) {
-      const sp = (side) => { const pw = side === 'a' ? simA : simB, d = ds[side]; return { ko: pw * d['KO/TKO'], sub: pw * d['Submission'], dec: pw * d['Decision'] }; };
-      const dtd = simA * ds.a['Decision'] + simB * ds.b['Decision'];
-      const all = [].concat(Object.values(sp('a')), Object.values(sp('b')));
-      const mx = Math.max.apply(null, all) || 1;
-      const cols = [['ko', 'KO/TKO', 'c-ko'], ['sub', 'Submission', 'c-sub'], ['dec', 'Decision', 'c-dec']];
-      const sec = (side, nm) => `<div class="mvm-msec"><div class="mvm-msub ${side === 'a' ? 'sa' : 'sb'}">${nm}</div>` +
-        cols.map(c => { const v = sp(side)[c[0]]; return `<div class="mvm-mrow ${c[2]}"><span class="mvm-nm">${c[1]}</span><div class="mvm-mbar"><i style="width:${Math.max(3, Math.round(v / mx * 100))}%"></i></div><b>${mvmPct(v)}</b><span class="mvm-pill sm">Fair ${mvmAm(v)}</span></div>`; }).join('') + '</div>';
-      h += `<div class="mvm-panel"><div class="mvm-title">Method of victory</div>
-        <div class="mvm-split"><i class="c-fin" style="width:${Math.round((1 - dtd) * 100)}%"></i><i class="c-dist" style="width:${Math.round(dtd * 100)}%"></i></div>
-        <div class="mvm-splitlg"><div class="fin"><b>${mvmPct(1 - dtd)}</b><span>Finish</span></div><div class="dist"><b>${mvmPct(dtd)}</b><span>Goes the distance</span></div></div>
-        ${sec('a', nameA)}${sec('b', nameB)}
-        <div class="mvm-note">Each percentage is the chance of that outcome across all fights: win probability × how often that fighter wins that way. The rows under the win bar instead split each fighter's wins only (a 40% KO there means 40% of their wins). Fair price is what the sim's probability would pay with no margin, not a sportsbook price.</div></div>`;
-      const defs = [['KO or Sub', (s) => s.ko + s.sub], ['KO or Dec', (s) => s.ko + s.dec], ['Sub or Dec', (s) => s.sub + s.dec]];
-      const grp = (side, nm) => `<div class="mvm-msub ${side === 'a' ? 'sa' : 'sb'}">${nm}</div><div class="mvm-dcs ${side === 'a' ? 'sa' : 'sb'}">` +
-        defs.map(df => { const v = df[1](sp(side)); return `<div class="mvm-dc"><div class="mvm-dcl">${df[0]}</div><div class="mvm-dcv">${mvmPct(v)}</div><div class="mvm-pill sm">Fair ${mvmAm(v)}</div></div>`; }).join('') + '</div>';
-      h += `<div class="mvm-panel"><div class="mvm-title">Double chance</div>${grp('a', nameA)}${grp('b', nameB)}<div class="mvm-note">Pills show the fair price: what the sim's probability would pay with no margin, not a sportsbook price.</div></div>`;
-    }
-    return h + mvmCalib(simA, simB, rec);
-  }
-
+  // One layout for every matchup. With sportsbook lines (f) each number gets its
+  // market counterpart next to it; without them (off-weeks, hypothetical
+  // matchups) it is the sim on its own, with fair prices. Fair price = the odds
+  // that exactly match the sim's probability, no margin.
   function mvmBuild(nameA, nameB, result, d) {
     const m = d.market && d.market.fights;
     const na = mvmNorm(nameA), nb = mvmNorm(nameB);
-    const f = m && m[[na, nb].sort().join('|')];
-    if (!f || f.consensusA == null) return mvmProjection(nameA, nameB, result, d.record);
-    const swap = mvmNorm(f.a) !== na;   // entry stores A = alphabetically-first
-    const o = (x) => (x == null ? null : (swap ? { a: x.b, b: x.a } : x));
-    const mktA = swap ? 1 - f.consensusA : f.consensusA;
-    const simA = result.probA, simB = 1 - simA;
-    const mktB = 1 - mktA;
-    const ml = {};
-    Object.keys(f.ml).forEach(b => { ml[b] = o(f.ml[b]); });
-    const gap = simA - mktA;
-    const lastOf = (n) => (n.trim().split(/\s+/).pop() || n);
-    const bestMl = (side) => mvmBest(ml, v => v[side]);
-    const row = (nm, simP, mktP, side) => {
-      const bb = bestMl(side);
-      return `<tr><td class="mvm-nm">${lastOf(nm)}</td><td>${mvmPct(simP)}</td><td>${mvmPct(mktP)}</td>
-        <td class="mvm-d ${simP - mktP > 0.005 ? 'up' : simP - mktP < -0.005 ? 'dn' : ''}">${mvmDelta(simP - mktP)}</td>
-        <td>${mvmAm(simP)}</td><td>${bb ? mvmFmtAm(bb.price) + ' <span class="mvm-bk">' + (MVM_BOOKS[bb.book] || bb.book) + '</span>' : '—'}</td><td>${mvmAm(mktP)}</td></tr>`;
-    };
+    const f = (m && m[[na, nb].sort().join('|')]) || null;
+    const hasMkt = !!(f && f.consensusA != null);
     const rec = d.record;
-    let recNote = '';
-    if (rec && rec.n && rec.accuracy) {
-      recNote = `<div class="mvm-note">Across ${rec.n} graded fights the sim has been ${Math.abs(rec.accuracy.model - rec.accuracy.marketClose) < 0.02 ? 'about as accurate as' : rec.accuracy.model > rec.accuracy.marketClose ? 'more accurate than' : 'less accurate than'} the market close (${(rec.accuracy.model * 100).toFixed(1)}% vs ${(rec.accuracy.marketClose * 100).toFixed(1)}%). Where it disagrees with the market it is showing where the model differs, not a pick.</div>`;
+    const simA = result.probA, simB = 1 - simA;
+    const lastOf = (n) => (n.trim().split(/\s+/).pop() || n);
+    const swap = hasMkt && mvmNorm(f.a) !== na;     // entry stores A = alphabetically first
+    const o = (x) => (x == null ? null : (swap ? { a: x.b, b: x.a } : x));
+    const dcls = (v) => (v > 0.005 ? 'up' : v < -0.005 ? 'dn' : '');
+    const fmtBest = (bb) => (bb ? mvmFmtAm(bb.price) + ' ' + (MVM_BOOKS[bb.book] || bb.book) : '—');
+    let h = '';
+
+    // ───────── 1. Win probability ─────────
+    let ml = {}, mktA = null, mktB = null;
+    if (hasMkt) {
+      Object.keys(f.ml).forEach(b => { ml[b] = o(f.ml[b]); });
+      mktA = swap ? 1 - f.consensusA : f.consensusA; mktB = 1 - mktA;
     }
-    const chips = Object.keys(ml).map(b => `<span class="mvm-chip">${MVM_BOOKS[b] || b}</span>`).join('');
-    let h = `<div class="mvm-panel">
-      <div class="mvm-title">Sim vs Market</div>
-      <div class="mvm-gap"><div><div class="mvm-big">${mvmPct(simA)}</div><div class="mvm-cap">Sim · ${lastOf(nameA)}</div></div>
-        <div class="mvm-gapmid ${gap > 0.005 ? 'up' : gap < -0.005 ? 'dn' : ''}">${mvmDelta(gap)} pts</div>
-        <div><div class="mvm-big mk">${mvmPct(mktA)}</div><div class="mvm-cap">Market · ${f.nBooks} book${f.nBooks === 1 ? '' : 's'}</div></div></div>
-      <table class="mvm-tbl"><thead><tr><th></th><th>Sim</th><th>Mkt</th><th>Δ</th><th>Fair</th><th>Best book</th><th>Mkt</th></tr></thead>
-        <tbody>${row(nameA, simA, mktA, 'a')}${row(nameB, simB, mktB, 'b')}</tbody></table>
-      <div class="mvm-chips">${chips}</div>${recNote}
-      ${rec ? '<a class="mvm-link" href="#" data-mvm-record>Full track record →</a>' : ''}
-    </div>`;
-
-    const chart = mvmChart(swap ? f.line.map(x => [x[0], 1 - x[1]]) : f.line, (swap ? f.simLine.map(x => [x[0], 1 - x[1]]) : f.simLine), simA, nameA);
-    if (chart) h += `<div class="mvm-panel"><div class="mvm-title">Line movement · ${lastOf(nameA)}</div>${chart}</div>`;
-
-    // ---- props ----
-    const P = f.props;
-    const dist = result.distA && result.distB ? { a: result.distA, b: result.distB } : null;
-    if (P && dist && P.method && Object.keys(P.method).length) {
-      const meth = {}; Object.keys(P.method).forEach(b => { meth[b] = o(P.method[b]); });
-      const cols = [['ko', 'KO/TKO', 'KO/TKO'], ['sub', 'Submission', 'Submission'], ['dec', 'Decision', 'Decision']];
-      const simP = (side) => {
-        const pw = side === 'a' ? simA : simB, ds = dist[side];
-        return { ko: pw * ds['KO/TKO'], sub: pw * ds['Submission'], dec: pw * ds['Decision'] };
-      };
-      // market consensus: median implied per outcome, normalised across all six
-      const books = Object.keys(meth);
-      const med = {};
-      ['a', 'b'].forEach(s => cols.forEach(c => {
-        med[s + c[0]] = mvmMed(books.map(b => meth[b][s] && meth[b][s][c[0]] != null ? mvmImpl(meth[b][s][c[0]]) : null).filter(x => x != null));
-      }));
-      const tot = Object.keys(med).reduce((t, k) => t + (med[k] || 0), 0) || 1;
-      const sec = (side, nm) => {
-        const sp = simP(side);
-        return `<div class="mvm-msec"><div class="mvm-msub">${nm}</div><div class="mvm-mgrid mvm-mhead"><span></span><span>Sim</span><span>Mkt</span><span>Δ</span><span>Fair</span><span>Best book</span></div>` +
-          cols.map(c => {
-            const mp = med[side + c[0]] == null ? null : med[side + c[0]] / tot;
-            const bb = mvmBest(meth, v => v[side] && v[side][c[0]]);
-            const dlt = mp == null ? null : sp[c[0]] - mp;
-            return `<div class="mvm-mgrid"><span class="mvm-nm">${c[1]}</span><span>${mvmPct(sp[c[0]])}</span><span>${mp == null ? '—' : mvmPct(mp)}</span>
-              <span class="mvm-d ${dlt > 0.005 ? 'up' : dlt < -0.005 ? 'dn' : ''}">${dlt == null ? '—' : mvmDelta(dlt)}</span><span>${mvmAm(sp[c[0]])}</span>
-              <span>${bb ? mvmFmtAm(bb.price) + ' <span class="mvm-bk">' + (MVM_BOOKS[bb.book] || bb.book) + '</span>' : '—'}</span></div>`;
-          }).join('') + '</div>';
-      };
-      const dtd = (simA * dist.a['Decision'] + simB * dist.b['Decision']);
-      h += `<div class="mvm-panel"><div class="mvm-title">Method of victory · Sim vs props</div>
-        <div class="mvm-tiles"><div><b>${mvmPct(dtd)}</b><span>Goes the distance</span></div><div><b>${mvmPct(1 - dtd)}</b><span>Finish</span></div></div>
-        ${sec('a', nameA)}${sec('b', nameB)}
-        <div class="mvm-note">Sim % is the chance of each outcome across all fights (win probability × how they usually win), so it is lower than the split shown under the win bar. Prop prices as of ${P.asOf || 'last pull'}; market % is the median across books, normalised.</div></div>`;
-      if (P.doubleChance && Object.keys(P.doubleChance).length) {
-        const dc = {}; Object.keys(P.doubleChance).forEach(b => { dc[b] = o(P.doubleChance[b]); });
-        const defs = [['koSub', 'KO or Sub', (s) => s.ko + s.sub], ['koDec', 'KO or Dec', (s) => s.ko + s.dec], ['subDec', 'Sub or Dec', (s) => s.sub + s.dec]];
-        const rows = ['a', 'b'].map(side => {
-          const sp = simP(side), nm = side === 'a' ? nameA : nameB;
-          return defs.map(df => {
-            const bb = mvmBest(dc, v => v[side] && v[side][df[0]]);
-            if (!bb) return '';
-            const mp = mvmImpl(bb.price), sv = df[2](sp);
-            return `<tr><td class="mvm-nm">${lastOf(nm)} · ${df[1]}</td><td>${mvmPct(sv)}</td><td>${mvmPct(mp)}</td><td class="mvm-d ${sv - mp > 0.005 ? 'up' : sv - mp < -0.005 ? 'dn' : ''}">${mvmDelta(sv - mp)}</td><td>${mvmAm(sv)}</td><td>${mvmFmtAm(bb.price)} <span class="mvm-bk">${MVM_BOOKS[bb.book] || bb.book}</span></td></tr>`;
-          }).join('');
-        }).join('');
-        h += `<div class="mvm-panel"><div class="mvm-title">Double chance</div>
-          <table class="mvm-tbl"><thead><tr><th></th><th>Sim</th><th>Book</th><th>Δ</th><th>Fair</th><th>Best book</th></tr></thead><tbody>${rows}</tbody></table>
-          <div class="mvm-note">Book % is the best price's implied probability and includes the book's margin.</div></div>`;
+    const aFav = simA >= simB;
+    const card = (nm, p, mk, side, fav) => {
+      let extra = '';
+      if (hasMkt) {
+        const bb = mvmBest(ml, v => v[side]);
+        extra = `<div class="mvm-hmk">Market ${mvmPct(mk)} <span class="mvm-d ${dcls(p - mk)}">${mvmDelta(p - mk)} pts</span></div>
+          <div class="mvm-hbest">Best ${fmtBest(bb)}</div>`;
+      }
+      return `<div class="mvm-hcard ${fav ? 'fav' : 'dog'}"><div class="mvm-hname">${lastOf(nm)}</div><div class="mvm-hpct">${mvmPct(p)}</div><div class="mvm-pill">Fair ${mvmAm(p)}</div>${extra}</div>`;
+    };
+    let hnote;
+    if (hasMkt) {
+      const names = Object.keys(ml).map(b => MVM_BOOKS[b] || b).join(', ');
+      hnote = `Sim win probability next to the market's (median of ${f.nBooks} book${f.nBooks === 1 ? '' : 's'}: ${names}, margin removed). The points figure is sim minus market. Fair is the sim's break-even price, and Best is the highest-paying book.`;
+      if (rec && rec.n && rec.accuracy) {
+        const dif = rec.accuracy.model - rec.accuracy.marketClose;
+        hnote += ` Over ${rec.n} graded fights the sim has been ${Math.abs(dif) < 0.02 ? 'about as accurate as' : dif > 0 ? 'more accurate than' : 'less accurate than'} the market close (${(rec.accuracy.model * 100).toFixed(1)}% vs ${(rec.accuracy.marketClose * 100).toFixed(1)}%). Where it differs from the market it shows where the model disagrees, not a pick.`;
       }
     } else {
-      h += `<div class="mvm-note mvm-pad">Method and double-chance prop comparison appears once books post props, usually Thursday or Friday of fight week.</div>`;
+      hnote = "No sportsbook lines are posted for this matchup yet. Fair price is the odds that match the sim's probability with no margin added. Once books post lines, this page compares them side by side.";
+    }
+    h += `<div class="mvm-panel"><div class="mvm-title">${hasMkt ? 'Sim vs Market' : 'Sim projection'}</div>
+      <div class="mvm-hero">${card(nameA, simA, mktA, 'a', aFav)}${card(nameB, simB, mktB, 'b', !aFav)}</div>
+      <div class="mvm-note">${hnote}</div></div>`;
+
+    // ───────── 2. Line movement ─────────
+    if (hasMkt) {
+      const chart = mvmChart(swap ? f.line.map(x => [x[0], 1 - x[1]]) : f.line, swap ? f.simLine.map(x => [x[0], 1 - x[1]]) : f.simLine, simA, nameA);
+      if (chart) h += `<div class="mvm-panel"><div class="mvm-title">Line movement · ${lastOf(nameA)}</div>${chart}</div>`;
     }
 
-    h += mvmCalib(simA, simB, rec);
-    return h;
+    // ───────── 3 + 4. Method of victory / double chance ─────────
+    const ds = result.distA && result.distB ? { a: result.distA, b: result.distB } : null;
+    if (ds) {
+      const sp = (side) => { const pw = side === 'a' ? simA : simB, x = ds[side]; return { ko: pw * x['KO/TKO'], sub: pw * x['Submission'], dec: pw * x['Decision'] }; };
+      const P = hasMkt ? f.props : null;
+      const meth = {}, dc = {};
+      if (P && P.method) Object.keys(P.method).forEach(b => { meth[b] = o(P.method[b]); });
+      if (P && P.doubleChance) Object.keys(P.doubleChance).forEach(b => { dc[b] = o(P.doubleChance[b]); });
+      const hasMeth = Object.keys(meth).length > 0, hasDc = Object.keys(dc).length > 0;
+      const dtd = simA * ds.a['Decision'] + simB * ds.b['Decision'];
+
+      // market consensus per outcome: median implied across books, normalised over all six
+      const cols = [['ko', 'KO/TKO'], ['sub', 'Submission'], ['dec', 'Decision']];
+      const med = {};
+      if (hasMeth) {
+        const books = Object.keys(meth);
+        ['a', 'b'].forEach(s => cols.forEach(c => {
+          med[s + c[0]] = mvmMed(books.map(b => meth[b][s] && meth[b][s][c[0]] != null ? mvmImpl(meth[b][s][c[0]]) : null).filter(x => x != null));
+        }));
+      }
+      const tot = Object.keys(med).reduce((t, k) => t + (med[k] || 0), 0) || 1;
+      const mkOf = (side, key) => (hasMeth && med[side + key] != null ? med[side + key] / tot : null);
+      const all = [].concat(Object.values(sp('a')), Object.values(sp('b')));
+      if (hasMeth) ['a', 'b'].forEach(s => cols.forEach(c => { const v = mkOf(s, c[0]); if (v != null) all.push(v); }));
+      const mx = Math.max.apply(null, all) || 1;
+
+      const sec = (side, nm) => `<div class="mvm-msub ${side === 'a' ? 'sa' : 'sb'}">${nm}</div>` + cols.map(c => {
+        const v = sp(side)[c[0]], mk = mkOf(side, c[0]);
+        let sub = '', tick = '';
+        if (hasMeth) {
+          const bb = mvmBest(meth, x => x[side] && x[side][c[0]]);
+          if (mk != null) tick = `<u class="mvm-tick" style="left:${Math.min(99, Math.round(mk / mx * 100))}%"></u>`;
+          sub = `<div class="mvm-msubline">${mk != null ? `Market ${mvmPct(mk)} <span class="mvm-d ${dcls(v - mk)}">${mvmDelta(v - mk)}</span> · ` : ''}Best ${fmtBest(bb)}</div>`;
+        }
+        return `<div class="mvm-mrow"><span class="mvm-nm">${c[1]}</span><div class="mvm-mbar"><i style="width:${Math.max(3, Math.round(v / mx * 100))}%"></i>${tick}</div><b>${mvmPct(v)}</b><span class="mvm-pill sm">Fair ${mvmAm(v)}</span>${sub}</div>`;
+      }).join('');
+
+      let note = "Each percentage is the chance of that outcome across all fights: win probability × how often that fighter wins that way. The rows under the win bar instead split each fighter's wins only (a 40% KO there means 40% of their wins). Fair price is what the sim's probability would pay with no margin, not a sportsbook price.";
+      if (hasMeth) note += ` The tick on each bar is the market's number (median across books, normalised); the figure after it is sim minus market in points. Prop prices as of ${P.asOf || 'the last pull'}.`;
+      else if (hasMkt) note += ' Book method prices appear once props post, usually Thursday or Friday of fight week; these are the sim\'s own numbers until then.';
+      h += `<div class="mvm-panel"><div class="mvm-title">Method of victory</div>
+        <div class="mvm-split"><i class="c-fin" style="width:${Math.round((1 - dtd) * 100)}%"></i><i class="c-dist" style="width:${Math.round(dtd * 100)}%"></i></div>
+        <div class="mvm-splitlg"><div class="fin"><b>${mvmPct(1 - dtd)}</b><span>Finish</span></div><div class="dist"><b>${mvmPct(dtd)}</b><span>Goes the distance</span></div></div>
+        ${sec('a', nameA)}${sec('b', nameB)}<div class="mvm-note">${note}</div></div>`;
+
+      const defs = [['koSub', 'KO or Sub', (s) => s.ko + s.sub], ['koDec', 'KO or Dec', (s) => s.ko + s.dec], ['subDec', 'Sub or Dec', (s) => s.sub + s.dec]];
+      const grp = (side, nm) => `<div class="mvm-msub ${side === 'a' ? 'sa' : 'sb'}">${nm}</div><div class="mvm-dcs">` + defs.map(df => {
+        const v = df[2](sp(side));
+        let sub = '';
+        if (hasDc) {
+          const bb = mvmBest(dc, x => x[side] && x[side][df[0]]);
+          if (bb) { const bk = mvmImpl(bb.price); sub = `<div class="mvm-dcsub">Book ${mvmPct(bk)} <span class="mvm-d ${dcls(v - bk)}">${mvmDelta(v - bk)}</span></div><div class="mvm-dcsub">Best ${fmtBest(bb)}</div>`; }
+        }
+        return `<div class="mvm-dc"><div class="mvm-dcl">${df[1]}</div><div class="mvm-dcv">${mvmPct(v)}</div><div class="mvm-pill sm">Fair ${mvmAm(v)}</div>${sub}</div>`;
+      }).join('') + '</div>';
+      const dnote = hasDc
+        ? "Book % is the implied probability of the best price and includes the book's margin, so a small negative gap is normal. Fair is the sim's break-even price."
+        : "Pills show the fair price: what the sim's probability would pay with no margin, not a sportsbook price." + (hasMkt ? ' Book prices appear once props post.' : '');
+      h += `<div class="mvm-panel"><div class="mvm-title">Double chance</div>${grp('a', nameA)}${grp('b', nameB)}<div class="mvm-note">${dnote}</div></div>`;
+    }
+
+    return h + mvmCalib(simA, simB, rec);
   }
 
   // res = the /api/app/fight-sim payload. Returns '' when the books haven't posted this

@@ -2993,3 +2993,12 @@ html.gl-no-upgrade #portalBtn{ display:none !important; }
     .mvm-note { margin-top: 0.8rem; }
 
     .mvm-splitlg .dist b { margin-left: 0; margin-right: 0.4rem; }
+
+    .mvm-hmk { margin-top: 0.55rem; font-size: 0.82rem; color: var(--muted); }
+    .mvm-hbest { font-size: 0.74rem; color: var(--muted); margin-top: 0.15rem; }
+    .mvm-d { font-weight: 700; font-variant-numeric: tabular-nums; }
+    .mvm-mbar { position: relative; overflow: visible; }
+    .mvm-mbar i { border-radius: 99px; }
+    .mvm-tick { position: absolute; top: -3px; bottom: -3px; width: 2px; background: var(--text); text-decoration: none; border-radius: 1px; }
+    .mvm-msubline { grid-column: 1 / -1; font-size: 0.74rem; color: var(--muted); margin-top: -0.15rem; }
+    .mvm-dcsub { font-size: 0.7rem; color: var(--muted); margin-top: 0.25rem; line-height: 1.3; }
