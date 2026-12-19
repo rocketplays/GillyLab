@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "createdAt": "2026-07-08T01:35:14.386Z",
-  "lastRun": "2026-12-19T02:51:33.444Z",
+  "lastRun": "2026-12-19T16:25:34.482Z",
   "snapshots": [
     {
       "capturedAt": "2026-07-08T01:35:14.386Z",
@@ -261361,6 +261361,1885 @@
     },
     {
       "capturedAt": "2026-12-19T02:51:33.444Z",
+      "event": "MMA",
+      "commenceTime": "2028-07-30T04:00:00Z",
+      "fightId": "arman tsarukyan|justin gaethje",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Justin Gaethje",
+        "db": "Justin Gaethje"
+      },
+      "b": {
+        "feed": "Arman Tsarukyan",
+        "db": "Arman Tsarukyan"
+      },
+      "model": {
+        "pA": 0.2947,
+        "pB": 0.7053
+      },
+      "market": {
+        "nBooks": 1,
+        "priceA": 350,
+        "priceB": -450,
+        "impliedA": 0.2136,
+        "impliedB": 0.7864,
+        "totals": null
+      },
+      "edgeA": 0.0811
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2026-12-19T17:00:00Z",
+      "fightId": "adam niedzwiedz|dawid kuczmarski",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Adam Niedzwiedz",
+        "db": null
+      },
+      "b": {
+        "feed": "Dawid Kuczmarski",
+        "db": null
+      },
+      "model": null,
+      "market": {
+        "nBooks": 2,
+        "priceA": 162,
+        "priceB": -200,
+        "impliedA": 0.3644,
+        "impliedB": 0.6356,
+        "totals": null
+      },
+      "edgeA": null
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2026-12-19T17:00:00Z",
+      "fightId": "adam soldaev|hugo deux",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Hugo Deux",
+        "db": null
+      },
+      "b": {
+        "feed": "Adam Soldaev",
+        "db": null
+      },
+      "model": null,
+      "market": {
+        "nBooks": 1,
+        "priceA": 215,
+        "priceB": -260,
+        "impliedA": 0.3053,
+        "impliedB": 0.6947,
+        "totals": null
+      },
+      "edgeA": null
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2026-12-19T17:00:00Z",
+      "fightId": "aleksander winiarski|kacper sochacki",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Kacper Sochacki",
+        "db": null
+      },
+      "b": {
+        "feed": "Aleksander Winiarski",
+        "db": null
+      },
+      "model": null,
+      "market": {
+        "nBooks": 1,
+        "priceA": 100,
+        "priceB": -130,
+        "impliedA": 0.4694,
+        "impliedB": 0.5306,
+        "totals": null
+      },
+      "edgeA": null
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2026-12-19T17:00:00Z",
+      "fightId": "amin bouazza|zakaria hamou",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Zakaria Hamou",
+        "db": null
+      },
+      "b": {
+        "feed": "Amin Bouazza",
+        "db": null
+      },
+      "model": null,
+      "market": {
+        "nBooks": 3,
+        "priceA": -200,
+        "priceB": 174,
+        "impliedA": 0.6462,
+        "impliedB": 0.3538,
+        "totals": {
+          "point": 1.5,
+          "overPrice": -175,
+          "underPrice": 153,
+          "nBooks": 1
+        }
+      },
+      "edgeA": null
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2026-12-19T17:00:00Z",
+      "fightId": "grzegorz kowalski|jakub cichowicz",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Grzegorz Kowalski",
+        "db": null
+      },
+      "b": {
+        "feed": "Jakub Cichowicz",
+        "db": null
+      },
+      "model": null,
+      "market": {
+        "nBooks": 2,
+        "priceA": -725,
+        "priceB": 477.5,
+        "impliedA": 0.8351,
+        "impliedB": 0.1649,
+        "totals": null
+      },
+      "edgeA": null
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2026-12-19T17:00:00Z",
+      "fightId": "karol durszlewicz|nazariy yuriv",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Karol Durszlewicz",
+        "db": null
+      },
+      "b": {
+        "feed": "Nazariy Yuriv",
+        "db": null
+      },
+      "model": null,
+      "market": {
+        "nBooks": 1,
+        "priceA": -210,
+        "priceB": 160,
+        "impliedA": 0.6379,
+        "impliedB": 0.3621,
+        "totals": null
+      },
+      "edgeA": null
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2026-12-19T17:25:00Z",
+      "fightId": "ciaran clarke|gocha shainidze",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Ciaran Clarke",
+        "db": null
+      },
+      "b": {
+        "feed": "Gocha Shainidze",
+        "db": null
+      },
+      "model": null,
+      "market": {
+        "nBooks": 3,
+        "priceA": 123,
+        "priceB": -143,
+        "impliedA": 0.4325,
+        "impliedB": 0.5675,
+        "totals": {
+          "point": 2.5,
+          "overPrice": -160,
+          "underPrice": 140,
+          "nBooks": 1
+        }
+      },
+      "edgeA": null
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2026-12-19T17:50:00Z",
+      "fightId": "adam meskini|brandon brachet",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Brandon Brachet",
+        "db": null
+      },
+      "b": {
+        "feed": "Adam Meskini",
+        "db": null
+      },
+      "model": null,
+      "market": {
+        "nBooks": 3,
+        "priceA": -158,
+        "priceB": 134,
+        "impliedA": 0.589,
+        "impliedB": 0.411,
+        "totals": {
+          "point": 2.5,
+          "overPrice": -150,
+          "underPrice": 130,
+          "nBooks": 1
+        }
+      },
+      "edgeA": null
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2026-12-19T18:00:00Z",
+      "fightId": "oleksii polischuk|souheil kaouchen",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Oleksii Polischuk",
+        "db": null
+      },
+      "b": {
+        "feed": "Souheil Kaouchen",
+        "db": null
+      },
+      "model": null,
+      "market": {
+        "nBooks": 1,
+        "priceA": 250,
+        "priceB": -350,
+        "impliedA": 0.2687,
+        "impliedB": 0.7313,
+        "totals": null
+      },
+      "edgeA": null
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2026-12-19T18:15:00Z",
+      "fightId": "luciano pereira|mauricio partida",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Mauricio Partida",
+        "db": null
+      },
+      "b": {
+        "feed": "Luciano Pereira",
+        "db": null
+      },
+      "model": null,
+      "market": {
+        "nBooks": 3,
+        "priceA": 135,
+        "priceB": -155,
+        "impliedA": 0.4118,
+        "impliedB": 0.5882,
+        "totals": {
+          "point": 1.5,
+          "overPrice": -115,
+          "underPrice": -105,
+          "nBooks": 1
+        }
+      },
+      "edgeA": null
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2026-12-19T18:40:00Z",
+      "fightId": "bryce meredith|dean garnett",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Dean Garnett",
+        "db": null
+      },
+      "b": {
+        "feed": "Bryce Meredith",
+        "db": null
+      },
+      "model": null,
+      "market": {
+        "nBooks": 3,
+        "priceA": 245,
+        "priceB": -300,
+        "impliedA": 0.2787,
+        "impliedB": 0.7213,
+        "totals": {
+          "point": 2.5,
+          "overPrice": -170,
+          "underPrice": 149,
+          "nBooks": 1
+        }
+      },
+      "edgeA": null
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2026-12-19T19:05:00Z",
+      "fightId": "bafode gassama|coby bradford",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Bafode Gassama",
+        "db": null
+      },
+      "b": {
+        "feed": "Coby Bradford",
+        "db": null
+      },
+      "model": null,
+      "market": {
+        "nBooks": 3,
+        "priceA": -400,
+        "priceB": 310,
+        "impliedA": 0.7664,
+        "impliedB": 0.2336,
+        "totals": {
+          "point": 1.5,
+          "overPrice": 170,
+          "underPrice": -195,
+          "nBooks": 1
+        }
+      },
+      "edgeA": null
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2026-12-19T19:15:00Z",
+      "fightId": "artur szpilka|tefan vojcak",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Tefan Vojcak",
+        "db": null
+      },
+      "b": {
+        "feed": "Artur Szpilka",
+        "db": null
+      },
+      "model": null,
+      "market": {
+        "nBooks": 1,
+        "priceA": -260,
+        "priceB": 215,
+        "impliedA": 0.6947,
+        "impliedB": 0.3053,
+        "totals": null
+      },
+      "edgeA": null
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2026-12-19T19:30:00Z",
+      "fightId": "baris adiguzel|jack shore",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Baris Adiguzel",
+        "db": null
+      },
+      "b": {
+        "feed": "Jack Shore",
+        "db": "Jack Shore"
+      },
+      "model": null,
+      "market": {
+        "nBooks": 1,
+        "priceA": -145,
+        "priceB": 125,
+        "impliedA": 0.5711,
+        "impliedB": 0.4289,
+        "totals": {
+          "point": 2.5,
+          "overPrice": 110,
+          "underPrice": -130,
+          "nBooks": 1
+        }
+      },
+      "edgeA": null
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2026-12-19T19:30:00Z",
+      "fightId": "josef stummer|patryk kaczmarczyk",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Patryk Kaczmarczyk",
+        "db": null
+      },
+      "b": {
+        "feed": "Josef Stummer",
+        "db": null
+      },
+      "model": null,
+      "market": {
+        "nBooks": 2,
+        "priceA": -517.5,
+        "priceB": 367.5,
+        "impliedA": 0.7951,
+        "impliedB": 0.2049,
+        "totals": null
+      },
+      "edgeA": null
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2026-12-19T20:00:00Z",
+      "fightId": "fabian edwards|ilian bouafia",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Fabian Edwards",
+        "db": null
+      },
+      "b": {
+        "feed": "Ilian Bouafia",
+        "db": "Ilian Bouafia"
+      },
+      "model": null,
+      "market": {
+        "nBooks": 3,
+        "priceA": -230,
+        "priceB": 188,
+        "impliedA": 0.6675,
+        "impliedB": 0.3325,
+        "totals": {
+          "point": 1.5,
+          "overPrice": -200,
+          "underPrice": 174,
+          "nBooks": 1
+        }
+      },
+      "edgeA": null
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2026-12-19T20:00:00Z",
+      "fightId": "pawel pawlak|piotr kuberski",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Pawel Pawlak",
+        "db": "Pawel Pawlak"
+      },
+      "b": {
+        "feed": "Piotr Kuberski",
+        "db": null
+      },
+      "model": null,
+      "market": {
+        "nBooks": 2,
+        "priceA": 157.5,
+        "priceB": -195,
+        "impliedA": 0.3702,
+        "impliedB": 0.6298,
+        "totals": null
+      },
+      "edgeA": null
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2026-12-19T20:15:00Z",
+      "fightId": "alex lohore|oualy tandia",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Oualy Tandia",
+        "db": null
+      },
+      "b": {
+        "feed": "Alex Lohore",
+        "db": null
+      },
+      "model": null,
+      "market": {
+        "nBooks": 3,
+        "priceA": -275,
+        "priceB": 220,
+        "impliedA": 0.7012,
+        "impliedB": 0.2988,
+        "totals": {
+          "point": 2.5,
+          "overPrice": 110,
+          "underPrice": -130,
+          "nBooks": 1
+        }
+      },
+      "edgeA": null
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2026-12-19T20:30:00Z",
+      "fightId": "abdoul abdouraguimov|andreeas binder",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Abdoul Abdouraguimov",
+        "db": null
+      },
+      "b": {
+        "feed": "Andreeas Binder",
+        "db": null
+      },
+      "model": null,
+      "market": {
+        "nBooks": 3,
+        "priceA": -300,
+        "priceB": 245,
+        "impliedA": 0.7213,
+        "impliedB": 0.2787,
+        "totals": {
+          "point": 2.5,
+          "overPrice": 105,
+          "underPrice": -125,
+          "nBooks": 1
+        }
+      },
+      "edgeA": null
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2026-12-19T20:45:00Z",
+      "fightId": "boris mbarga atangana|bryan battle",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Boris Mbarga Atangana",
+        "db": null
+      },
+      "b": {
+        "feed": "Bryan Battle",
+        "db": "Bryan Battle"
+      },
+      "model": null,
+      "market": {
+        "nBooks": 2,
+        "priceA": -235,
+        "priceB": 195,
+        "impliedA": 0.6742,
+        "impliedB": 0.3258,
+        "totals": {
+          "point": 1.5,
+          "overPrice": -170,
+          "underPrice": 149,
+          "nBooks": 1
+        }
+      },
+      "edgeA": null
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2026-12-19T21:00:00Z",
+      "fightId": "mitchell mckee|taylor lapilus",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Taylor Lapilus",
+        "db": "Taylor Lapilus"
+      },
+      "b": {
+        "feed": "Mitchell McKee",
+        "db": null
+      },
+      "model": null,
+      "market": {
+        "nBooks": 3,
+        "priceA": -240,
+        "priceB": 200,
+        "impliedA": 0.6792,
+        "impliedB": 0.3208,
+        "totals": {
+          "point": 4.5,
+          "overPrice": -180,
+          "underPrice": 157,
+          "nBooks": 1
+        }
+      },
+      "edgeA": null
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2026-12-20T01:00:00Z",
+      "fightId": "aljamain sterling|juan archuleta",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Aljamain Sterling",
+        "db": "Aljamain Sterling"
+      },
+      "b": {
+        "feed": "Juan Archuleta",
+        "db": null
+      },
+      "model": null,
+      "market": {
+        "nBooks": 1,
+        "priceA": -1100,
+        "priceB": 709,
+        "impliedA": 0.8812,
+        "impliedB": 0.1188,
+        "totals": null
+      },
+      "edgeA": null
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2026-12-20T01:00:00Z",
+      "fightId": "bo nickal|yoel romero",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Bo Nickal",
+        "db": "Bo Nickal"
+      },
+      "b": {
+        "feed": "Yoel Romero",
+        "db": "Yoel Romero"
+      },
+      "model": {
+        "pA": 0.8576,
+        "pB": 0.1424
+      },
+      "market": {
+        "nBooks": 1,
+        "priceA": -2500,
+        "priceB": 1156,
+        "impliedA": 0.9235,
+        "impliedB": 0.0765,
+        "totals": null
+      },
+      "edgeA": -0.0659
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2026-12-20T01:00:00Z",
+      "fightId": "jimmie rivera|raul rosas jr",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Jimmie Rivera",
+        "db": "Jimmie Rivera"
+      },
+      "b": {
+        "feed": "Raul Rosas Jr",
+        "db": "Raul Rosas Jr."
+      },
+      "model": {
+        "pA": 0.2142,
+        "pB": 0.7858
+      },
+      "market": {
+        "nBooks": 1,
+        "priceA": 500,
+        "priceB": -700,
+        "impliedA": 0.16,
+        "impliedB": 0.84,
+        "totals": null
+      },
+      "edgeA": 0.0542
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2026-12-20T01:00:00Z",
+      "fightId": "marlon moraes|sean o malley",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Sean O'Malley",
+        "db": "Sean O'Malley"
+      },
+      "b": {
+        "feed": "Marlon Moraes",
+        "db": "Marlon Moraes"
+      },
+      "model": {
+        "pA": 0.781,
+        "pB": 0.219
+      },
+      "market": {
+        "nBooks": 1,
+        "priceA": -210,
+        "priceB": 180,
+        "impliedA": 0.6548,
+        "impliedB": 0.3452,
+        "totals": null
+      },
+      "edgeA": 0.1262
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2026-12-31T05:00:00Z",
+      "fightId": "ilia topuria|justin gaethje",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Justin Gaethje",
+        "db": "Justin Gaethje"
+      },
+      "b": {
+        "feed": "Ilia Topuria",
+        "db": "Ilia Topuria"
+      },
+      "model": {
+        "pA": 0.3486,
+        "pB": 0.6514
+      },
+      "market": {
+        "nBooks": 1,
+        "priceA": 210,
+        "priceB": -250,
+        "impliedA": 0.3111,
+        "impliedB": 0.6889,
+        "totals": null
+      },
+      "edgeA": 0.0375
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2026-12-31T17:00:00Z",
+      "fightId": "conor mcgregor|jorge masvidal",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Conor McGregor",
+        "db": "Conor McGregor"
+      },
+      "b": {
+        "feed": "Jorge Masvidal",
+        "db": "Jorge Masvidal"
+      },
+      "model": {
+        "pA": 0.471,
+        "pB": 0.529
+      },
+      "market": {
+        "nBooks": 1,
+        "priceA": -145,
+        "priceB": 125,
+        "impliedA": 0.5711,
+        "impliedB": 0.4289,
+        "totals": null
+      },
+      "edgeA": -0.1001
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2027-01-01T03:00:00Z",
+      "fightId": "alexa grasso|natalia silva",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Natalia Silva",
+        "db": "Natália Silva"
+      },
+      "b": {
+        "feed": "Alexa Grasso",
+        "db": "Alexa Grasso"
+      },
+      "model": {
+        "pA": 0.6346,
+        "pB": 0.3654
+      },
+      "market": {
+        "nBooks": 1,
+        "priceA": -300,
+        "priceB": 250,
+        "impliedA": 0.7241,
+        "impliedB": 0.2759,
+        "totals": null
+      },
+      "edgeA": -0.0895
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2027-01-01T03:00:00Z",
+      "fightId": "khamzat chimaev|paulo henrique costa",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Khamzat Chimaev",
+        "db": "Khamzat Chimaev"
+      },
+      "b": {
+        "feed": "Paulo Henrique Costa",
+        "db": "Paulo Costa"
+      },
+      "model": {
+        "pA": 0.7753,
+        "pB": 0.2247
+      },
+      "market": {
+        "nBooks": 1,
+        "priceA": -500,
+        "priceB": 375,
+        "impliedA": 0.7983,
+        "impliedB": 0.2017,
+        "totals": null
+      },
+      "edgeA": -0.023
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2027-01-01T03:00:00Z",
+      "fightId": "khamzat chimaev|sean strickland",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Sean Strickland",
+        "db": "Sean Strickland"
+      },
+      "b": {
+        "feed": "Khamzat Chimaev",
+        "db": "Khamzat Chimaev"
+      },
+      "model": {
+        "pA": 0.4009,
+        "pB": 0.5991
+      },
+      "market": {
+        "nBooks": 1,
+        "priceA": 175,
+        "priceB": -205,
+        "impliedA": 0.3511,
+        "impliedB": 0.6489,
+        "totals": null
+      },
+      "edgeA": 0.0498
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2027-01-01T03:00:00Z",
+      "fightId": "max holloway|paddy pimblett",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Max Holloway",
+        "db": "Max Holloway"
+      },
+      "b": {
+        "feed": "Paddy Pimblett",
+        "db": "Paddy Pimblett"
+      },
+      "model": {
+        "pA": 0.5019,
+        "pB": 0.4981
+      },
+      "market": {
+        "nBooks": 1,
+        "priceA": -180,
+        "priceB": 155,
+        "impliedA": 0.6211,
+        "impliedB": 0.3789,
+        "totals": null
+      },
+      "edgeA": -0.1192
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "UFC 337",
+      "commenceTime": "2027-01-01T03:00:00Z",
+      "fightId": "nassourdine imavov|sean strickland",
+      "cardSection": "Main Card",
+      "weightClass": "Middleweight Title Bout",
+      "titleBout": true,
+      "rounds": 5,
+      "a": {
+        "feed": "Sean Strickland",
+        "db": "Sean Strickland"
+      },
+      "b": {
+        "feed": "Nassourdine Imavov",
+        "db": "Nassourdine Imavov"
+      },
+      "model": {
+        "pA": 0.4072,
+        "pB": 0.5928
+      },
+      "market": {
+        "nBooks": 1,
+        "priceA": -125,
+        "priceB": 105,
+        "impliedA": 0.5325,
+        "impliedB": 0.4675,
+        "totals": null
+      },
+      "edgeA": -0.1253
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2027-01-01T03:00:00Z",
+      "fightId": "natalia silva|valentina shevchenko",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Valentina Shevchenko",
+        "db": "Valentina Shevchenko"
+      },
+      "b": {
+        "feed": "Natalia Silva",
+        "db": "Natália Silva"
+      },
+      "model": {
+        "pA": 0.4688,
+        "pB": 0.5312
+      },
+      "market": {
+        "nBooks": 1,
+        "priceA": -190,
+        "priceB": 165,
+        "impliedA": 0.6345,
+        "impliedB": 0.3655,
+        "totals": null
+      },
+      "edgeA": -0.1657
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2027-01-16T22:00:00Z",
+      "fightId": "steve garcia jr|yair rodriguez",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Yair Rodriguez",
+        "db": "Yair Rodríguez"
+      },
+      "b": {
+        "feed": "Steve Garcia Jr.",
+        "db": "Steve Garcia"
+      },
+      "model": {
+        "pA": 0.3405,
+        "pB": 0.6595
+      },
+      "market": {
+        "nBooks": 1,
+        "priceA": 114,
+        "priceB": -135,
+        "impliedA": 0.4486,
+        "impliedB": 0.5514,
+        "totals": null
+      },
+      "edgeA": -0.1081
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "UFC Fight Night",
+      "commenceTime": "2027-01-24T01:00:00Z",
+      "fightId": "gabriel bonfim|sean brady",
+      "cardSection": "Main Card",
+      "weightClass": "Welterweight Bout",
+      "titleBout": false,
+      "rounds": 5,
+      "a": {
+        "feed": "Gabriel Bonfim",
+        "db": "Gabriel Bonfim"
+      },
+      "b": {
+        "feed": "Sean Brady",
+        "db": "Sean Brady"
+      },
+      "model": {
+        "pA": 0.5181,
+        "pB": 0.4819
+      },
+      "market": {
+        "nBooks": 5,
+        "priceA": -148,
+        "priceB": 124,
+        "impliedA": 0.5721,
+        "impliedB": 0.4279,
+        "totals": null
+      },
+      "edgeA": -0.054
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "UFC 336",
+      "commenceTime": "2027-01-31T04:30:00Z",
+      "fightId": "carlos prates|michael morales",
+      "cardSection": "Main Card",
+      "weightClass": "Welterweight Title Bout",
+      "titleBout": true,
+      "rounds": 5,
+      "a": {
+        "feed": "Carlos Prates",
+        "db": "Carlos Prates"
+      },
+      "b": {
+        "feed": "Michael Morales",
+        "db": "Michael Morales"
+      },
+      "model": {
+        "pA": 0.4372,
+        "pB": 0.5628
+      },
+      "market": {
+        "nBooks": 4,
+        "priceA": -183,
+        "priceB": 147.5,
+        "impliedA": 0.6138,
+        "impliedB": 0.3862,
+        "totals": null
+      },
+      "edgeA": -0.1766
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "UFC 336",
+      "commenceTime": "2027-01-31T05:00:00Z",
+      "fightId": "joshua van|manel kape",
+      "cardSection": "Main Card",
+      "weightClass": "Flyweight Title Bout",
+      "titleBout": true,
+      "rounds": 5,
+      "a": {
+        "feed": "Joshua Van",
+        "db": "Joshua Van"
+      },
+      "b": {
+        "feed": "Manel Kape",
+        "db": "Manel Kape"
+      },
+      "model": {
+        "pA": 0.5102,
+        "pB": 0.4898
+      },
+      "market": {
+        "nBooks": 4,
+        "priceA": -133.5,
+        "priceB": 109.5,
+        "impliedA": 0.5453,
+        "impliedB": 0.4547,
+        "totals": null
+      },
+      "edgeA": -0.0351
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "UFC Fight Night",
+      "commenceTime": "2027-02-06T20:00:00Z",
+      "fightId": "bogdan guskov|robert whittaker",
+      "cardSection": "Main Card",
+      "weightClass": "Light Heavyweight Bout",
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Bogdan Guskov",
+        "db": "Bogdan Guskov"
+      },
+      "b": {
+        "feed": "Robert Whittaker",
+        "db": "Robert Whittaker"
+      },
+      "model": {
+        "pA": 0.508,
+        "pB": 0.492
+      },
+      "market": {
+        "nBooks": 5,
+        "priceA": 120,
+        "priceB": -142,
+        "impliedA": 0.4365,
+        "impliedB": 0.5635,
+        "totals": null
+      },
+      "edgeA": 0.0715
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "UFC Fight Night",
+      "commenceTime": "2027-02-06T22:00:00Z",
+      "fightId": "benoit saint denis|quillan salkilld",
+      "cardSection": "Main Card",
+      "weightClass": "Lightweight Bout",
+      "titleBout": false,
+      "rounds": 5,
+      "a": {
+        "feed": "Quillan Salkilld",
+        "db": "Quillan Salkilld"
+      },
+      "b": {
+        "feed": "Benoit Saint-Denis",
+        "db": "Benoît Saint Denis"
+      },
+      "model": {
+        "pA": 0.6251,
+        "pB": 0.3749
+      },
+      "market": {
+        "nBooks": 5,
+        "priceA": -345,
+        "priceB": 275,
+        "impliedA": 0.7441,
+        "impliedB": 0.2559,
+        "totals": null
+      },
+      "edgeA": -0.119
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2027-02-14T00:00:00Z",
+      "fightId": "cris cyborg|julianna pena",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Julianna Pena",
+        "db": "Julianna Peña"
+      },
+      "b": {
+        "feed": "Cris Cyborg",
+        "db": "Cris Cyborg"
+      },
+      "model": {
+        "pA": 0.3562,
+        "pB": 0.6438
+      },
+      "market": {
+        "nBooks": 1,
+        "priceA": 200,
+        "priceB": -300,
+        "impliedA": 0.3077,
+        "impliedB": 0.6923,
+        "totals": null
+      },
+      "edgeA": 0.0485
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "UFC 337",
+      "commenceTime": "2027-02-21T04:30:00Z",
+      "fightId": "jorge masvidal|mike perry",
+      "cardSection": "Main Card",
+      "weightClass": "Welterweight Bout",
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Jorge Masvidal",
+        "db": "Jorge Masvidal"
+      },
+      "b": {
+        "feed": "Mike Perry",
+        "db": "Mike Perry"
+      },
+      "model": {
+        "pA": 0.5278,
+        "pB": 0.4722
+      },
+      "market": {
+        "nBooks": 3,
+        "priceA": 154,
+        "priceB": -185,
+        "impliedA": 0.3789,
+        "impliedB": 0.6211,
+        "totals": null
+      },
+      "edgeA": 0.1489
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "UFC 337",
+      "commenceTime": "2027-02-21T05:00:00Z",
+      "fightId": "nassourdine imavov|sean strickland",
+      "cardSection": "Main Card",
+      "weightClass": "Middleweight Title Bout",
+      "titleBout": true,
+      "rounds": 5,
+      "a": {
+        "feed": "Sean Strickland",
+        "db": "Sean Strickland"
+      },
+      "b": {
+        "feed": "Nassourdine Imavov",
+        "db": "Nassourdine Imavov"
+      },
+      "model": {
+        "pA": 0.4072,
+        "pB": 0.5928
+      },
+      "market": {
+        "nBooks": 3,
+        "priceA": -125,
+        "priceB": 105,
+        "impliedA": 0.5325,
+        "impliedB": 0.4675,
+        "totals": null
+      },
+      "edgeA": -0.1253
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2027-04-25T02:00:00Z",
+      "fightId": "carlos prates|islam makhachev",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Islam Makhachev",
+        "db": "Islam Makhachev"
+      },
+      "b": {
+        "feed": "Carlos Prates",
+        "db": "Carlos Prates"
+      },
+      "model": {
+        "pA": 0.6469,
+        "pB": 0.3531
+      },
+      "market": {
+        "nBooks": 1,
+        "priceA": -225,
+        "priceB": 189,
+        "impliedA": 0.6668,
+        "impliedB": 0.3332,
+        "totals": null
+      },
+      "edgeA": -0.0199
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2027-04-25T02:00:00Z",
+      "fightId": "islam makhachev|michael morales",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Islam Makhachev",
+        "db": "Islam Makhachev"
+      },
+      "b": {
+        "feed": "Michael Morales",
+        "db": "Michael Morales"
+      },
+      "model": {
+        "pA": 0.5336,
+        "pB": 0.4664
+      },
+      "market": {
+        "nBooks": 1,
+        "priceA": -200,
+        "priceB": 174,
+        "impliedA": 0.6462,
+        "impliedB": 0.3538,
+        "totals": null
+      },
+      "edgeA": -0.1126
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2027-06-27T00:00:00Z",
+      "fightId": "alex pereira|ciryl gane",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Ciryl Gane",
+        "db": "Ciryl Gane"
+      },
+      "b": {
+        "feed": "Alex Pereira",
+        "db": "Alex Pereira"
+      },
+      "model": {
+        "pA": 0.6271,
+        "pB": 0.3729
+      },
+      "market": {
+        "nBooks": 1,
+        "priceA": -220,
+        "priceB": 186,
+        "impliedA": 0.6629,
+        "impliedB": 0.3371,
+        "totals": null
+      },
+      "edgeA": -0.0358
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2027-06-27T00:00:00Z",
+      "fightId": "alex pereira|josh hokit",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Alex Pereira",
+        "db": "Alex Pereira"
+      },
+      "b": {
+        "feed": "Josh Hokit",
+        "db": "Josh Hokit"
+      },
+      "model": {
+        "pA": 0.5003,
+        "pB": 0.4997
+      },
+      "market": {
+        "nBooks": 1,
+        "priceA": -125,
+        "priceB": 105,
+        "impliedA": 0.5325,
+        "impliedB": 0.4675,
+        "totals": null
+      },
+      "edgeA": -0.0322
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2027-06-27T02:00:00Z",
+      "fightId": "alex volkanovski|jean silva",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Alex Volkanovski",
+        "db": null
+      },
+      "b": {
+        "feed": "Jean Silva",
+        "db": "Jean Silva"
+      },
+      "model": null,
+      "market": {
+        "nBooks": 1,
+        "priceA": -115,
+        "priceB": -105,
+        "impliedA": 0.5108,
+        "impliedB": 0.4892,
+        "totals": null
+      },
+      "edgeA": null
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2027-06-27T02:00:00Z",
+      "fightId": "petr yan|sean o malley",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Petr Yan",
+        "db": "Petr Yan"
+      },
+      "b": {
+        "feed": "Sean O'Malley",
+        "db": "Sean O'Malley"
+      },
+      "model": {
+        "pA": 0.5232,
+        "pB": 0.4768
+      },
+      "market": {
+        "nBooks": 1,
+        "priceA": -235,
+        "priceB": 195,
+        "impliedA": 0.6742,
+        "impliedB": 0.3258,
+        "totals": null
+      },
+      "edgeA": -0.151
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2027-07-02T02:00:00Z",
+      "fightId": "islam makhachev|kamaru usman",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Islam Makhachev",
+        "db": "Islam Makhachev"
+      },
+      "b": {
+        "feed": "Kamaru Usman",
+        "db": "Kamaru Usman"
+      },
+      "model": {
+        "pA": 0.7433,
+        "pB": 0.2567
+      },
+      "market": {
+        "nBooks": 1,
+        "priceA": -400,
+        "priceB": 330,
+        "impliedA": 0.7748,
+        "impliedB": 0.2252,
+        "totals": null
+      },
+      "edgeA": -0.0315
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2027-07-11T00:00:00Z",
+      "fightId": "conor mcgregor|paddy pimblett",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Paddy Pimblett",
+        "db": "Paddy Pimblett"
+      },
+      "b": {
+        "feed": "Conor McGregor",
+        "db": "Conor McGregor"
+      },
+      "model": {
+        "pA": 0.623,
+        "pB": 0.377
+      },
+      "market": {
+        "nBooks": 1,
+        "priceA": -160,
+        "priceB": 140,
+        "impliedA": 0.5963,
+        "impliedB": 0.4037,
+        "totals": null
+      },
+      "edgeA": 0.0267
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2027-07-25T02:00:00Z",
+      "fightId": "petr yan|song yadong",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Petr Yan",
+        "db": "Petr Yan"
+      },
+      "b": {
+        "feed": "Song Yadong",
+        "db": "Song Yadong"
+      },
+      "model": {
+        "pA": 0.5684,
+        "pB": 0.4316
+      },
+      "market": {
+        "nBooks": 1,
+        "priceA": -250,
+        "priceB": 207,
+        "impliedA": 0.6868,
+        "impliedB": 0.3132,
+        "totals": null
+      },
+      "edgeA": -0.1184
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2027-08-01T02:00:00Z",
+      "fightId": "carlos ulberg|magomed ankalaev",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Magomed Ankalaev",
+        "db": "Magomed Ankalaev"
+      },
+      "b": {
+        "feed": "Carlos Ulberg",
+        "db": "Carlos Ulberg"
+      },
+      "model": {
+        "pA": 0.4637,
+        "pB": 0.5363
+      },
+      "market": {
+        "nBooks": 1,
+        "priceA": -180,
+        "priceB": 157,
+        "impliedA": 0.6229,
+        "impliedB": 0.3771,
+        "totals": null
+      },
+      "edgeA": -0.1592
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2027-08-01T02:00:00Z",
+      "fightId": "jiri prochazka|magomed ankalaev",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Magomed Ankalaev",
+        "db": "Magomed Ankalaev"
+      },
+      "b": {
+        "feed": "Jiri Prochazka",
+        "db": "Jiří Procházka"
+      },
+      "model": {
+        "pA": 0.6452,
+        "pB": 0.3548
+      },
+      "market": {
+        "nBooks": 1,
+        "priceA": -200,
+        "priceB": 174,
+        "impliedA": 0.6462,
+        "impliedB": 0.3538,
+        "totals": null
+      },
+      "edgeA": -0.001
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2027-08-01T02:00:00Z",
+      "fightId": "kayla harrison|valentina shevchenko",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Kayla Harrison",
+        "db": "Kayla Harrison"
+      },
+      "b": {
+        "feed": "Valentina Shevchenko",
+        "db": "Valentina Shevchenko"
+      },
+      "model": {
+        "pA": 0.5402,
+        "pB": 0.4598
+      },
+      "market": {
+        "nBooks": 1,
+        "priceA": -200,
+        "priceB": 170,
+        "impliedA": 0.6429,
+        "impliedB": 0.3571,
+        "totals": null
+      },
+      "edgeA": -0.1027
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2027-10-25T02:00:00Z",
+      "fightId": "alex volkanovski|justin gaethje",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Justin Gaethje",
+        "db": "Justin Gaethje"
+      },
+      "b": {
+        "feed": "Alex Volkanovski",
+        "db": null
+      },
+      "model": null,
+      "market": {
+        "nBooks": 1,
+        "priceA": -180,
+        "priceB": 157,
+        "impliedA": 0.6229,
+        "impliedB": 0.3771,
+        "totals": null
+      },
+      "edgeA": null
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2027-12-02T03:00:00Z",
+      "fightId": "alexander volkov|ciryl gane",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Ciryl Gane",
+        "db": "Ciryl Gane"
+      },
+      "b": {
+        "feed": "Alexander Volkov",
+        "db": "Alexander Volkov"
+      },
+      "model": {
+        "pA": 0.6026,
+        "pB": 0.3974
+      },
+      "market": {
+        "nBooks": 1,
+        "priceA": -150,
+        "priceB": 130,
+        "impliedA": 0.5798,
+        "impliedB": 0.4202,
+        "totals": null
+      },
+      "edgeA": 0.0228
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2027-12-02T03:00:00Z",
+      "fightId": "ciryl gane|tom aspinall",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Tom Aspinall",
+        "db": "Tom Aspinall"
+      },
+      "b": {
+        "feed": "Ciryl Gane",
+        "db": "Ciryl Gane"
+      },
+      "model": {
+        "pA": 0.6459,
+        "pB": 0.3541
+      },
+      "market": {
+        "nBooks": 1,
+        "priceA": -125,
+        "priceB": 105,
+        "impliedA": 0.5325,
+        "impliedB": 0.4675,
+        "totals": null
+      },
+      "edgeA": 0.1134
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2027-12-02T03:00:00Z",
+      "fightId": "joselyne edwards|kayla harrison",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Kayla Harrison",
+        "db": "Kayla Harrison"
+      },
+      "b": {
+        "feed": "Joselyne Edwards",
+        "db": "Joselyne Edwards"
+      },
+      "model": {
+        "pA": 0.6162,
+        "pB": 0.3838
+      },
+      "market": {
+        "nBooks": 1,
+        "priceA": -600,
+        "priceB": 450,
+        "impliedA": 0.825,
+        "impliedB": 0.175,
+        "totals": null
+      },
+      "edgeA": -0.2088
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2028-06-02T02:00:00Z",
+      "fightId": "diego lopes|justin gaethje",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Justin Gaethje",
+        "db": "Justin Gaethje"
+      },
+      "b": {
+        "feed": "Diego Lopes",
+        "db": "Diego Lopes"
+      },
+      "model": {
+        "pA": 0.3832,
+        "pB": 0.6168
+      },
+      "market": {
+        "nBooks": 1,
+        "priceA": -120,
+        "priceB": 100,
+        "impliedA": 0.5217,
+        "impliedB": 0.4783,
+        "totals": null
+      },
+      "edgeA": -0.1385
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
+      "event": "MMA",
+      "commenceTime": "2028-06-02T02:00:00Z",
+      "fightId": "diego lopes|max holloway",
+      "cardSection": null,
+      "weightClass": null,
+      "titleBout": false,
+      "rounds": 3,
+      "a": {
+        "feed": "Max Holloway",
+        "db": "Max Holloway"
+      },
+      "b": {
+        "feed": "Diego Lopes",
+        "db": "Diego Lopes"
+      },
+      "model": {
+        "pA": 0.3927,
+        "pB": 0.6073
+      },
+      "market": {
+        "nBooks": 1,
+        "priceA": -140,
+        "priceB": 120,
+        "impliedA": 0.562,
+        "impliedB": 0.438,
+        "totals": null
+      },
+      "edgeA": -0.1693
+    },
+    {
+      "capturedAt": "2026-12-19T16:25:34.482Z",
       "event": "MMA",
       "commenceTime": "2028-07-30T04:00:00Z",
       "fightId": "arman tsarukyan|justin gaethje",
