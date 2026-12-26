@@ -1,33 +1,33 @@
 {
   "slug": "ufc-fight-night-january-16-2027",
-  "generatedAt": "2026-12-25T18:30:13.193Z",
+  "generatedAt": "2026-12-26T03:33:17.471Z",
   "slugs": [
     "yair-rodriguez",
     "steve-garcia",
     "daniel-rodriguez",
     "roberto-soldic",
-    "geoff-neal",
-    "chris-curtis",
     "chidi-njokuani",
     "ignacio-bahamondes",
-    "ryan-spann",
-    "louie-sutherland",
-    "kennedy-nzechukwu",
-    "elisha-ellison",
-    "gilbert-urbina",
-    "robert-valentin",
-    "alden-coria",
-    "michael-aljarouj",
+    "geoff-neal",
+    "chris-curtis",
     "diego-ferreira",
     "marquel-mederos",
     "magomed-zaynukov",
     "piero-guaylupo",
-    "john-garza",
-    "toshiomi-kazama",
     "steven-asplund",
     "gokhan-saricam",
+    "gilbert-urbina",
+    "robert-valentin",
+    "ryan-spann",
+    "louie-sutherland",
+    "alden-coria",
+    "michael-aljarouj",
+    "kennedy-nzechukwu",
+    "elisha-ellison",
     "sam-hughes",
-    "karolina-kowalkiewicz"
+    "karolina-kowalkiewicz",
+    "john-garza",
+    "toshiomi-kazama"
   ],
   "bouts": [
     {
@@ -89,34 +89,6 @@
       }
     },
     {
-      "id": "espn-geoff-neal-vs-chris-curtis",
-      "f1": "Geoff Neal",
-      "f2": "Chris Curtis",
-      "ps1": "geoff-neal",
-      "ps2": "chris-curtis",
-      "wPts": {
-        "f1": 10,
-        "f2": 10
-      },
-      "mPts": {
-        "f1": {
-          "KO/TKO": 4,
-          "Submission": 7,
-          "Decision": 4
-        },
-        "f2": {
-          "KO/TKO": 4,
-          "Submission": 7,
-          "Decision": 4
-        }
-      },
-      "rPts": {
-        "1": 4,
-        "2": 5,
-        "3": 6
-      }
-    },
-    {
       "id": "espn-chidi-njokuani-vs-ignacio-bahamondes",
       "f1": "Chidi Njokuani",
       "f2": "Ignacio Bahamondes",
@@ -145,95 +117,11 @@
       }
     },
     {
-      "id": "espn-ryan-spann-vs-louie-sutherland",
-      "f1": "Ryan Spann",
-      "f2": "Louie Sutherland",
-      "ps1": "ryan-spann",
-      "ps2": "louie-sutherland",
-      "wPts": {
-        "f1": 10,
-        "f2": 10
-      },
-      "mPts": {
-        "f1": {
-          "KO/TKO": 5,
-          "Submission": 3,
-          "Decision": 6
-        },
-        "f2": {
-          "KO/TKO": 2,
-          "Submission": 7,
-          "Decision": 6
-        }
-      },
-      "rPts": {
-        "1": 4,
-        "2": 5,
-        "3": 6
-      }
-    },
-    {
-      "id": "espn-kennedy-nzechukwu-vs-elisha-ellison",
-      "f1": "Kennedy Nzechukwu",
-      "f2": "Elisha Ellison",
-      "ps1": "kennedy-nzechukwu",
-      "ps2": "elisha-ellison",
-      "wPts": {
-        "f1": 10,
-        "f2": 10
-      },
-      "mPts": {
-        "f1": {
-          "KO/TKO": 2,
-          "Submission": 6,
-          "Decision": 7
-        },
-        "f2": {
-          "KO/TKO": 2,
-          "Submission": 6,
-          "Decision": 7
-        }
-      },
-      "rPts": {
-        "1": 4,
-        "2": 5,
-        "3": 6
-      }
-    },
-    {
-      "id": "espn-gilbert-urbina-vs-robert-valentin",
-      "f1": "Gilbert Urbina",
-      "f2": "Robert Valentin",
-      "ps1": "gilbert-urbina",
-      "ps2": "robert-valentin",
-      "wPts": {
-        "f1": 10,
-        "f2": 10
-      },
-      "mPts": {
-        "f1": {
-          "KO/TKO": 3,
-          "Submission": 6,
-          "Decision": 5
-        },
-        "f2": {
-          "KO/TKO": 5,
-          "Submission": 4,
-          "Decision": 7
-        }
-      },
-      "rPts": {
-        "1": 4,
-        "2": 5,
-        "3": 6
-      }
-    },
-    {
-      "id": "espn-alden-coria-vs-michael-aljarouj",
-      "f1": "Alden Coria",
-      "f2": "Michael Aljarouj",
-      "ps1": "alden-coria",
-      "ps2": "michael-aljarouj",
+      "id": "espn-geoff-neal-vs-chris-curtis",
+      "f1": "Geoff Neal",
+      "f2": "Chris Curtis",
+      "ps1": "geoff-neal",
+      "ps2": "chris-curtis",
       "wPts": {
         "f1": 10,
         "f2": 10
@@ -241,13 +129,13 @@
       "mPts": {
         "f1": {
           "KO/TKO": 4,
-          "Submission": 6,
-          "Decision": 5
+          "Submission": 7,
+          "Decision": 4
         },
         "f2": {
-          "KO/TKO": 3,
-          "Submission": 6,
-          "Decision": 5
+          "KO/TKO": 4,
+          "Submission": 7,
+          "Decision": 4
         }
       },
       "rPts": {
@@ -313,34 +201,6 @@
       }
     },
     {
-      "id": "espn-john-garza-vs-toshiomi-kazama",
-      "f1": "John Garza",
-      "f2": "Toshiomi Kazama",
-      "ps1": "john-garza",
-      "ps2": "toshiomi-kazama",
-      "wPts": {
-        "f1": 10,
-        "f2": 10
-      },
-      "mPts": {
-        "f1": {
-          "KO/TKO": 2,
-          "Submission": 7,
-          "Decision": 6
-        },
-        "f2": {
-          "KO/TKO": 6,
-          "Submission": 5,
-          "Decision": 5
-        }
-      },
-      "rPts": {
-        "1": 4,
-        "2": 5,
-        "3": 6
-      }
-    },
-    {
       "id": "espn-steven-asplund-vs-gokhan-saricam",
       "f1": "Steven Asplund",
       "f2": "Gokhan Saricam",
@@ -369,6 +229,118 @@
       }
     },
     {
+      "id": "espn-gilbert-urbina-vs-robert-valentin",
+      "f1": "Gilbert Urbina",
+      "f2": "Robert Valentin",
+      "ps1": "gilbert-urbina",
+      "ps2": "robert-valentin",
+      "wPts": {
+        "f1": 10,
+        "f2": 10
+      },
+      "mPts": {
+        "f1": {
+          "KO/TKO": 3,
+          "Submission": 6,
+          "Decision": 5
+        },
+        "f2": {
+          "KO/TKO": 5,
+          "Submission": 4,
+          "Decision": 7
+        }
+      },
+      "rPts": {
+        "1": 4,
+        "2": 5,
+        "3": 6
+      }
+    },
+    {
+      "id": "espn-ryan-spann-vs-louie-sutherland",
+      "f1": "Ryan Spann",
+      "f2": "Louie Sutherland",
+      "ps1": "ryan-spann",
+      "ps2": "louie-sutherland",
+      "wPts": {
+        "f1": 10,
+        "f2": 10
+      },
+      "mPts": {
+        "f1": {
+          "KO/TKO": 5,
+          "Submission": 3,
+          "Decision": 6
+        },
+        "f2": {
+          "KO/TKO": 2,
+          "Submission": 7,
+          "Decision": 6
+        }
+      },
+      "rPts": {
+        "1": 4,
+        "2": 5,
+        "3": 6
+      }
+    },
+    {
+      "id": "espn-alden-coria-vs-michael-aljarouj",
+      "f1": "Alden Coria",
+      "f2": "Michael Aljarouj",
+      "ps1": "alden-coria",
+      "ps2": "michael-aljarouj",
+      "wPts": {
+        "f1": 10,
+        "f2": 10
+      },
+      "mPts": {
+        "f1": {
+          "KO/TKO": 4,
+          "Submission": 6,
+          "Decision": 5
+        },
+        "f2": {
+          "KO/TKO": 3,
+          "Submission": 6,
+          "Decision": 5
+        }
+      },
+      "rPts": {
+        "1": 4,
+        "2": 5,
+        "3": 6
+      }
+    },
+    {
+      "id": "espn-kennedy-nzechukwu-vs-elisha-ellison",
+      "f1": "Kennedy Nzechukwu",
+      "f2": "Elisha Ellison",
+      "ps1": "kennedy-nzechukwu",
+      "ps2": "elisha-ellison",
+      "wPts": {
+        "f1": 10,
+        "f2": 10
+      },
+      "mPts": {
+        "f1": {
+          "KO/TKO": 2,
+          "Submission": 6,
+          "Decision": 7
+        },
+        "f2": {
+          "KO/TKO": 2,
+          "Submission": 6,
+          "Decision": 7
+        }
+      },
+      "rPts": {
+        "1": 4,
+        "2": 5,
+        "3": 6
+      }
+    },
+    {
       "id": "espn-sam-hughes-vs-karolina-kowalkiewicz",
       "f1": "Sam Hughes",
       "f2": "Karolina Kowalkiewicz",
@@ -388,6 +360,34 @@
           "KO/TKO": 7,
           "Submission": 7,
           "Decision": 2
+        }
+      },
+      "rPts": {
+        "1": 4,
+        "2": 5,
+        "3": 6
+      }
+    },
+    {
+      "id": "espn-john-garza-vs-toshiomi-kazama",
+      "f1": "John Garza",
+      "f2": "Toshiomi Kazama",
+      "ps1": "john-garza",
+      "ps2": "toshiomi-kazama",
+      "wPts": {
+        "f1": 10,
+        "f2": 10
+      },
+      "mPts": {
+        "f1": {
+          "KO/TKO": 2,
+          "Submission": 7,
+          "Decision": 6
+        },
+        "f2": {
+          "KO/TKO": 6,
+          "Submission": 5,
+          "Decision": 5
         }
       },
       "rPts": {
