@@ -1,6 +1,6 @@
 {
   "slug": "ufc-fight-night-january-16-2027",
-  "generatedAt": "2026-12-26T17:16:15.794Z",
+  "generatedAt": "2026-12-27T03:02:13.718Z",
   "slugs": [
     "yair-rodriguez",
     "steve-garcia",
@@ -27,7 +27,9 @@
     "sam-hughes",
     "karolina-kowalkiewicz",
     "john-garza",
-    "toshiomi-kazama"
+    "toshiomi-kazama",
+    "douglas-da-lapa",
+    "jackson-mcvey"
   ],
   "bouts": [
     {
@@ -37,8 +39,8 @@
       "ps1": "yair-rodriguez",
       "ps2": "steve-garcia",
       "wPts": {
-        "f1": 10.933153763166555,
-        "f2": 9.239300397402365
+        "f1": 10.812402591429205,
+        "f2": 9.321501197183657
       },
       "mPts": {
         "f1": {
@@ -388,6 +390,34 @@
           "KO/TKO": 6,
           "Submission": 5,
           "Decision": 5
+        }
+      },
+      "rPts": {
+        "1": 4,
+        "2": 5,
+        "3": 6
+      }
+    },
+    {
+      "id": "espn-douglas-da-lapa-vs-jackson-mcvey",
+      "f1": "Douglas da Lapa",
+      "f2": "Jackson McVey",
+      "ps1": "douglas-da-lapa",
+      "ps2": "jackson-mcvey",
+      "wPts": {
+        "f1": 10,
+        "f2": 10
+      },
+      "mPts": {
+        "f1": {
+          "KO/TKO": 3,
+          "Submission": 6,
+          "Decision": 6
+        },
+        "f2": {
+          "KO/TKO": 4,
+          "Submission": 4,
+          "Decision": 7
         }
       },
       "rPts": {
