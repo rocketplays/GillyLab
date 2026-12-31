@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T18:55:48.770Z",
+  "generatedAt": "2026-12-31T03:57:44.483Z",
   "recencyDays": 30,
   "fighters": {
     "yair rodriguez": {
@@ -170,19 +170,6 @@
         }
       ]
     },
-    "marquel mederos": {
-      "name": "MarQuel Mederos",
-      "hasInjuryNews": false,
-      "items": [
-        {
-          "title": "MMA Junkie Radio #3726: Fury-Joshua and UFC 335 previews, guest MarQuel Mederos - Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWHc2Y1lGSzdRM2VUUDkyS0pERXVvcVk4SDRKTU9sMHBleEc1N0VId0FRdDEtRXE5czZNajEtMnU3c0dLMTh3QXJvbW1SS3dwSGtoVXhTeVlINUx1YXc3bmp1MXNYYkxEMEV3RUVqbkFFTlJhTTk5Y2tLOVg0ektocWZ4bDZqZw?oc=5",
-          "source": "Yahoo Sports",
-          "date": "2026-12-10",
-          "injury": false
-        }
-      ]
-    },
     "magomed zaynukov": {
       "name": "Magomed Zaynukov",
       "hasInjuryNews": true,
@@ -201,6 +188,13 @@
       "hasInjuryNews": true,
       "items": [
         {
+          "title": "Gilbert Urbina withdraws from Robert Valentin bout at UFC Dallas - Sherdog",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdHpmWmNWMzFITmhNZUc4ZnlvTGhlUHluY0h0M3NxaGNBc25BRXJ6LVNyMGFkWVZzQll0U1hzQnltRTBsdVdxT2RRZDRtNExkYXpRUEZTWWQ5VWNobndxZ1d3V0RFb0VYQlZQUUtTOEp5SUVwakJPcHcwRHdLZ09aeTNFZzR6aEh2UVB3S042UlR0MUY4ckJlSGpqZzVUTkpqbDNSOGp2V03SAa4BQVVfeXFMTkpGSERDbTY4LTUyOExyUjFHZUlSWVZjak8zMHRETVhHaEViaFBJZms2SUVGRGhaYkgyTnZUaTVSX2cxUHdCbTdidm13OGpFMkRHb0hqVU5DYjJROGFUdWVtRVd3b0EzbnhiYjZxdmtOMXE1OFZRV1pvR0Rlb0xmS3NwTzNhQzRxRk9nUzFDR3JZclZMOHBQSXRwME1MYWl1WVpPcnhxRzZua2Y3cWln?oc=5",
+          "source": "Sherdog",
+          "date": "2026-12-28",
+          "injury": true
+        },
+        {
           "title": "‘Freak accident’ claims first UFC pullout of 2027, torpedoes Middleweight scrap in Dallas - MMA Mania",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSm5GeGhrOTNJLUtqY041Q045QzhybGFRWTA2cm1GWVduQ0Q3SU1Gc0xGSmNmWlU2QUNsbFVMaE5NYkdtWTFHU3BuZFd4ZlNoM2VQLXNxNU8yUHFXeVJNMHBiUmdpUU11Z252Y0o0bFEzcHhYanFjX1VZb2JxZDBFLXVvbHZpcVpDQlpQQzVaSW9PaWRmdGxad19DMzM5VjNXcU11VWYtR0oyYU0wUXlTVkx5ZFYxLVc5by1hTlN3ZWN6eWx4ZzBkUkl3?oc=5",
           "source": "MMA Mania",
@@ -215,17 +209,17 @@
           "injury": false
         },
         {
-          "title": "Gilbert Urbina withdraws from Robert Valentin bout at UFC Dallas - Sherdog",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdHpmWmNWMzFITmhNZUc4ZnlvTGhlUHluY0h0M3NxaGNBc25BRXJ6LVNyMGFkWVZzQll0U1hzQnltRTBsdVdxT2RRZDRtNExkYXpRUEZTWWQ5VWNobndxZ1d3V0RFb0VYQlZQUUtTOEp5SUVwakJPcHcwRHdLZ09aeTNFZzR6aEh2UVB3S042UlR0MUY4ckJlSGpqZzVUTkpqbDNSOGp2V03SAa4BQVVfeXFMTkpGSERDbTY4LTUyOExyUjFHZUlSWVZjak8zMHRETVhHaEViaFBJZms2SUVGRGhaYkgyTnZUaTVSX2cxUHdCbTdidm13OGpFMkRHb0hqVU5DYjJROGFUdWVtRVd3b0EzbnhiYjZxdmtOMXE1OFZRV1pvR0Rlb0xmS3NwTzNhQzRxRk9nUzFDR3JZclZMOHBQSXRwME1MYWl1WVpPcnhxRzZua2Y3cWln?oc=5",
-          "source": "Sherdog",
-          "date": "2026-12-28",
-          "injury": true
-        },
-        {
           "title": "Injury Pulls Fighter From Year-Opening UFC Dallas Card - Sports Illustrated",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPenhNYnVnU25fVzhyN2V1SS1pZWZGWEpOQkgybm5pMndqdHBSQmpGV24yY2tBV0ZWbzVZZ2xEcmpXeUxaSDZ0SDBreGozXzdrUGZaNjF3bzlRSmFmZExuWEZTR2dpcHU1bGo2cTVsTGZWTUs1ZGNjZS05b1lacjBkZ21IQjlwSzVEaVNOdjVORXZSVGNGZm5r?oc=5",
           "source": "Sports Illustrated",
           "date": "2026-12-26",
+          "injury": false
+        },
+        {
+          "title": "Andre Petroski Replaces Gilbert Urbina Against Robert Valentin At UFC Dallas - MiddleEasy",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOR2NjNl9wM21PdVJUNmJpbnpoQzdvallNbGY3enc3LUh2OXcxeDBrYkROSHg3b3ZpelN1cmJZMUtVZzE5cFJVVTdrX0pHeFAxM3lxMHVLX2hfdmFxNDBZREs4cGNTcEczbnVzRHVUTWZ2QU15UTZqazNlWmM0UGZEZkY0d1IyMm9Db1A2NHpBdw?oc=5",
+          "source": "MiddleEasy",
+          "date": "2026-12-31",
           "injury": false
         },
         {
@@ -242,11 +236,25 @@
       "hasInjuryNews": true,
       "items": [
         {
+          "title": "UFC Dallas vacancy filled by Andre Petroski - MMA Junkie",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTVlUaHhZR1JVT090UGVMaGZDYVFZMlk3bW9ZdzZ3YjlPRmxMM3NyTkN6NjJyYWFIVXhfcHZXVzJ1UW5kY2pnTmptdWE0Q1h5RUtNeXlBQzl5cUVKUlprQWhKSmViTTNyYzFOT0szZHlsVDFBSTBmWDM5bE11LUdraXZEclBpRGJabjZwMzdLVE5NNlJQYU1CQ1VWcFMxMFYySUJEb3FiTE5BTS1SOWs4aE05TVBzbnVsOGpIbW9pWC1oWnRUc0MxTg?oc=5",
+          "source": "MMA Junkie",
+          "date": "2026-12-31",
+          "injury": false
+        },
+        {
           "title": "Gilbert Urbina withdraws from Robert Valentin bout at UFC Dallas - Sherdog",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdHpmWmNWMzFITmhNZUc4ZnlvTGhlUHluY0h0M3NxaGNBc25BRXJ6LVNyMGFkWVZzQll0U1hzQnltRTBsdVdxT2RRZDRtNExkYXpRUEZTWWQ5VWNobndxZ1d3V0RFb0VYQlZQUUtTOEp5SUVwakJPcHcwRHdLZ09aeTNFZzR6aEh2UVB3S042UlR0MUY4ckJlSGpqZzVUTkpqbDNSOGp2V03SAa4BQVVfeXFMTkpGSERDbTY4LTUyOExyUjFHZUlSWVZjak8zMHRETVhHaEViaFBJZms2SUVGRGhaYkgyTnZUaTVSX2cxUHdCbTdidm13OGpFMkRHb0hqVU5DYjJROGFUdWVtRVd3b0EzbnhiYjZxdmtOMXE1OFZRV1pvR0Rlb0xmS3NwTzNhQzRxRk9nUzFDR3JZclZMOHBQSXRwME1MYWl1WVpPcnhxRzZua2Y3cWln?oc=5",
           "source": "Sherdog",
           "date": "2026-12-28",
           "injury": true
+        },
+        {
+          "title": "Injury Pulls Fighter From Year-Opening UFC Dallas Card - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRHo0ZThfMDB2QlBWT3N3NVdORVhYQXRlN25XaWVOS0tfZGg1RTdtd3FwX2NJbXB6clJvZEpSYjZPdU8yOVBJU2loR2N4NC1QeVp6OHV3cXU4bVlRSjVZY3FQUmJfMktaTVFSR3YtcTkzWk5haDQ2ZmM3U0NGd0FmYkhkODQ0SkhPd1Y3LVhB?oc=5",
+          "source": "Yahoo Sports",
+          "date": "2026-12-26",
+          "injury": false
         },
         {
           "title": "‘Freak accident’ claims first UFC pullout of 2027, torpedoes Middleweight scrap in Dallas - Yahoo Sports",
@@ -263,10 +271,10 @@
           "injury": false
         },
         {
-          "title": "Injury Pulls Fighter From Year-Opening UFC Dallas Card - Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRHo0ZThfMDB2QlBWT3N3NVdORVhYQXRlN25XaWVOS0tfZGg1RTdtd3FwX2NJbXB6clJvZEpSYjZPdU8yOVBJU2loR2N4NC1QeVp6OHV3cXU4bVlRSjVZY3FQUmJfMktaTVFSR3YtcTkzWk5haDQ2ZmM3U0NGd0FmYkhkODQ0SkhPd1Y3LVhB?oc=5",
-          "source": "Yahoo Sports",
-          "date": "2026-12-26",
+          "title": "Andre Petroski Replaces Gilbert Urbina Against Robert Valentin At UFC Dallas - MiddleEasy",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOR2NjNl9wM21PdVJUNmJpbnpoQzdvallNbGY3enc3LUh2OXcxeDBrYkROSHg3b3ZpelN1cmJZMUtVZzE5cFJVVTdrX0pHeFAxM3lxMHVLX2hfdmFxNDBZREs4cGNTcEczbnVzRHVUTWZ2QU15UTZqazNlWmM0UGZEZkY0d1IyMm9Db1A2NHpBdw?oc=5",
+          "source": "MiddleEasy",
+          "date": "2026-12-31",
           "injury": false
         }
       ]
@@ -276,10 +284,10 @@
       "hasInjuryNews": false,
       "items": [
         {
-          "title": "MMA Junkie Radio #3727: UFC 335 fallout, UFC Dallas guest John Garza - Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaVRjaXFURFRLSW1Bb3NQY0JlZERpbUlhQTJGeDhjdlRHMnhvYXVQd1FjQUNmTk52YkVyVWo4N3ZxUF9jR0FzYlhJWm90YldFc0VkWkZGak11d1QtcmF5UW13NnNfZ1NDb2diem9ObWV4cFRXZ3NVb0E3bTJ1OXRmQWFlWm8?oc=5",
-          "source": "Yahoo Sports",
-          "date": "2026-12-14",
+          "title": "MMA Junkie Radio #3727: UFC 335 fallout, UFC Dallas guest John Garza - MMA Junkie",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcUo4RlBxNWNXQXltcjI4TkN1di1BRVhUQktOYktVaktLckNqem91aWVPTGYwcTlwN2ZCWmhPUXFuSElwUnNHYUhIaFhYRWpheWVSTlVOay1aeXZOaGtmdzZSWVNUWk1JUGJQTVFhZGpwTHU4ZVdKOF9KNXJMeVkwTnhTWGs1RVdXVTVKc04waUZxYlJxcjJxSWhPVGlrXzAxSTFhVzJJSmdZMVEyWnN5UW5XcjNCakdCeTJRb2w0R3dFOTJMMTBtaE9qdUlpWldRRjh1aTJudDNqcVE?oc=5",
+          "source": "MMA Junkie",
+          "date": "2026-12-15",
           "injury": false
         }
       ]
@@ -289,23 +297,9 @@
       "hasInjuryNews": false,
       "items": [
         {
-          "title": "Coach breaks down how Michael Morales can cause problems for Carlos Prates at UFC 336 - MMA Junkie",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZGU2RXN5MEpoREFlVTZ2RVNSTGw0NmhEakJKT2QzS0p1eEJIRGoyclJYS3hSeVNsUW9tTnJSYjQ4bDNaZFJsc1BLTjl2TVZXSXlSSFp2MlFBbW9RcFZUZXBSYW1panhhRmZUcEFDS1R0eGJBZmNqaDMzNW9jN2RiUzd1VzN5VXFld0NjUDIzNXdYOEN2MW0ycU05QnBZQ0xkOHd6M3ZTQzNmU1ZUbnoyNWZMSXFMTFM5WEFJOThzbDYxT0htbjhMNA?oc=5",
-          "source": "MMA Junkie",
-          "date": "2026-12-30",
-          "injury": false
-        },
-        {
           "title": "Top 15 heavyweights plus 2 more fights added to Sean Brady vs. Gabriel Bonfim card - MMA Fighting",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOHNQaHh5VFBlQjZ4ZHoxZjZjaHFaZDg4Z1I4dmVtZTNGM3g4cUZKM1VwTk9KVWhiYW5rZnV0V0NQQmt4YUJKbUlSdlh0NGhtdmdMTENXbW9QeXpVaUlhZ1dPUkdHRHVCUGdNZjN3SzlLdjNXb1dGeXlDV2RXZktTWnM4M09vT2FPcFZHQWdSQjFaeHpLZjk4aFVERUJUbE1LMXgtOWR0ZENQdHVYV0EzdnBjMTdjYzF5aEh1cA?oc=5",
           "source": "MMA Fighting",
-          "date": "2026-12-27",
-          "injury": false
-        },
-        {
-          "title": "UFC Vegas 125 officially adds three fights to Las Vegas card - MMA Junkie",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTWFkd3VKRmM1Q2pxX3Rtd2cxSXpsZ0h5U3RsbHdja2xsQlk4cVQtTTgxRTkzTTVWRV9KRi03bkF2RWJMb1c4bmxMejV4MmtBRVRvVloxcEV5YXNaYlk5UVFaNkIySGxYYnVFOTR5Y0toM1JSS0FXV2ZhMDZYNU85ZlFRbWVaeFBQeDc1SkxwVTA3eDdyVGJHT09ydmtIcVlQU1k1RHBVdXZJSDhxZXh5dVYzX1FoNDZKeUdjZnA3STUtUGx1ZndYREZRdzdhRjRkaWtBZA?oc=5",
-          "source": "MMA Junkie",
           "date": "2026-12-27",
           "injury": false
         },
@@ -317,10 +311,10 @@
           "injury": false
         },
         {
-          "title": "UFC Fight Night 297: Sean Brady vs. Gabriel Bonfim odds, what to know - Yahoo",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBhVlduX2dRQU5jajNIS2RZQVc0MkFWSmtYeTZqLXJmbXdvZDM2OXpqRFFUc2F4UWhLV0lkZDljLXRzejYyR3NSRlI5SEh6UnhtZVE4Mm16d05DVUJsNXpEbFJJdmpCX3hVUVJUUWhCVWd4ZWVoZUkwS1RIVFU?oc=5",
-          "source": "Yahoo",
-          "date": "2026-12-04",
+          "title": "UFC Vegas 125 officially adds three fights to Las Vegas card - MMA Junkie",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOTWFkd3VKRmM1Q2pxX3Rtd2cxSXpsZ0h5U3RsbHdja2xsQlk4cVQtTTgxRTkzTTVWRV9KRi03bkF2RWJMb1c4bmxMejV4MmtBRVRvVloxcEV5YXNaYlk5UVFaNkIySGxYYnVFOTR5Y0toM1JSS0FXV2ZhMDZYNU85ZlFRbWVaeFBQeDc1SkxwVTA3eDdyVGJHT09ydmtIcVlQU1k1RHBVdXZJSDhxZXh5dVYzX1FoNDZKeUdjZnA3STUtUGx1ZndYREZRdzdhRjRkaWtBZA?oc=5",
+          "source": "MMA Junkie",
+          "date": "2026-12-27",
           "injury": false
         },
         {
@@ -328,6 +322,20 @@
           "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcmlQaUN0N2ZHUzNSdUtrLXRqVm94LTNDUy00eS1Ici0wcVp6Rjk1NWZCX3ZiZ0pCOVBEZmltSDZDS0VRS1V4Q0hpSzhKZGRtR0NJT1gxZDMzSEpFSTFjelhMTXE4aXdhalhoQXVTTVB2U3VYOHEtYk00RjhOTnhWaDEzWmd3dDFtTmEzcTk3bTNCWGpDWnVXREhlMVJ6SnJDUkxDRVpRM01YZlRERExHSUdEYTNVbmtEMkozUDdhVkEyN1BaeEsxX0E2OFZ2OVZ4?oc=5",
           "source": "MMA Junkie",
           "date": "2026-12-26",
+          "injury": false
+        },
+        {
+          "title": "UFC Fight Night 297: Sean Brady vs. Gabriel Bonfim odds, what to know - Yahoo",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBhVlduX2dRQU5jajNIS2RZQVc0MkFWSmtYeTZqLXJmbXdvZDM2OXpqRFFUc2F4UWhLV0lkZDljLXRzejYyR3NSRlI5SEh6UnhtZVE4Mm16d05DVUJsNXpEbFJJdmpCX3hVUVJUUWhCVWd4ZWVoZUkwS1RIVFU?oc=5",
+          "source": "Yahoo",
+          "date": "2026-12-04",
+          "injury": false
+        },
+        {
+          "title": "Sean Brady favors 'huge' Michael Morales over Carlos Prates at UFC 336 - MMA Junkie",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQaEREcVMwZkdHSUJOTlpiRmYxR09nNHRYRktmMDQxTk1BRDVWaG5VclZRRUpiQ2VGNFFYMGZiMF9IQkU2dVR1LVNZMHBxZUl3TmwzWU9jOWFleXRLMmFwVm1fVm1zOHhEWmwzTTQ4S0VPTVo2MmdseExmX2ZfT1Ezbm1mQ3d1RmRKbVQxT3R1UE5EcGxjTTdPa0hGbkVYSVZuVlU0V0pjRS1pNmh2cjVmU3lGUUhadkR6ZlJIc1poZV9fUTFaVGVlanl3OWt6cVpnWWNXckJFUVh3aUhNeTJ2eVZHTEdpRkF2ZDNSV0lLWkQxb0E?oc=5",
+          "source": "MMA Junkie",
+          "date": "2026-12-03",
           "injury": false
         }
       ]
@@ -377,6 +385,13 @@
       "hasInjuryNews": false,
       "items": [
         {
+          "title": "Sherdog’s 2026 Round of the Year - Sherdog",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWUN1TldPWjhRQWNNYWlEQUtYamhnMHQ1WHRxVnM0ZDJWYWlDekxQblU2azI4dVR3XzFxQkdkdXBhNExuWjU5Nzhlei1uQkE3YlRadGpEYUY3a25YaVBqRUZhZVJqY19aNTFoci1FT1dpVVVSYnhGMkxIWmxVbHJSa3R30gGHAUFVX3lxTE40a20wUkQ5V0Z5MTJQUTN0RFROOUEtRU1zYXlLeWJJZzR5dDdndDVQWHdCUUxoS04ySmVlTTgwVHNiVURwV1FtOXZNTUIybkZ2ckMyank3TVV6NHRwZFZES0FITkVLZFl2ZlktV19rN1o5cXJCdzhNX3B2UVg5Y3FwMkdkOHdKSQ?oc=5",
+          "source": "Sherdog",
+          "date": "2026-12-31",
+          "injury": false
+        },
+        {
           "title": "Curtis Blaydes to face Tyrell Fortune at UFC Vegas 125 on Jan. 23 - Sherdog",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMkpNLTktb0JGRWtJLTF0RnNiQWNBTTl0YlRWekVZcktxcnkzWmM4Tkw5eEluMFMzRC1ucnpFc2N4NVk5anQwUjJGXzRWRkxMN3YxNVpsTWh4bGlwZ0lzck9rVmd1TkVTMXdmeDJqdFJ3YURHdXdsdlhkSE5jdG5ycDhJNE8yVnFsQmJPSmlkVVI4VlRHYkpNWEx6U05nRUF1d0JNeWFFbkPSAa4BQVVfeXFMT0hnWkpBcjlFY1BHZTRzSlhQMlhMV3FuZ0R6c05PaVpTTE5CMnYyLUpOQU9NN29BelBfZG5tcXFnMW1SbmEyRHFUWmdvZ1hQeEVSWUphYjQ0cm1EVnRNalVEWF9fU3JlOG4zS2JpWnh3ano5VC1XYTRuYnJCZlZWZko2ZEozb09zX2pZcUpnU3NPODB5NXVkdTBNeDg0enQyb29VLTBtZklIcXZEYkxn?oc=5",
           "source": "Sherdog",
@@ -409,13 +424,6 @@
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ValppU3k1TGdxajFzQUtQcDFIUHJuam85a3pVSGs1U1lWNjZZNUlra2ZUcWxaMmRaUGRWUG5RRXdlTTI4MTdiYjZWWnFDOXhyZnhjbkFRdDNuRWhSQXIyZ3pEX2dnbFVzVEdFTXJSdXRZSEdwcmhNdlpXZw?oc=5",
           "source": "LowKickMMA.com",
           "date": "2026-12-26",
-          "injury": false
-        },
-        {
-          "title": "Curtis Blaydes Shares One-Word Reply After Fan Asks Why He’s Fighting ‘A Kuniev Victim’ - LowKickMMA.com",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQ3BRdW41azBPOVRtUGZoT2ktNVJ4NEh6ZkhNNEphdUU3SnczaHozQzhjREhqUlhUaDNYcW45b0dlekEydXpsQWFhVUVJNU1LY2dMUElYemVhSURiNkhOdVFYWTRsaE1WRkczeV9HZ2JPSG0xRm85OEVBRzMzcUROMQ?oc=5",
-          "source": "LowKickMMA.com",
-          "date": "2026-12-28",
           "injury": false
         }
       ]
@@ -473,23 +481,24 @@
       "hasInjuryNews": false,
       "items": [
         {
+          "title": "UFC featherweight Yadier Del Valle Speaks out on situation in Cuba - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOU0w2enZEUEZXT3RqLVpyWlk2dDFCaUI1bUEzUDRXUjFJQU05NnF6ZkNLZmQyZGNESTJGQktkRkZxUnQxZGRYUzV1UXo5S2swUjFjdlUtWnNYcERTNF9lWGplcEpyV1Y5U2hFcDVicVV0RDdST2xBU0V4S3cxbjg1Yl9WaHNUbkFfM3lZNDNzZW9vZVk?oc=5",
+          "source": "Yahoo Sports",
+          "date": "2026-12-31",
+          "injury": false
+        },
+        {
+          "title": "Yadier del Valle shares message for fellow Cuban athletes and celebrities - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTmNXb0x5R1BYY3IwdGVqWU1zRkhvMzhmYmtldS1ONy1jZjg3VjVwM3dtZ2JoQ3AweVpCY0VjbXYxSUdwbEhMSXlZemVuUC1TdjZpWXBicEloNTF4QkhpZGR2NmswaW9DWTdaenJfWXhCaUgtc1phT3owOXZpTVRaaElPYzZTdkxiRnJjNUloYw?oc=5",
+          "source": "Yahoo Sports",
+          "date": "2026-12-30",
+          "injury": false
+        },
+        {
           "title": "Report: James Krause, three ex-UFC fighters charged in fight-fixing case - Sherdog",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUl8zWXZvcFJ3QzQtczBtS3VxX29oNndlVGUwOXk5a1dTVERHVjlwamxUZlRJb2JUM1dZb09fdXNscXhqZ3l3TmxITVR5b3NqYnozOTJLZjBEUzhEQVdzSXNZY2RoRm9mR1RubzRwci1DRTI3dXI5YWFmZTlDMWF4ZWlHYkdLd3NHSS1DRUQ4WUctZjdYX1M4V0dSM1NIU05yZFd4SEZaQ2d3X094ZHfSAbMBQVVfeXFMUDdrSVBWTGxyeWxRX2NQOWg5ZVNPQldOenNRb21mcGhEc2xvMUZHR0VpdkVfQ1FzaGJwc2VGNUI4UGR4b0tpZ01mNEFYbXl4X1RKRzRLSXE2RV96T3hCLUZrS0ZOZXBjZVBIQzFCaEdLdjdFekpVZ19pY2E3dHpMN2NqX3I2SkpoZ1JYNE0zd01rYU85U0pSRkZMUEh4b3l6bTFkY1B5dlNQZUFncktKdTA4Tms?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUl8zWXZvcFJ3QzQtczBtS3VxX29oNndlVGUwOXk5a1dTVERHVjlwamxUZlRJb2JUM1dZb09fdXNscXhqZ3l3TmxITVR5b3NqYnozOTJLZjBEUzhEQVdzSXNZY2RoRm9mR1RubzRwci1DRTI3dXI5YWFmZTlDMWF4ZWlHYkdLd3NHSS1DRUQ4WUctZjdYX1M4V0dSM1NIU05yZFd4SEZaQ2d3X094ZHc?oc=5",
           "source": "Sherdog",
           "date": "2026-12-10",
-          "injury": false
-        }
-      ]
-    },
-    "ramon taveras": {
-      "name": "Ramon Taveras",
-      "hasInjuryNews": false,
-      "items": [
-        {
-          "title": "Ramon Taveras secures 1st-round TKO in just 29 seconds - ESPN",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ac0JGY0VydVVSdFBQRVFtNmpKOXdxaW9CQlF2UEtlYmVKTl93b2JNVlI4VVNoSFVhTFJLZThTQlk0Q2o2UmVnZUVidlk3VW9TVTFucnNZVkl4UQ?oc=5",
-          "source": "ESPN",
-          "date": "2026-12-24",
           "injury": false
         }
       ]
@@ -520,17 +529,17 @@
           "injury": false
         },
         {
-          "title": "Joshua Van vs Manel Kape | Full Fight Marathon - UFC.com",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1pV1p2SDZlZ1dqMXhhbC1Qd3V0WUNoZ3JYWWRYaTktbXI4cHBpRHZ1U1BXWWU5eXZXREVhUWdneGN0dDZWZG00?oc=5",
-          "source": "UFC.com",
-          "date": "2026-12-20",
-          "injury": false
-        },
-        {
           "title": "Move over, Christmas! UFC Flyweight champion Joshua Van gets his own day in Houston - MMA Mania",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRF9YUnZEeXdHbGtsMUEtdFV6V016YkdMbWlFXy0zODVVQzhOOFQ4cGpIdTNGSVV0T3dDUkExRl94STY2ZlJpNVQ4RE9PblhoS1Y4YkloRm1CamJ6anZGU2xQMlFVbDlLdVVTM3c2Z0dCNURiNm94SVhuRWw4NXNHek5DVnlJam40WTY5enlRZWQ4anE2LVVyelRqQmh0QU50SEw5WVpNS3RPcGc0eWxyanFjdjRnT1cwUTQxLWJ6RENJeGs?oc=5",
           "source": "MMA Mania",
           "date": "2026-12-06",
+          "injury": false
+        },
+        {
+          "title": "Joshua Van vs Manel Kape | Full Fight Marathon - UFC.com",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1pV1p2SDZlZ1dqMXhhbC1Qd3V0WUNoZ3JYWWRYaTktbXI4cHBpRHZ1U1BXWWU5eXZXREVhUWdneGN0dDZWZG00?oc=5",
+          "source": "UFC.com",
+          "date": "2026-12-20",
           "injury": false
         },
         {
@@ -602,23 +611,23 @@
           "injury": false
         },
         {
-          "title": "Michael Morales is destined for gold, but Carlos Prates vows it won't happen at UFC 336: \"Not the 30th of January\" - BJPenn.com",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZTREVDZJTVVMWlVvTUdkRWVLZGk1SFNGMkptcFp5eXZHYjdNWk45blJJaFhNWUZpa2ZWbElPcnZibDQ4V0plQ3JlZTJpT2h2OFlkaUphM3RWcGl6Ym9JQmtlZ1lMNGlvdnpHVXRGaDB0aHlKMzlwNHV4d0tYSTY5ODdlNDVRRzNiSlBUVXlQekFQM3NKM1kzZEdNOUtDbW9kVnJRb0pLVTJrN1dtQlNXby02aEZqM1FiWlJONHFBOVFyRFUyb2VUT0xtNW5IcHN1SHJjYWpLVVpkdw?oc=5",
-          "source": "BJPenn.com",
-          "date": "2026-12-27",
-          "injury": false
-        },
-        {
-          "title": "Joe Rogan wonders if Michael Morales will use his grappling against Carlos Prates: \"You don't see it very often\" - BJPenn.com",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPdjV5ekpCOHhSVmxLNTJzaUJQbnI1bUFGNjRPbzFValdtQ2pOWkxGYXVaTzVpeHB0eGx0YzFQWEE1RkZLSTNlZENWUEMwaUhGMElOSVJmaS1lZG1sekxpcGstTjEwQk4yQU1SZmo4YUYyTTBjUUo1NFpfNHc0WEFqOVN1TVhfd21fdmZ4dk1faVRERi1oLVRQYnFCT1daNGpDNjQ5dm4zMkF4cl9FNEw1TkdoZDJBQkNpQmZUaVdxbGRMcFdRaFZ1WDBaRUtOTDhXM2NnNUpIVDd6Ynpaa3c?oc=5",
-          "source": "BJPenn.com",
-          "date": "2026-12-27",
+          "title": "Carlos Prates Predicts Shavkat Rakhmonov Will Become UFC Champion Despite Brutal 2026 - LowKickMMA.com",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNThZcTd6RHVRSFZUeGxpV1JDbDNTUUJqMUJhVHdZalVXaW4taHc3MEp5em1lcEJjclk3T2N0T2FsR2FIRFc0b1VobEJjSVNkNW9DVkw0dUxmTldCbUJfaFBJWXROZEg1ampTdy1iZFMxeEtfQnQ3eTRzV3hLQk1odjd2eWtvYnlEalA3NG5mMlZ1cUlGbTVjMUpkSzJIUnl1Vkw5Q2d0MENZWVRtM0Z5N2NjWQ?oc=5",
+          "source": "LowKickMMA.com",
+          "date": "2026-12-30",
           "injury": false
         },
         {
           "title": "UFC's Joe Rogan Offers Passionate Pick for Carlos Prates-Michael Morales - Sports Illustrated",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZ002b3ZMRDVsS0JwWDlSMnRKOEF6V1h2M3FkRmRhTFZyZVNJMUltZzNWMlB4T3dwUXpTRTRfZXdqTGJpNE9qeWNWZkZwQ0xFbHpaRDBOYk9DUWM5QTJHVEFYWlZHekRnTE9DNlRrYXdTaXRoM3JnV3hVN0djUUNva3lnaHFxMFpLUnBuQ25zRTlkeUxwRmd3ckdoUDFwbVVtVXVJam1ZSQ?oc=5",
           "source": "Sports Illustrated",
+          "date": "2026-12-28",
+          "injury": false
+        },
+        {
+          "title": "Carlos Prates Explains Why He Won’t Get Into a Relationship - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOakYtRm9YMXB1VnNRTlJmbUtabEJZdVY0cF9ZaDh4TUtIUjhnOE92dDVUdFpScTdjb080Mld6TXFqTllpaWVuQVdtZU9SbVMtbVJtVVdaQlM3OHgyUlpQMnpPazVvZFk5NUEya25vRm95TFhScjFLZFNqY0kxLWJGZjFtNGhRZGI2SFkw?oc=5",
+          "source": "Yahoo Sports",
           "date": "2026-12-28",
           "injury": false
         },
@@ -630,10 +639,10 @@
           "injury": false
         },
         {
-          "title": "Joe Rogan explains why he's picking Carlos Prates to beat Michael Morales at UFC 336 - Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbURQN21RdmJzRFFWYy1DU1hzQTZiaExndjg1Mm5ZVk5tek9tU2dUS19lbWp2c2oyQWRKZnZvU0gxenNyWE5HZTVNeUhYTVZLU0htZUFNSElQbFNuTkFROG96RUlhR1dDLUU3cXVMR3puZHhMbTlmRC1uNUtvai1rVjRKaDVuQQ?oc=5",
-          "source": "Yahoo Sports",
-          "date": "2026-12-27",
+          "title": "Islam Makhachev's future plans may change due to preferred Prates vs Morales winner at UFC 336 suggests Dan Hardy - Bloody Elbow",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOXNWUHUwdW8tSDRqTUFKdEhCRWVSV1dqMFlKbk5zNmxMMUVyUkRNSWtWLTVmN28zU25hXzJaU29fM21CcjZ6SldlU1BBaWJjbWdxMUZWSGdjUGFRcXJ4MEN6VERQYlNUTlllckFTS2JUaUd2VF9ZaERyRGpBM0o5VWZ2UWNFWXdhMElOWVAxLUdaWUZwWk1aUGJHeVVDMlQ4QkFqelFfU2tUb3lxR3BzSXdHZGYxVGlrc3c2M0ZFdmJqeU5rbVZDUndOTmpRMUtSZmVyOFJVNDFweUw2UmJld3JB?oc=5",
+          "source": "Bloody Elbow",
+          "date": "2026-12-31",
           "injury": false
         }
       ]
@@ -646,6 +655,13 @@
           "title": "Coach breaks down how Michael Morales can cause problems for Carlos Prates at UFC 336 - MMA Junkie",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZGU2RXN5MEpoREFlVTZ2RVNSTGw0NmhEakJKT2QzS0p1eEJIRGoyclJYS3hSeVNsUW9tTnJSYjQ4bDNaZFJsc1BLTjl2TVZXSXlSSFp2MlFBbW9RcFZUZXBSYW1panhhRmZUcEFDS1R0eGJBZmNqaDMzNW9jN2RiUzd1VzN5VXFld0NjUDIzNXdYOEN2MW0ycU05QnBZQ0xkOHd6M3ZTQzNmU1ZUbnoyNWZMSXFMTFM5WEFJOThzbDYxT0htbjhMNA?oc=5",
           "source": "MMA Junkie",
+          "date": "2026-12-30",
+          "injury": false
+        },
+        {
+          "title": "Fact Check: NO Evidence UFC Fighter Michael Morales Was Killed in U.S. Airstrike on His Gym in Cuba -- He Is Training in Mexico - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaUc3VE1PMG9xaElOa2lhUm15Nnhad3dZN2dvLTJFN1RvclcyWDQ2a1p2Y2RLdFl5MUdPSGNmSzJuQ0pEbHZDRW52UmQzcC1vOWdoTlhiOEo0U1p3WEtSUGFLX045U0h1dERhYmp3SEh6X3VncXZIWElyd3htS25jUm55TmVEZw?oc=5",
+          "source": "Yahoo Sports",
           "date": "2026-12-30",
           "injury": false
         },
@@ -671,17 +687,10 @@
           "injury": false
         },
         {
-          "title": "Michael Morales admits he doesn’t have long left at 170 pounds: ‘I don’t know how I make welterweight’ - MMA Fighting",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORlk3S0RkZlhhQXlFclRIdXlEa0lsWXo3VV96X1ZnS05sQmxtUHpPVGJhYWJ3WklKOUhodTgtUjkxekxGd0s1YlVpXzlYNlZ6T2dNQmQ0VXZTb1ktV29IWUhHa2R0VkJnQ2J1MU9rMVpmYnZNZ2JGSDNpUUo3LXZCNWY3UHVac05nQS1KM3VQemw4d3VhS0p2d0h5TnVodE9qbjNkS3AwZ3ZwVngzaXRrbDFkYmJpR2F2NjN0c1NtbmV0Z0xiZW5tSndRdEVHLVhWR1E?oc=5",
-          "source": "MMA Fighting",
-          "date": "2026-12-26",
-          "injury": false
-        },
-        {
-          "title": "Michael Morales reveals middleweight plan just weeks out from 170lb title fight at UFC 336 - Bloody Elbow",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcjROR0hNaVFLdUpnQUw4YUJUM2RZaFpYLUtIRmVDeGZzMkdjNHVlTlhzeGFlaG0wRFhaVVI5bzlZS2l3QW85dVlLbUZvZDV5cHNicHY4WGd3a21zTTZ5clNxQUZtM3pIdWZWRHY5cFpUTkpIWmt4by01Q040S1JkZzI5MThHQnl6Y0ZocjhDUkMzWFZBX3lQbm9GVHJ5Yy1zVG9wMVUtVlVyVGN1YmVvd1c2Qlo3S0xpeC1OVmpaQUh1Z3dn?oc=5",
+          "title": "Islam Makhachev's future plans may change due to preferred Prates vs Morales winner at UFC 336 suggests Dan Hardy - Bloody Elbow",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOXNWUHUwdW8tSDRqTUFKdEhCRWVSV1dqMFlKbk5zNmxMMUVyUkRNSWtWLTVmN28zU25hXzJaU29fM21CcjZ6SldlU1BBaWJjbWdxMUZWSGdjUGFRcXJ4MEN6VERQYlNUTlllckFTS2JUaUd2VF9ZaERyRGpBM0o5VWZ2UWNFWXdhMElOWVAxLUdaWUZwWk1aUGJHeVVDMlQ4QkFqelFfU2tUb3lxR3BzSXdHZGYxVGlrc3c2M0ZFdmJqeU5rbVZDUndOTmpRMUtSZmVyOFJVNDFweUw2UmJld3JB?oc=5",
           "source": "Bloody Elbow",
-          "date": "2026-12-26",
+          "date": "2026-12-31",
           "injury": false
         }
       ]
@@ -691,17 +700,17 @@
       "hasInjuryNews": false,
       "items": [
         {
-          "title": "2026 UFC Knockout of the Year: Carlos Ulberg def. Jiri Prochazka - MMA Junkie",
-          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOU0RfZTBfWW1UbTJhUFZvWjZlekJ6NUtRbUwyWEFuYV9iS2FPb1R6cTNSLUhRd3poUm9vUE1SMXRTaDA2MTY5Q2pnYWpmdVAwOWVKeUMwdjduRXRfTFpENGZSZ0FsSzhMV0s5cWxNbGJTbkZlY296SWdSWTh6a29kN1Atams4SXVFVW5peXhSaEF0djJZS1hrRlVXTDh5RmgtdE96TGVoUnZqMjBvdmN2SmJCd2oybVVvVnpmc2xJZDZoa3h0THpPQXQtb1Z5dXIxbHZwdlBQc2p0MUJyWXBNWGNiNA?oc=5",
-          "source": "MMA Junkie",
-          "date": "2026-12-30",
-          "injury": false
-        },
-        {
           "title": "Gable Steveson accused of ‘cheating on Jon Jones’ after training with his arch-enemy - Yahoo Sports",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTGlfdFhneUl3VF9DTjdDNDUtRXp6OUQ5MjJsRVV1LVllWHF2M3RzeWdhLXBrTVNkWUlmdE1MWldFX1ZfOXRuYzJXYnp4aDdwWVpFN1Z0VjRPUHB4ZW9LTmc2S0JIb1ZEZmFzOHhrRlAwNno3bnlfMzF6cUZGTjZFREpLay1FSGZ1ME5FU0tTODZmUQ?oc=5",
           "source": "Yahoo Sports",
           "date": "2026-12-23",
+          "injury": false
+        },
+        {
+          "title": "2026 UFC Knockout of the Year: Carlos Ulberg def. Jiri Prochazka - MMA Junkie",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOU0RfZTBfWW1UbTJhUFZvWjZlekJ6NUtRbUwyWEFuYV9iS2FPb1R6cTNSLUhRd3poUm9vUE1SMXRTaDA2MTY5Q2pnYWpmdVAwOWVKeUMwdjduRXRfTFpENGZSZ0FsSzhMV0s5cWxNbGJTbkZlY296SWdSWTh6a29kN1Atams4SXVFVW5peXhSaEF0djJZS1hrRlVXTDh5RmgtdE96TGVoUnZqMjBvdmN2SmJCd2oybVVvVnpmc2xJZDZoa3h0THpPQXQtb1Z5dXIxbHZwdlBQc2p0MUJyWXBNWGNiNA?oc=5",
+          "source": "MMA Junkie",
+          "date": "2026-12-30",
           "injury": false
         },
         {
@@ -726,10 +735,10 @@
           "injury": false
         },
         {
-          "title": "Gable Steveson allegedly turned down UFC's first return pitch that was offered days after his KO loss - Bloody Elbow",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObXoyWTBfUm1LN0JfNFNSRmg2U2pYT3dNbld4N01oSnk3S3hPRjdvVGpJUEFnREdSd0RPLVo5M3Y3S3FuTm1rUFZGeFN2ZWZHcjhFelFlekRqN18tNTZsM3BpcDFDNGx2RUwzdGZrME1aR0RMSFpTTk1paDZBa000MHBDUU9CWUJhZTZ6X0lSNHpvSlpEcEY1NUxlZlFJVXd4OTBYaEFUaVllUjlLS1lhbmRCdVF1VlNLSzgzUlEzdXREd1BqanA1RDRRMmktMkEyaUE?oc=5",
-          "source": "Bloody Elbow",
-          "date": "2026-12-01",
+          "title": "Sean Sharaf faces retirement dilemma after Gable Steveson upset - Sherdog",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbUFqbGlRRy14Vkg5UHNiaFZkc1JsQ25jS3lKdTNzMnQwMkhrSjZLY204N2ZmM0NXc0tlOHhEczBYVWpZM2NJempMdGQ1M2diYjM0SHlpaklhZ0ZDT2t2T3UyaFpKQ3BnNTVibXNhUDVZUXYwSlFQdkZTR2tibmNuX09KU0JSUWxoRXRVSlZnYVo1akRxQlJvRFFmZjF4UEVKZXdRMXNfRdIBrAFBVV95cUxPRlJQMksxUkNoTXhHNWhCZGE4RkU1S0hqd3A2RFp6cGU3YjRhaFUyT2xOLUNocDVDNDhxUVBQNnh0SXFVTTdRRU5JWm4ybFduOFBiSnliZGxQTFB5Q2IwODJCZi1WdEJpekZzNXNGQ25SVjhhcmlEMTNPMmRzc0xuSGZCa3VjX2JQSHk2cWVwSXI2SUdWV1BiUEtpWlJad3dId18zY1pja3dWejBh?oc=5",
+          "source": "Sherdog",
+          "date": "2026-12-03",
           "injury": false
         }
       ]
@@ -759,10 +768,10 @@
       "hasInjuryNews": false,
       "items": [
         {
-          "title": "Paddy Pimblett reveals timeline for UFC return, potential opponent - BJPenn.com",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUjlfZEZyWnZqUkJkX3FOVUhieG5SbWhZQ0RUMm5lZGQ4NVhWcXE1NHV5elBrMktueXBoTWV2cFE2RDFCS0x4czI4MFZPYzFFM1JjTHhXc05YQ3ZaMjFERTVUYl9iR1ZaajMzdlBWeGFaU3d3akRLRGNFd2dCbzlKUjZuUlZBczdtZHNwbzJSZE95TDM0R1hKLUppR0xBYUt5cW80R0pTR0VNRDE0UHdQZWdOdw?oc=5",
-          "source": "BJPenn.com",
-          "date": "2026-12-29",
+          "title": "Submission of the Year 2026: Paddy Pimblett def. Benoit Saint Denis - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb0tpSk4yVmRiek1wNzFFSGhjd3Y4ZWVabkpSeDNabTNGdy1HZGM4Vnd6ZVJkaTkwb2g3VVAwRERoTnh2ZGdoaEdVRjRqRVhjdEVldUpwOWVaNmc4cGRTd3JITmgwX1Q0QzJkYkhtd2VybDlmcmc0Z1cxVDRadXZWMzFTRUhIMTkydXZrNmpoQWg2d0U?oc=5",
+          "source": "Yahoo Sports",
+          "date": "2026-12-30",
           "injury": false
         },
         {
@@ -906,13 +915,6 @@
       "hasInjuryNews": false,
       "items": [
         {
-          "title": "UFC Cleveland’s Joe Pyfer fed up with constant negativity surrounding MMA - ‘I hate the sport as a whole’ - MMA Mania",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQzN6eEZ5ZkhzMlhaQm55alVHZXQ1YUJPcFI2cVJwdXFCZmJGYzFTT1FvQlFlVWJ3LXFuUF9KQWo3MXc2Q2lmZFpUeEpyU2w3SmczQzFFZm0wMXoxYUQ0QnpvUnl4Nm1SVFE1R2pTMlM1Z1JrQ0pyUjlUZGdWUDYxZDFEYUNZbWE0NVh5M2JjUjFfMEpONVY5UTlmdThGMm9OVkVZZlYtWU16YzdRdHBWWlFpNkRMeDZLX1ZyM284b19obkRKSTRiVUJvcHl2aWgtSlQyNlFkUFhxb01m?oc=5",
-          "source": "MMA Mania",
-          "date": "2026-12-27",
-          "injury": false
-        },
-        {
           "title": "Joe Pyfer questions Khamzat Chimaev’s recent wrestling opposition - Sherdog",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZXhFUkE2Zy1SaTFtVlBFRzVvZ2ZWVUtSVkx1OUpodEJkcEphOU9IY3RZUFgxQ1NWbUdoeHRDV05qZ2V4VXYwajdEOC03SV9pMUF0emI3UHhXREd4VjNwVDgyakE0d3JVT3VwYkxFQTVxbEg2V3J6UzczZFhCdWlKSzRXSkJ3enZUM1BpSmlxWFRiRDRkWEhCZWhvUTdoTmV0YVVhWFRKbDTSAa4BQVVfeXFMT181RDJnMnUwVEswQnRYNkpKeHdCWUZtNzgxb0VOamdyN1JQd1hKeWRDaW5BeWtzQVAtbUFkRUU2Z1UzaFBSZjgzbWtyNjN1UW8yLXNLaHZpZmxNOEpwY3VXRmRxdG1VMUpnTzRlY0RFczJ5RG9pcEFpVXoxMHpicWhKTXFJVUFHYjRRZHMyNHU4dm5TN0F6a3RjNXJaMzZwbVJuenN0Tk5LZnVSTEdB?oc=5",
           "source": "Sherdog",
@@ -920,24 +922,24 @@
           "injury": false
         },
         {
-          "title": "Joe Pyfer takes issue with Chechen fighters while ripping Khamzat Chimaev for one-sided grappling matches - BJPenn.com",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNemExelhzMmdLazYtVE5rN2k3TmMySDhKTFhYeU5kdmtXMWNqNEJfNlJ0NkxNdVR1LUpGX29GZ1FvcXpNY3g2QjB4UHVDNUY3eXctNkx4cU94eVFoMmJSMkdVWHZXRmtLbkJwdFNQSUpXeGp3YUQ1RjYwZFhaMlQwMU9WZWhvdVlOZ21UczhWcnBDcml0Yl9kTUxrVzRCd1BwYXZYUXhQaDRiX3VHUThXNFdmMi1TbDZfSnI2N213VkN4eGpJTjUxMV9NeVBPdm1oSGtiSm1OcDc5UQ?oc=5",
-          "source": "BJPenn.com",
+          "title": "Rising Middleweight Clash Headlines UFC Cleveland – Joe Pyfer vs. Bo Nickal - MyMMANews",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdDNVX1ZwWXdHci1qUzVUeENNZTNVM3piQ3Y5YTY0UW5VbWZGNk11WENsSjJIMkRsRHd1VjZHNzlqcXVLY2ZqODFIaEtFTC1JZE9GU19vZF9vWkliNHp0RzU2bmhjdVJkblhYLU56bnF5c0ExMWc3aVdtZGhfN0J3TXE0RFBHRUxPcDZxWURiaUJvUERjZG55S1h6VQ?oc=5",
+          "source": "MyMMANews",
+          "date": "2026-12-31",
+          "injury": false
+        },
+        {
+          "title": "UFC Cleveland’s Joe Pyfer fed up with constant negativity surrounding MMA - ‘I hate the sport as a whole’ - MMA Mania",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQzN6eEZ5ZkhzMlhaQm55alVHZXQ1YUJPcFI2cVJwdXFCZmJGYzFTT1FvQlFlVWJ3LXFuUF9KQWo3MXc2Q2lmZFpUeEpyU2w3SmczQzFFZm0wMXoxYUQ0QnpvUnl4Nm1SVFE1R2pTMlM1Z1JrQ0pyUjlUZGdWUDYxZDFEYUNZbWE0NVh5M2JjUjFfMEpONVY5UTlmdThGMm9OVkVZZlYtWU16YzdRdHBWWlFpNkRMeDZLX1ZyM284b19obkRKSTRiVUJvcHl2aWgtSlQyNlFkUFhxb01m?oc=5",
+          "source": "MMA Mania",
           "date": "2026-12-27",
           "injury": false
         },
         {
-          "title": "Rising Middleweight Clash Between (#6) Joe Pyfer And (#13) Bo Nickal Headlines UFC Return To Cleveland - UFC.com",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYTc5UXFNQjJpZU5QNDV4TW5GWUtiMUtNQ0tFZVFaUG4yeWN1dzZZZXdSbnFPR1d1cjl0TmFsUWtUSGlwSGhFQzZuNDlkd0x5QzJOdmtCckM1RmRVZ25ZNDRqMncxZXNhUjI0djRzOG9VWDNSZkdHY2ppR3RfdXRBZC1KbEo4SHY4cWx0WHpPT3Nza3FMX0FLVmRFVFFJcHBkX0FCY0c5bWNla2d5OWVoenV0UTNaS1FwbFE?oc=5",
-          "source": "UFC.com",
-          "date": "2026-12-11",
-          "injury": false
-        },
-        {
-          "title": "Joe Pyfer Explains Love/Hate Relationship With MMA - Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY1dUdjNCMVk2cFJjMUxBN1YwWm9oY3lEbzhZbm1RaUwtZExvWVpJTkdGT3ZpcWpCMV9PeU5fckVrUXYzWGZWSl9IWERPMTEtMXV4ZzM2aWpJaG5wdVdvYnN6RmV4YTF6ZzFqSjVCTExybnhzRGpVUVZGTVJaMXBVZzN3bXVzR24w?oc=5",
+          "title": "Joe Pyfer Predicts Knockout of Bo Nickal: “He’s Never Been Hit by a Guy Like Me” - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeUkzY0VLY1ZJZjhmWDg0aHA3QUJzNkozTVF5RDhuZzN0YVh0ZDJvc2FTaEhNbHUzMTBSbFl0ZkhKME9zRUdaWldhM21MRkI2d3lBWlZIenJVWVNQSkxzYUdHX3NrS0hzWTg4bEg5TzdnWWQwOHVsYnpZUW9BN2FielBhdnRHSEJtME5B?oc=5",
           "source": "Yahoo Sports",
-          "date": "2026-12-28",
+          "date": "2026-12-25",
           "injury": false
         },
         {
@@ -945,6 +947,13 @@
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTzVSRkd5d3kzSld4bWR6eXh4UGdFUkh4YmRjM05DLWd4NWdfVU04RzdRX19WYXBLbDJCRFNJemoyblQ5dkFxUUl5NWt3Q0hzNDlCVkVsbjNfVXZuc3RZTmJVd1h2djlYNWt5Tjd5THRVNjZyRHJwbjRNc2tLZC1pQVZldw?oc=5",
           "source": "LowKickMMA.com",
           "date": "2026-12-28",
+          "injury": false
+        },
+        {
+          "title": "Joe Pyfer Takes Aim At Khamzat Chimaev's Middleweight Resume Despite Praising His Skills - LowKickMMA.com",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTVNXeFpsc2t4bHh3ekNzTjlOT0hyTzQzS3pQSC05eXc2QllTWExCQjFnajZTUXVNcXVtSkpUMUdRZlRTZFFtM1BTd1RVN1ZqNjRjcnFNcHVXTDJnYVp2RFl5YmZnTmVtbTFPZ2xFZGx0dTFDaHJCeVhzQzN1dlFlNzc4d0NQbEMtaVhlVFlMckZlUnN0Nkt5T2twcmg2ZndFTU5CUTBrRGlYLS1KMGVqUE92c1dZZw?oc=5",
+          "source": "LowKickMMA.com",
+          "date": "2026-12-27",
           "injury": false
         }
       ]
@@ -954,10 +963,10 @@
       "hasInjuryNews": false,
       "items": [
         {
-          "title": "UFC Cleveland’s Joe Pyfer fed up with constant negativity surrounding MMA - ‘I hate the sport as a whole’ - MMA Mania",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPQzN6eEZ5ZkhzMlhaQm55alVHZXQ1YUJPcFI2cVJwdXFCZmJGYzFTT1FvQlFlVWJ3LXFuUF9KQWo3MXc2Q2lmZFpUeEpyU2w3SmczQzFFZm0wMXoxYUQ0QnpvUnl4Nm1SVFE1R2pTMlM1Z1JrQ0pyUjlUZGdWUDYxZDFEYUNZbWE0NVh5M2JjUjFfMEpONVY5UTlmdThGMm9OVkVZZlYtWU16YzdRdHBWWlFpNkRMeDZLX1ZyM284b19obkRKSTRiVUJvcHl2aWgtSlQyNlFkUFhxb01m?oc=5",
-          "source": "MMA Mania",
-          "date": "2026-12-27",
+          "title": "Rising Middleweight Clash Between (#6) Joe Pyfer And (#13) Bo Nickal Headlines UFC Return To Cleveland - UFC.com",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYTc5UXFNQjJpZU5QNDV4TW5GWUtiMUtNQ0tFZVFaUG4yeWN1dzZZZXdSbnFPR1d1cjl0TmFsUWtUSGlwSGhFQzZuNDlkd0x5QzJOdmtCckM1RmRVZ25ZNDRqMncxZXNhUjI0djRzOG9VWDNSZkdHY2ppR3RfdXRBZC1KbEo4SHY4cWx0WHpPT3Nza3FMX0FLVmRFVFFJcHBkX0FCY0c5bWNla2d5OWVoenV0UTNaS1FwbFE?oc=5",
+          "source": "UFC.com",
+          "date": "2026-12-11",
           "injury": false
         },
         {
@@ -968,17 +977,10 @@
           "injury": false
         },
         {
-          "title": "Rising Middleweight Clash Between (#6) Joe Pyfer And (#13) Bo Nickal Headlines UFC Return To Cleveland - UFC.com",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYTc5UXFNQjJpZU5QNDV4TW5GWUtiMUtNQ0tFZVFaUG4yeWN1dzZZZXdSbnFPR1d1cjl0TmFsUWtUSGlwSGhFQzZuNDlkd0x5QzJOdmtCckM1RmRVZ25ZNDRqMncxZXNhUjI0djRzOG9VWDNSZkdHY2ppR3RfdXRBZC1KbEo4SHY4cWx0WHpPT3Nza3FMX0FLVmRFVFFJcHBkX0FCY0c5bWNla2d5OWVoenV0UTNaS1FwbFE?oc=5",
-          "source": "UFC.com",
-          "date": "2026-12-11",
-          "injury": false
-        },
-        {
-          "title": "Joe Pyfer paints grim outcome for Bo Nickal ahead of UFC Cleveland fight - MMA Junkie",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRzBra0RyZnRFR0ozZDNHOXl3bk1FTVBWS0ZGdlo5RmxZRTE3MmpFdENydHpRenV0RUN3dklaU0lBeDN5c2xFTWxFUkpQZndPOHMwdF9kazRrOHZNT2tVUkUtNnFhd2VMQnFUVlJEUExJSkRFczBGMU15QUJVUEFOVVZKZ3E4RDJwRXNSOFkyUWNKUy1nRlpTNXFmb1M0QWFHSjNfWGt4N0xmZExWZGdnbko0RGczc3h5N2piaUt4cDFTdm8?oc=5",
+          "title": "Bo Nickal thinks beating Joe Pyfer would lead to Khamzat Chimaev or UFC title shot - MMA Junkie",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUXJiWllreDhld0JsS3dSaWNhd2Y1cW04c1BDeWRqalRldkczSWd3clVKMHV4eUlWaFJDeVBMdXZ3YkY5LUZzNFZEVXA3UmZjbU5vSjVpanJldWY3NUtKRGxMcWtiSmdPbFloUmc3WXJGdDNPRTBibGM1Y090allkc2sxcVIzSDJBT1dvSHF5S3kyZXlWUk1pd093RGJId0NsWXpMTEhyajJZb0NRMDd2SnNrS1ZsbU11ZTl2VUIzZE4xWjZiRkxoQ0Z3Uks?oc=5",
           "source": "MMA Junkie",
-          "date": "2026-12-24",
+          "date": "2026-12-15",
           "injury": false
         },
         {
@@ -993,6 +995,13 @@
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWWpZcjJPbXVTSXQ3UV9oUDM2Y3lScVY4cjNNbjFKSDE1d2JTYkNDRW5VeDZFZFZXNm9sOC1TY2dUTlNIZ216cXA3X3p5eGJNNU5CemZCLW1ZbmpLVzQ5aklzd2RhOUR1ZWl2TXBlTkUzeUpHOTFNNlRVLVN4OGdsSkNJVWl4NWtYQ1FNcmRINWY4R3BBRWF2MjJPU1gwSm9DbkY5MlpMOFVVX0HSAbABQVVfeXFMTlZoWFhvUmpQeGtpRWNadzU1SVZkaVVkQVhZUEltNDJjczEyRHdQRmN4NWV3YzhLV2VxeW9RZ3Jwak5IUkhCU3ZCLXJIM2dVcG05RHlSbEI4N2dYaVJXN2NfZmc5ZTVoTXREaUVYUXVoM0M2UlY1anhWNVJqYmFqaGVkcnlJZVF0Y3ZUS1BGREl5OHc1aXVWajFfeG8yMTJIVEJGODFmdDBZME5EUWY4Vnk?oc=5",
           "source": "Sherdog",
           "date": "2026-12-18",
+          "injury": false
+        },
+        {
+          "title": "Joe Pyfer Predicts Knockout of Bo Nickal: “He’s Never Been Hit by a Guy Like Me” - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeUkzY0VLY1ZJZjhmWDg0aHA3QUJzNkozTVF5RDhuZzN0YVh0ZDJvc2FTaEhNbHUzMTBSbFl0ZkhKME9zRUdaWldhM21MRkI2d3lBWlZIenJVWVNQSkxzYUdHX3NrS0hzWTg4bEg5TzdnWWQwOHVsYnpZUW9BN2FielBhdnRHSEJtME5B?oc=5",
+          "source": "Yahoo Sports",
+          "date": "2026-12-25",
           "injury": false
         }
       ]
@@ -1023,16 +1032,16 @@
           "injury": false
         },
         {
-          "title": "Cody Garbrandt’s retirement fight announced for UFC Cleveland against someone you definitely do not know - MMA Mania",
-          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQVk9NbTFOeHROQ0VQUk93akE1MHZnYllTWXZWaXY2UjlIbTA1aml6dm1LQTF2YzdIU2dMS0hMRzk0OGg3UEV1Vy1lc2xMSzRaaDBMdTA4WFM2YWdvRWZVVDQzSDdGOWxhZmZLQXhpcWdaVklUVzE1MnVtVFoyTjJYVlBMY2NDVFA5U2xCbktoYTFkVXp1NHJ3TFpCa1dUaWxvQ3ptVVp3MmFVRXhpQ3YzaTVfY1luQWtaWk81RlFsSThiMHBrbDdhaS02U0RpYTVmdHlkZFRuWE4tT2ZMZnkwRzQtMHFmSTVsOWlVTmhQQzA?oc=5",
-          "source": "MMA Mania",
+          "title": "Cody Garbrandt's retirement fight opponent revealed for UFC Cleveland - MMA Junkie",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWVMtZ0ptenBodnJTSjk0bU8wendmMGNiT1F3b25WR3BVZkRHQkZSNXF5bFZxM1ctb0taeDhqOHJOU1hDRUhOTmp2dWNXV0tsSFRFQjVMdXhDczF4WElzeWpHeS15RUpUOGx2Z3pOb3AxYWxWaUI4LUhmRExNVFY5cElYWVpPdnNwQS1hZTJ6a3VkdmNhU0tpcEhaeU0yMlZ2S1hOX1NrUVJwTmhISmlrY3Q0SjM0STZzYUxhUkhPVm1SOWo3S1Z1QWhhbnExdw?oc=5",
+          "source": "MMA Junkie",
           "date": "2026-12-09",
           "injury": false
         },
         {
-          "title": "Cody Garbrandt's retirement fight opponent revealed for UFC Cleveland - MMA Junkie",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWVMtZ0ptenBodnJTSjk0bU8wendmMGNiT1F3b25WR3BVZkRHQkZSNXF5bFZxM1ctb0taeDhqOHJOU1hDRUhOTmp2dWNXV0tsSFRFQjVMdXhDczF4WElzeWpHeS15RUpUOGx2Z3pOb3AxYWxWaUI4LUhmRExNVFY5cElYWVpPdnNwQS1hZTJ6a3VkdmNhU0tpcEhaeU0yMlZ2S1hOX1NrUVJwTmhISmlrY3Q0SjM0STZzYUxhUkhPVm1SOWo3S1Z1QWhhbnExdw?oc=5",
-          "source": "MMA Junkie",
+          "title": "Cody Garbrandt’s retirement fight announced for UFC Cleveland against someone you definitely do not know - MMA Mania",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQVk9NbTFOeHROQ0VQUk93akE1MHZnYllTWXZWaXY2UjlIbTA1aml6dm1LQTF2YzdIU2dMS0hMRzk0OGg3UEV1Vy1lc2xMSzRaaDBMdTA4WFM2YWdvRWZVVDQzSDdGOWxhZmZLQXhpcWdaVklUVzE1MnVtVFoyTjJYVlBMY2NDVFA5U2xCbktoYTFkVXp1NHJ3TFpCa1dUaWxvQ3ptVVp3MmFVRXhpQ3YzaTVfY1luQWtaWk81RlFsSThiMHBrbDdhaS02U0RpYTVmdHlkZFRuWE4tT2ZMZnkwRzQtMHFmSTVsOWlVTmhQQzA?oc=5",
+          "source": "MMA Mania",
           "date": "2026-12-09",
           "injury": false
         },
@@ -1078,16 +1087,16 @@
           "injury": false
         },
         {
-          "title": "Cody Garbrandt retirement bout announced for UFC Cleveland - MMA Fighting",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTGk5em5aTmJsM21CYmpmbUMzSjJyR0IwYUQ2SjhFZGtSU2lDeno3Yy1CdTFQM2ZicnUzMnpHUGNEM0w5NTNWWGc1UERpVndWdDFNekhnQ3FCelpKcE5YemR0YjdCRENrSE95WENiWXI5bmo2R01STEE4MmlrRGlBTDZtTlZMT3pMcE1oQ25hU3NzY19qeGI1cU1VQ05DUQ?oc=5",
-          "source": "MMA Fighting",
+          "title": "Cody Garbrandt To Take On 39-Year-Old In His Retirement Bout At UFC Cleveland - LowKickMMA.com",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUzduM0J5Q3c5WExOMlpBMkFGRE5wd0k3NERoUXJ6ZTdmV3FzY0dCVGJtVmprVlE0cUFob3BwejhXTUk1WjBnd2hYb1c5NWVJWExpaUhSZFdJRWZ0X0p0MUs1ckFFSGpMcU85QmozUlFpWW8tbmtyYVpDU2YxY0RHYg?oc=5",
+          "source": "LowKickMMA.com",
           "date": "2026-12-09",
           "injury": false
         },
         {
-          "title": "Cody Garbrandt's retirement fight opponent revealed for UFC Cleveland - MMA Junkie",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWVMtZ0ptenBodnJTSjk0bU8wendmMGNiT1F3b25WR3BVZkRHQkZSNXF5bFZxM1ctb0taeDhqOHJOU1hDRUhOTmp2dWNXV0tsSFRFQjVMdXhDczF4WElzeWpHeS15RUpUOGx2Z3pOb3AxYWxWaUI4LUhmRExNVFY5cElYWVpPdnNwQS1hZTJ6a3VkdmNhU0tpcEhaeU0yMlZ2S1hOX1NrUVJwTmhISmlrY3Q0SjM0STZzYUxhUkhPVm1SOWo3S1Z1QWhhbnExdw?oc=5",
-          "source": "MMA Junkie",
+          "title": "Cody Garbrandt retirement bout announced for UFC Cleveland - MMA Fighting",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTGk5em5aTmJsM21CYmpmbUMzSjJyR0IwYUQ2SjhFZGtSU2lDeno3Yy1CdTFQM2ZicnUzMnpHUGNEM0w5NTNWWGc1UERpVndWdDFNekhnQ3FCelpKcE5YemR0YjdCRENrSE95WENiWXI5bmo2R01STEE4MmlrRGlBTDZtTlZMT3pMcE1oQ25hU3NzY19qeGI1cU1VQ05DUQ?oc=5",
+          "source": "MMA Fighting",
           "date": "2026-12-09",
           "injury": false
         }
@@ -1279,17 +1288,24 @@
       "hasInjuryNews": false,
       "items": [
         {
-          "title": "Joaquin Buckley calls out Sean Strickland, praises Bryce Mitchell - Sherdog",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbkljeW9mYjQtdWQxX0NRSHp1dU1nVFY4MUZjeDFSRnI1ekMwQnZxTGpPVUFzOFdaNEdvZ1JuZ1RzZTZQSFBnS1pZOERCOE9fZ19ucTJEQVdrQ2JEbWNCUkpSMXhsanJDUEFSVnRYMURPUHhiWVg2bWt6bXdoMl80YV95VGl3a2d2ekpYRGZkRDJHM0tFSzJZOFdSMnJkS09iT0xqMXVDRV_SAa4BQVVfeXFMTTNEQ1djeEIyUXJKZUtPdWo1bXJhaXhBTTIwNkFFb19JSldoMHBiakZkaXE1MjI3UHU3TTg1ZlpSdDE2SDBibjltTWlwQko5SWd3aTlhVzRIWk5GbEV2UFZhX2lwbWdlRjZMVnBELUhfVzZpaTRsdmphNjkxc3VOMjlVU2l5ZldnVXR6MEh4M2V4aWZ3NjByWVN4NzRZVXhSWDJoRVFWVHEyY0VVTXJ3?oc=5",
-          "source": "Sherdog",
+          "title": "MMA Junkie's 2026 Comeback Fighter of the Year: Ben Askren - MMA Junkie",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSmFHSjBxVTg2aUhGYlVVODR2SjJCM0dfQVlTYWRraUdFN3p1a2ZsOVNfLUVZbHQtX1Z6bkZoRFpGNGpHWWM4NENLRjJsck1uZzkydmM1VjdVdTg3RmN2X2MzMHBjM1FHN2hFSWkxZW96dUFzODZMLVhkdHdEWFR4U0ZBTGc5UF8wUDNXXzMzVGsxazZrWWM1U0Y5NWQ0YmZ4eHhTb0VMVjBSck9ydUZkSmRNeE54b2M?oc=5",
+          "source": "MMA Junkie",
           "date": "2026-12-30",
           "injury": false
         },
         {
-          "title": "Chael Sonnen calls Sean Strickland's bluff ahead of UFC 337 title fight - MMA Junkie",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOa25TZVNfMnVvc3V5WGlYMW5iNDN4V2VyNC1IOGJMdGM5ZVZuekhzd2QzTXdXMzh4dzA0bFNMMUFkdUVMckJ4dkFzWDJ0c0pRYi1NNXhONGNsUVlvVEhQcTVJS1FpM3ZVeUpfTUI4VDdWbjYySnZwU21pTlV0Q2x1UFRacHg3Uk03YVlzR01HRndJYmFEazg4YnM5QUdvdWRWNFY0TEQ5bFRzZ2ZUQ3BqOHVwZ2l5ZTc3T2piZDFrdE1vUWpIS1B0azBKcldaYWt1azJacWc1ZEFUaG9IQlNfTA?oc=5",
-          "source": "MMA Junkie",
-          "date": "2026-12-29",
+          "title": "MMA's biggest surprises of 2026: 4 ways the sport still kept us guessing - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNWFycW1QUmx4M1FaeHRkZXl5cWtPVjV0c0RzZGRqQXNJRjFvT0tvSEhFdWplc1VYd1lxUGkwZWpNckp0SmRTRlVNWkhZZlg2ZFRNb2dvemt0V2pXOVNtVlY2Z0o4YUJwS0ZGZ2FVcm5jZjFxUmx1VU4wTmNZd1owRUxIcFNnZWtaVFM2RU1qMkloN1g1QTNBcXI0V2NYM2FsYnN1VEpBNXhsQWk2SWt6TzdtTk10Y2xxR1NsMm5uWERRTGRpb3VBRkhZemU3VC1yb2lNQ2h3RGE2T0k?oc=5",
+          "source": "Yahoo Sports",
+          "date": "2026-12-21",
+          "injury": false
+        },
+        {
+          "title": "Joaquin Buckley calls out Sean Strickland, praises Bryce Mitchell - Sherdog",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbkljeW9mYjQtdWQxX0NRSHp1dU1nVFY4MUZjeDFSRnI1ekMwQnZxTGpPVUFzOFdaNEdvZ1JuZ1RzZTZQSFBnS1pZOERCOE9fZ19ucTJEQVdrQ2JEbWNCUkpSMXhsanJDUEFSVnRYMURPUHhiWVg2bWt6bXdoMl80YV95VGl3a2d2ekpYRGZkRDJHM0tFSzJZOFdSMnJkS09iT0xqMXVDRV_SAa4BQVVfeXFMTTNEQ1djeEIyUXJKZUtPdWo1bXJhaXhBTTIwNkFFb19JSldoMHBiakZkaXE1MjI3UHU3TTg1ZlpSdDE2SDBibjltTWlwQko5SWd3aTlhVzRIWk5GbEV2UFZhX2lwbWdlRjZMVnBELUhfVzZpaTRsdmphNjkxc3VOMjlVU2l5ZldnVXR6MEh4M2V4aWZ3NjByWVN4NzRZVXhSWDJoRVFWVHEyY0VVTXJ3?oc=5",
+          "source": "Sherdog",
+          "date": "2026-12-30",
           "injury": false
         },
         {
@@ -1311,13 +1327,6 @@
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPR2RqQU1BTnR4QVN2VnAzOFhMRjBkemVIVWgzTWVFNXhtQ0Jnb0tBbi1vX01KOVBJUmRRQ3NZbDgydm4tc2NFckY3ZVFTZGZIczFmMjZuOE1GdkNMdkJ1bHFkajJtTU8xWUIzMVJRRm1Dd1o3emtUdkJpajY5Yk9ycmVHbXZEcGVURlVVLXk5VE8ySWdaNVdoTGZBeXRRMlBxUXc?oc=5",
           "source": "Sports Illustrated",
           "date": "2026-12-28",
-          "injury": false
-        },
-        {
-          "title": "Chael Sonnen calms fears over Sean Strickland’s mindset heading into UFC 337 title fight - BJPenn.com",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMnBnZldZS0l0LTZLRWR5bk9IOFZ3b3RpbUFqbXJQa3I1NzByeC1ETjR0QjFfMUJaczZfSVlOWEZ3UWh5UVBwdVBLZmNRRFUwcVdaeUVrTThkTnIwSm8xVFExdVRFXzhCb3hOSzEyenAxaWo3R19WYldadnVRQTZ1SkxYV0RVX3h0RjI4WnVPXzRDRFUxREY0YkVGejJRbmFwdTlPcA?oc=5",
-          "source": "BJPenn.com",
-          "date": "2026-12-29",
           "injury": false
         }
       ]
@@ -1396,6 +1405,13 @@
           "injury": false
         },
         {
+          "title": "UFC 337: Sean Strickland's return, Jorge Masvidal vs. Mike Perry official for February - Yahoo Sports",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTUNILTduWk5CcktNU0lvV28yX25nS19GRlBOWEdXZzBCeldMaWdvb0hwR0doNU95VVMzelVHMVlydnEzNkZpZmZVcld0am1wRExxUXJXa3BqcDNHQ0lWSkNMMjY4U3JIRkszUnlBR2ZlRGR0TGtzUFYwMVRhNnlXVl9aRUNRdFBiS1F1VFR2VXFWRUtGdExYR0kxOVNOak4zT3Y2S21hSjJ6aTllUTFkX19TWEI3OUNtVHlKYjU0dl9VRGlLcjJPd2FxMUowTFk?oc=5",
+          "source": "Yahoo Sports",
+          "date": "2026-12-12",
+          "injury": false
+        },
+        {
           "title": "Jorge Masvidal says he's 'way more violent' than Mike Perry, will prove it at UFC 337 - MMA Junkie",
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNnBUZDR5QmZGcmVIX1dvaDZnVmFZengtcl9teXMtWVpQTHd4Ujl4aTAxMWdzVUpVcUhnN3hia1JHQmJaRFRibG5fSnFuaXRJY2llZVQzM1ZoazBHNFRPNzNEZTJmcDFYdjZ0V2FhUk5raUFraGZoZ1F0TjhSVEVRQW8zYmdpb0dVSVVvckRheDYtVUtkeGJCbzBfYWsyRUZnNVppaXJzZ3RQOVo5RWl0Ykk4SnVTbGlaeDlfZUlKTGJyanlacmc?oc=5",
           "source": "MMA Junkie",
@@ -1407,13 +1423,6 @@
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMzhwby1pRjdyNU9wcFBGZGFIY05FbE1uVy1PZGpuVFN2Q1NLQVZCYnR0NXRobHVFVGhySnN0bHlYQWQtOXRPN1ZzVlV6anpPQ3lxaVdBbi1ZOXJnNzNka19nTy02N1d1MTJGU1pXT080VmVWemMxcXFNTUQ3U3V5M0lnQW9Ub0ZvX25kUWdUYw?oc=5",
           "source": "MMA Fighting",
           "date": "2026-12-12",
-          "injury": false
-        },
-        {
-          "title": "Jorge Masvidal to Mike Perry on potential UFC fight: 'You ain't ready' - Sherdog",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOS1BMGU0QXZoQm1ULWVaaFVYVXY2eUdLbS14Z3FRNVlMSEtMS3cta1dUTUE4dFY5ZEYtOG00NTg0NmNOc1lpZEVWZE5QbUFsUGQ0b3BMeEItZkZEVzZrUXJfckNCa25mbXY4LWdZNFhtM3lDOWVlRzJtbFE1ZGdKNDVRbFdMUTJRdHlXTmZmZTl6el9SRUJZandCWmtsNnJSQ3ZVeWgydVV2RWPSAbABQVVfeXFMTk9xaHhiRUJCUDk1VHhIdmItU19hcmo2UXphWXpMX3NyNUlXdzhCaXZDOWxkc256aXpMNWx4eDd3aF96WU1LWDJNY2lQcTlBSWFWb090cjlGMEkzR3RheE1ZV0ExNjByeUwxc2dPVFU4djd5UjFSeG5md0FDMkFmQmNveTRNZVFnOXZTYzdKbkFCYUNRRjZOQ1dHOTZ0cWk5eUxfYi1xQndSNFJYQzhMb1A?oc=5",
-          "source": "Sherdog",
-          "date": "2026-12-10",
           "injury": false
         }
       ]
@@ -1444,13 +1453,6 @@
           "injury": false
         },
         {
-          "title": "Jorge Masvidal says he's 'way more violent' than Mike Perry, will prove it at UFC 337 - MMA Junkie",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNnBUZDR5QmZGcmVIX1dvaDZnVmFZengtcl9teXMtWVpQTHd4Ujl4aTAxMWdzVUpVcUhnN3hia1JHQmJaRFRibG5fSnFuaXRJY2llZVQzM1ZoazBHNFRPNzNEZTJmcDFYdjZ0V2FhUk5raUFraGZoZ1F0TjhSVEVRQW8zYmdpb0dVSVVvckRheDYtVUtkeGJCbzBfYWsyRUZnNVppaXJzZ3RQOVo5RWl0Ykk4SnVTbGlaeDlfZUlKTGJyanlacmc?oc=5",
-          "source": "MMA Junkie",
-          "date": "2026-12-26",
-          "injury": false
-        },
-        {
           "title": "Mike Perry on his showdown against Jorge Masvidal at UFC 337: ‘We’re looking to spill some blood’ - MMA Fighting",
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRWpBX055R0hPd1ZwUWs5YTREaTRwU2NKYXA1bkp3V19naE9nSnctLTEtdDBOMk1UMXYzZUFKSnNOX0w0LUlDRlhhdlhIMzlqUUh1UGxCMTQ1aXBucEhhRlIxTk93eHMwZHBBSmRaTWhFWE90Sm51Qi1zVm1Zczh4cGYzSmdJMjNqczdReVFsMktXdlNuZHlkdDE2X2ZwcjFTV0ttYnRkSjNBNHR1WW9Za21vUGVHc2hWN2t2NGUyTFlINmZpeExiMGMtcWQ?oc=5",
           "source": "MMA Fighting",
@@ -1462,6 +1464,13 @@
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTUNILTduWk5CcktNU0lvV28yX25nS19GRlBOWEdXZzBCeldMaWdvb0hwR0doNU95VVMzelVHMVlydnEzNkZpZmZVcld0am1wRExxUXJXa3BqcDNHQ0lWSkNMMjY4U3JIRkszUnlBR2ZlRGR0TGtzUFYwMVRhNnlXVl9aRUNRdFBiS1F1VFR2VXFWRUtGdExYR0kxOVNOak4zT3Y2S21hSjJ6aTllUTFkX19TWEI3OUNtVHlKYjU0dl9VRGlLcjJPd2FxMUowTFk?oc=5",
           "source": "Yahoo Sports",
           "date": "2026-12-12",
+          "injury": false
+        },
+        {
+          "title": "Jorge Masvidal says he's 'way more violent' than Mike Perry, will prove it at UFC 337 - MMA Junkie",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNnBUZDR5QmZGcmVIX1dvaDZnVmFZengtcl9teXMtWVpQTHd4Ujl4aTAxMWdzVUpVcUhnN3hia1JHQmJaRFRibG5fSnFuaXRJY2llZVQzM1ZoazBHNFRPNzNEZTJmcDFYdjZ0V2FhUk5raUFraGZoZ1F0TjhSVEVRQW8zYmdpb0dVSVVvckRheDYtVUtkeGJCbzBfYWsyRUZnNVppaXJzZ3RQOVo5RWl0Ykk4SnVTbGlaeDlfZUlKTGJyanlacmc?oc=5",
+          "source": "MMA Junkie",
+          "date": "2026-12-26",
           "injury": false
         }
       ]
@@ -1553,17 +1562,17 @@
           "injury": false
         },
         {
-          "title": "Paulo Costa says Caio Borralho is fighting 'not to get cut' as he slams UFC star - Bloody Elbow",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWFM2WFhXMFdISzlXTlBna0RROWZidTRWQzM1YTN0SmxCYmhCSTBMWGZuSTRJVTJEYnhFZl84V0JDZGVmbVdBc3NZVnNvamF6cXdJU0xsMVh6SUF2cERFLTZEZTk0R2FtdzJyVk1oSmZKZFo5b2M5ckhaOEJXMXczQUxfQndQbFNyU0xMU1RFVTFUaUhsU25ZZ3I4ZGFnTjE1MDZ4OV9fWGk5UU5DTWw3LVVwTE9DWFFGaHJPSmNnTQ?oc=5",
-          "source": "Bloody Elbow",
-          "date": "2026-12-19",
-          "injury": false
-        },
-        {
           "title": "UFC 337 adds Caio Borralho vs. Gregory Rodrigues, Barber vs. Judice - Sherdog",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR3dDMXRHbG42YkFtdVZqZE1fWDhvSnZhdV9OOThsZ0NFeU5YbkhtcjVia0xoaS1PTEI1SmdLOWVRNGhmT3doNE9qeWFWWmRBQlpESl9nNjh0c1lJdGtfNlVyc2dnRjlYUEJNaWoteU9EcjQ1U2YxeXlDaDRCME5nZHNJQU5NQzV1VHQxeUJtSTdDdVlJLXFjWlRFUVVMX0RkVnRZQXFtSjfSAa4BQVVfeXFMT3dOdklSZjJab2xoRjVBcmliLVdPWGRjNmRMSTdFWDNxaHp5NThJTDItamZFZmhhUjhwNnNJRDJ5MFJzVnlyZXZtVkN5SHpfVEtrRlhNekstbWtTV05SSUR3NFZtRXd6VVU0dTI2TEhodWtaV2VvR3pMV2FLRThuX0habVYtSVdSX1dqQ2RibEh2RW9HNVhJd2lXMGViaXRnWHJTRHdQZ2wxcHd1ZzFn?oc=5",
           "source": "Sherdog",
           "date": "2026-12-16",
+          "injury": false
+        },
+        {
+          "title": "Paulo Costa says Caio Borralho is fighting 'not to get cut' as he slams UFC star - Bloody Elbow",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWFM2WFhXMFdISzlXTlBna0RROWZidTRWQzM1YTN0SmxCYmhCSTBMWGZuSTRJVTJEYnhFZl84V0JDZGVmbVdBc3NZVnNvamF6cXdJU0xsMVh6SUF2cERFLTZEZTk0R2FtdzJyVk1oSmZKZFo5b2M5ckhaOEJXMXczQUxfQndQbFNyU0xMU1RFVTFUaUhsU25ZZ3I4ZGFnTjE1MDZ4OV9fWGk5UU5DTWw3LVVwTE9DWFFGaHJPSmNnTQ?oc=5",
+          "source": "Bloody Elbow",
+          "date": "2026-12-19",
           "injury": false
         },
         {
@@ -1579,6 +1588,13 @@
       "name": "Gregory Rodrigues",
       "hasInjuryNews": false,
       "items": [
+        {
+          "title": "Gregory Rodrigues puts Julian Marquez away after intense flurry of punches - ESPN",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9JeWxUZWxGaUF4SndIOGR6UTZFMzRBNjZPZVFVWEI0TVMzbnFkdWdWd1prUUlGamRXYVUyNDg2eUtpb0poX1oxbmFaN1cwUlFyZ19mVEppUGs?oc=5",
+          "source": "ESPN",
+          "date": "2026-12-30",
+          "injury": false
+        },
         {
           "title": "Caio Borralho, Gregory Rodrigues agree to middleweight clash at UFC 337 - MMA Fighting",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQV0owSmFjb2pCNHlUaHdwQm0zZVJZdG5vVFlPV1JrLXlfSmZ1cXI4SG9EOE9TMGFZQ0ZVdkRGS2MybXM2aDFSYmd0Wjc0TGJ4ejF2ajJmLUhNT1JXeER0N1o1UEtLNjdiRkpScEYtQ0F3bkFMRVhHQmhKS2QyVlJJRXM5QWMzSDFBSkhYM2RubHp2dUZUOXgxbUxtMUlCNnJlX1E0c2dDcTIxY1NnOHc?oc=5",
@@ -1612,13 +1628,6 @@
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQU3FzRVVyQTVYTDZqRVJQLXlSSjZSRmpnZ0VrWnVMb2lkRl8wNDlzM214NzROYWRhYjczaGlGdm1NZVY4czc3Tk5MdzVYQjhPRG1lVW5FT0NQeVdxQ1VkU01nQXQ1WlZIV3ZHQTFKX3RtOWRPWjNLQnF3OGdTd3Y0ZW11M1N4d2NUUTZSMVhkRGdDc1NxQm5hU0N3?oc=5",
           "source": "MMA Mania",
           "date": "2026-12-11",
-          "injury": false
-        },
-        {
-          "title": "Diego Lopes storms into lightweight divisional rankings with KO win - ESPN",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQ3NjRFg1S2sxWGNrVlpZYnU4ck9OZ2JKNG5Lc3FDVUV4djJjTVVudjJiMVE4RE9wXzE5djdOdEQ0dXA1YnJFV0NXYTNOcWo1MEQtTDNfQjlIV1laMTRWMml5STAzUmxIUkRQQ3JEME1uNlJSdGVMN0hSZW95V0g3Zzg2SnJIVmRCcHR4cThYVkNTcGM?oc=5",
-          "source": "ESPN",
-          "date": "2026-12-16",
           "injury": false
         }
       ]
@@ -1668,16 +1677,16 @@
           "injury": false
         },
         {
-          "title": "Several fights added to UFC 337, including rebooked Mayce Barber and UFC’s Cop - MMA Mania",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNV1otdGF6YTM0RkNQMFFYRENzaC1veDNFam9wSE1mVjBzM2Fkdmp3WUpjdDJfYnBnS0VIdHNzc2VkbkY2S2VGcjF4UVpWZTN0dzVaVjhqTG0zc3F5STJQZVYwcldyZE1NbF9rYU9uaGNqVDF6cVdCaXV5OTZJUEE4aTVMR0s4eldIdWVOMVplU1p2LUx0Z0NBc0ozZ1BwUk5NWnA5Z3pnNzFxaHRoNzMyckJhR3laODRLWldQd1NYQUJoTy14UDZXWXB0RVc?oc=5",
-          "source": "MMA Mania",
+          "title": "UFC rebooks Maycee Barber vs. Carli Judice - MMA Junkie",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNalFqeGdadXROS25hU0ZDRHhBenlzRlhtVHN6ZmRUOVdxN0k1MjNtMlBYQThvZ0VVQjBkcHo2T09aeXAyMlRidFdTbm94ZFlHVFltSFRYWWRwa3VXQzNibi1sZHc3Z2o2WExwXzZGQVp6MW5abGpuVUxjd0hLZnRFZm82RXZEYUtoV0M0Y1lKRHlUVjNDa1ZTT29MZ1B5LVFXVFdTdGNWakpKSnktZzNselNMdExSdG8?oc=5",
+          "source": "MMA Junkie",
           "date": "2026-12-16",
           "injury": false
         },
         {
-          "title": "UFC rebooks Maycee Barber vs. Carli Judice - Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYVViQjY0dDVUQjJsdmNLQU5tQTRMLXhmamNDU09XTTFudFN2eGxaN3ZiNXVNTTVjT1MzdnF6d0dUdWZpeUVRMUxuU0NxRklucGhJZGtOTzl4UEt1Z3N6Y203M3duTWhMRVV4X0lDOU9qZGY5dTUzLUxUWVFfbEc2cWphNkNhUTBi?oc=5",
-          "source": "Yahoo Sports",
+          "title": "Several fights added to UFC 337, including rebooked Mayce Barber and UFC’s Cop - MMA Mania",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNV1otdGF6YTM0RkNQMFFYRENzaC1veDNFam9wSE1mVjBzM2Fkdmp3WUpjdDJfYnBnS0VIdHNzc2VkbkY2S2VGcjF4UVpWZTN0dzVaVjhqTG0zc3F5STJQZVYwcldyZE1NbF9rYU9uaGNqVDF6cVdCaXV5OTZJUEE4aTVMR0s4eldIdWVOMVplU1p2LUx0Z0NBc0ozZ1BwUk5NWnA5Z3pnNzFxaHRoNzMyckJhR3laODRLWldQd1NYQUJoTy14UDZXWXB0RVc?oc=5",
+          "source": "MMA Mania",
           "date": "2026-12-16",
           "injury": false
         },
@@ -1709,9 +1718,9 @@
       "hasInjuryNews": false,
       "items": [
         {
-          "title": "UFC rebooks Maycee Barber vs. Carli Judice - Yahoo Sports",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYVViQjY0dDVUQjJsdmNLQU5tQTRMLXhmamNDU09XTTFudFN2eGxaN3ZiNXVNTTVjT1MzdnF6d0dUdWZpeUVRMUxuU0NxRklucGhJZGtOTzl4UEt1Z3N6Y203M3duTWhMRVV4X0lDOU9qZGY5dTUzLUxUWVFfbEc2cWphNkNhUTBi?oc=5",
-          "source": "Yahoo Sports",
+          "title": "UFC rebooks Maycee Barber vs. Carli Judice - MMA Junkie",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNalFqeGdadXROS25hU0ZDRHhBenlzRlhtVHN6ZmRUOVdxN0k1MjNtMlBYQThvZ0VVQjBkcHo2T09aeXAyMlRidFdTbm94ZFlHVFltSFRYWWRwa3VXQzNibi1sZHc3Z2o2WExwXzZGQVp6MW5abGpuVUxjd0hLZnRFZm82RXZEYUtoV0M0Y1lKRHlUVjNDa1ZTT29MZ1B5LVFXVFdTdGNWakpKSnktZzNselNMdExSdG8?oc=5",
+          "source": "MMA Junkie",
           "date": "2026-12-16",
           "injury": false
         },
@@ -1753,13 +1762,6 @@
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOODBiRWtDcDJ4cXNMVWR5Z1VLdkI3dmFKTkNWckV5b21SdDZ2N2FSeks0QnZtWHNyWG9TNUFKQnNVSlNTV2VjTWZXcVJjTVpkaWJoQVVDdkJjeXlyX2loOHNHYkJROUdjbXBUazZ3T3FvYVA1OE5wZkZWdzBkM3ZlNWZiOEVFbGYy?oc=5",
           "source": "Yahoo Sports",
           "date": "2026-12-20",
-          "injury": false
-        },
-        {
-          "title": "Tina Black Stats, Record & Fight History - MMA Junkie",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1LdHhHT0xIUlhtTEVSRnhwRHlSZWI1NVltTXBGUFVyV1d1ZjYwVm1YN3BndEZvOTM3QjRORmNFcjdwWGxMdkEzRkZuLWkySWN4ZVZZcTdENWpaS2VVdjJfZQ?oc=5",
-          "source": "MMA Junkie",
-          "date": "2026-12-13",
           "injury": false
         }
       ]
